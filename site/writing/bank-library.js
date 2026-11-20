@@ -790,8 +790,6 @@ async function prepareQuestion({ refresh = false } = {}) {
   questionController?.abort();
   const controller = new AbortController();
   questionController = controller;
-  let timedOut = false;
-  const timeout = setTimeout(() => { timedOut = true; controller.abort(); }, 660000);
   questionStartedAt = Date.now();
   questionBusy = true;
   questionError = '';
@@ -836,10 +834,9 @@ async function prepareQuestion({ refresh = false } = {}) {
       questionPack = null;
       questionNeedsReload = true;
     }
-    questionError = timedOut ? '这次配题用时较长，请再试一次。'
-      : error instanceof TypeError ? '连接配题服务遇到问题，请再试一次。' : error.message;
+    questionError = error instanceof TypeError ? '连接配题服务遇到问题，请再试一次。' : error.message;
   } finally {
-    clearTimeout(timeout);
+
     clearInterval(progressTimer);
     if (serial === questionSerial) {
       questionBusy = false;

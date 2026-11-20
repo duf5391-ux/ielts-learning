@@ -3,7 +3,7 @@
   "published_html_sha256": "2bfbef8408977655f75b8fa25cc3ae27f02a324cf95f4ffd3a98a6c2263bb83b",
   "save_fields": 4893,
   "published_files": 4862,
-  "total_bytes": 1067663254,
+  "total_bytes": 1067663122,
   "html_pages_checked": 17,
   "scripts_syntax_checked": 29,
   "dictionary": {
@@ -22875,8 +22875,8 @@
     },
     {
       "path": "writing/async-jobs.js",
-      "bytes": 4101,
-      "sha256": "5c60c6764d13d2385c0626c7d111be6f9777cca5e3dfd39fbe16a49287668a0c"
+      "bytes": 4172,
+      "sha256": "e13772d71e5744829cac685ca4a2b40308a054ed619a3bb05d67a30a6a82c612"
     },
     {
       "path": "writing/bank-library.css",
@@ -22885,8 +22885,8 @@
     },
     {
       "path": "writing/bank-library.js",
-      "bytes": 50521,
-      "sha256": "5696b73c6545c8624d67afd8872c37fb4e539746c18e092b6db9c48194b31f74"
+      "bytes": 50318,
+      "sha256": "167fa6cebc8817955386bc2756973918722fcc5b738dd975b66672db6b080a3c"
     },
     {
       "path": "writing/catalog.css",

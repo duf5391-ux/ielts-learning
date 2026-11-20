@@ -18,8 +18,8 @@ export function createJobClient({store,identity,send,notify=()=>{},uuid=()=>cryp
    const next={owner,binding,startId:uuid(),id:null};write(unitId,next);return next;
   });
   const guard=()=>{ensure();const current=read(unitId);if(!current||current.startId!==entry.startId||current.binding!==binding||current.owner!==owner)throw fail('REQUEST_REPLACED');};
-  let action=entry.id?'pack-status':'pack-start',netFailures=0,elapsed=now(),lastCalls=0;
-  while(now()-elapsed<600000){
+  let action=entry.id?'pack-status':'pack-start',netFailures=0,lastProgressAt=now(),lastCalls=0;
+  while(now()-lastProgressAt<600000){
    guard();
    const requestId=action==='pack-start'?entry.startId:uuid(),data={protocol:'ielts-writing/1',action,unitId,requestId,expectedSubject:owner};
    if(action!=='pack-start')data.jobId=entry.id;
@@ -37,6 +37,7 @@ export function createJobClient({store,identity,send,notify=()=>{},uuid=()=>cryp
    const job=answer.job;
    if(answer.action!==action||answer.requestId!==requestId||answer.unitId!==unitId||!job||!isId(job.id)||(entry.id&&entry.id!==job.id)||!states.has(job.state)||!Number.isInteger(job.completedCalls)||job.completedCalls<lastCalls||job.completedCalls>96)throw fail('JOB_REPLY');
    if(!entry.id){entry.id=job.id;write(unitId,entry);}
+   if(job.completedCalls>lastCalls)lastProgressAt=now();
    netFailures=0;lastCalls=job.completedCalls;notify(unitId,job.state,lastCalls,job.retryAfterMs);
    if(job.state==='done'){if(!answer.result||answer.result.unitId!==unitId)throw fail('JOB_REPLY');return answer.result;}
    if(job.state==='failed'||job.state==='uncertain')throw fail(job.state==='failed'?'JOB_FAILED':'JOB_UNCERTAIN');
