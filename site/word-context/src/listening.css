@@ -16,7 +16,22 @@
 @media(max-width:420px){.listen-choice{grid-template-columns:20px 1fr;gap:5px 10px}.listen-choice span{grid-column:2}.listen-keyboard-hint{display:none}.listen-flow{gap:20px}.listen-start>.button{width:100%}}
 
 /* Keep the next-page action reachable without losing the current selection. */
+.listen-authentic-entry{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;margin:0 0 25px;padding:25px 28px;border:1px solid var(--accent-line);border-radius:14px;background:var(--accent-soft)}
+.listen-source-tag{font-size:11px;color:var(--accent);font-weight:600}.listen-authentic-entry h2{font-size:20px;margin:8px 0}.listen-authentic-entry p{font-size:13px;line-height:1.8;color:var(--muted)}.listen-authentic-entry details{margin-top:10px;font-size:12px}.listen-authentic-entry summary{cursor:pointer}.listen-authentic-entry small{display:block;margin-top:10px;font-size:11px;color:var(--muted)}.listen-authentic-entry .button{margin-top:13px}
+.listen-cloze{font:22px/1.8 var(--serif);text-align:left;padding:18px 22px;background:var(--page);border:1px solid var(--line);border-radius:10px;overflow-wrap:break-word}.listen-blank{display:inline-block;min-width:85px;color:var(--accent);font-weight:700;white-space:nowrap}.listen-word-limit{font-size:11px;color:var(--muted);text-align:right;margin:9px 0 20px}.listen-source-text{text-align:left;padding:20px 0;border-top:1px solid var(--line)}.listen-source-text h2{font-size:13px;color:var(--muted);margin-bottom:10px}.listen-source-text p{font-size:13px;line-height:1.8;margin:10px 0}.listen-source-text p[lang=en]{font:18px/1.8 var(--serif)}.listen-source-text mark{background:var(--accent-soft);color:var(--accent);font-weight:700}.listen-source-text small{font-size:11px;line-height:1.7;color:var(--muted)}.listening-content:has(.listen-selection[open])>.listen-authentic-entry{display:none}
+@media(max-width:760px){.listen-authentic-entry{grid-template-columns:1fr;gap:14px;padding:22px}.listen-cloze{font-size:19px;padding:15px}.listen-authentic-entry .button{width:100%}}
 .listen-selection{scroll-margin-top:24px}
+.listen-corpus-terms{max-height:180px;overflow:auto;overflow-wrap:anywhere;padding-right:8px}.listen-authentic-entry .listen-corpus-coverage{font-size:11px;margin-top:8px}.listen-source-text small{overflow-wrap:anywhere}
 .listen-selection-actions{flex-wrap:wrap}
 .listen-selection-actions>div{min-width:160px}
 @media(max-width:760px){.listen-selection-actions>.button{flex:1 1 auto}.listen-selection-actions>.primary{flex-basis:100%}}
+
+/* Focus the entry on the next round; supporting libraries open on demand. */
+.listen-round-preview{margin-top:18px;font-size:12px;color:var(--muted)}
+.listen-round-preview summary{cursor:pointer}.listen-round-preview p{margin-top:10px;font:16px/1.8 var(--serif)}
+.listen-detail-count{float:right;font-size:12px;font-weight:400;color:var(--muted)}
+#jiufen-affixes>p{font-size:12px;line-height:1.8;margin:0 0 14px}
+.listen-library-options>.listen-start{margin:18px 0}.listen-library-options>.listen-authentic-entry{margin:12px 0 20px}
+.listening-content:has(.listen-selection[open])>.listen-library-options{display:block}
+.listen-library-options:has(.listen-selection[open])>.listen-start,.listen-library-options:has(.listen-selection[open])>.listen-authentic-entry,.listen-library-options:has(.listen-selection[open])>summary{display:none}
+@media(max-width:420px){.listen-detail-count{float:none;display:block;margin-top:7px}}

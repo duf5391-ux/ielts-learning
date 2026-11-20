@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>语言包</title>
+  <link rel="stylesheet" href="./coach.css">
+  <link rel="stylesheet" href="./bank-library.css">
+  <link rel="stylesheet" href="./api-workspace.css">
+<script src="../word-context/vendor/cloudbase-sdk.js"></script><style>.writing-account{display:inline-block;padding:4px 8px;color:inherit;font-size:13px;text-decoration:underline}</style></head>
+<body class="coach-page">
+  <main class="coach-container">
+    <header class="coach-header">
+      <div><h1>语言包</h1><p class="bank-page-intro">按题配好表达，主词库与补充库的原用法和例句随手查。</p></div>
+      <nav class="coach-actions" aria-label="语言包操作">
+        <a class="coach-button coach-button--quiet" href="./catalog.html">返回目录</a>
+        <a class="coach-button coach-button--quiet" id="bank-notebook-link" href="#notebook">表达本</a>
+        <a class="coach-button coach-button--primary" href="./">开始写作</a>
+      </nav>
+    </header>
+
+    <nav class="bank-mode-tabs" id="bank-mode-tabs" role="tablist" aria-label="写作资料">
+      <button type="button" role="tab" aria-selected="true" data-bank-mode="question">本题表达</button>
+      <button type="button" role="tab" aria-selected="false" data-bank-mode="library">完整词库</button>
+    </nav>
+    <details class="coach-prompt" id="question-reference">
+      <summary id="prompt-heading">查看题目</summary>
+      <div id="prompt-text" lang="en"></div>
+      <p id="prompt-loading" class="coach-status" role="status">正在读取题目…</p>
+      <div id="prompt-error" class="coach-error" role="alert" hidden><p></p><button class="coach-button" type="button">再试一次</button></div>
+    </details>
+    <section class="bank-library" id="bank-library" aria-labelledby="bank-heading">
+      <header class="bank-library-header">
+        <div><h2 id="bank-heading">写作资料</h2></div>
+        <p class="bank-library-total" id="bank-total">正在读取词库…</p>
+      </header>
+      <p class="bank-loading" id="bank-loading" role="status">正在展开词库里的词句、用法和例句…</p>
+      <div class="coach-error" id="bank-error" role="alert" hidden><p></p><button class="coach-button" id="bank-retry" type="button">再试一次</button></div>
+      <div class="bank-workspace" id="bank-workspace" hidden>
+        <aside class="bank-sidebar" id="bank-sidebar">
+          <p class="bank-nav-title">按写作用途查</p>
+          <nav class="bank-categories" id="bank-categories" aria-label="词库分类"></nav>
+          <label class="bank-mobile-category" for="bank-category-select">阅读分类
+            <select id="bank-category-select"></select>
+          </label>
+          <p class="bank-source-caption" id="bank-source-caption"></p>
+        </aside>
+        <div class="bank-main" id="bank-main">
+          <section class="question-pack-bar" id="question-pack-bar" aria-labelledby="question-pack-heading">
+            <div class="question-pack-bar-header">
+              <div><h3 id="question-pack-heading">为这道题配表达</h3><p class="api-model" id="api-model">DeepSeek</p></div>
+              <div class="question-pack-actions"><button class="bank-text-button" id="question-pack-open" type="button" hidden>查看本题</button><button class="coach-button coach-button--primary" id="question-pack-refresh" type="button" disabled>按本题配词</button></div>
+            </div>
+            <p id="question-pack-status" class="question-pack-status" role="status">点击配词，整理这道题可用的词句。</p>
+            <p id="question-pack-loading" class="question-pack-loading" role="status" hidden>正在从你的词库中挑选表达。可以继续写作，稍后回来查看。</p>
+            <div id="question-pack-error" class="coach-error" role="alert" hidden><p></p><button class="coach-button" id="question-pack-retry" type="button">再试一次</button></div>
+          </section>
+          <div class="bank-toolbar">
+            <label class="bank-search-label" for="bank-search">搜索主词库与补充库</label>
+            <div class="bank-search-row"><input id="bank-search" type="search" placeholder="英文、中文意思、例句或用法" autocomplete="off" spellcheck="false"><button class="bank-text-button" id="bank-clear-search" type="button" hidden>清空</button></div>
+            <div class="bank-toolbar-bottom">
+              <p id="bank-result-count" role="status" aria-live="polite"></p>
+              <div class="bank-view-actions"><button class="bank-text-button" id="bank-expand-all" type="button">展开全部用法</button><button class="bank-text-button" id="bank-collapse-all" type="button">收起全部用法</button></div>
+            </div>
+          </div>
+          <div class="bank-current-heading"><h3 id="bank-current-title"></h3><p id="bank-current-description"></p></div>
+          <details id="question-pack-notes" class="question-pack-notes" hidden><summary>题干用词提示</summary><ul></ul></details>
+          <label class="bank-topic-filter" id="bank-topic-filter" for="bank-topic-select" hidden>话题<select id="bank-topic-select"><option value="">全部话题</option></select></label>
+          <div class="bank-empty" id="bank-empty" hidden><p>换一个词或更短的表达，继续查找。</p><button class="coach-button" id="bank-reset-search" type="button">清空搜索</button></div>
+          <div class="bank-sections" id="bank-sections"></div>
+        </div>
+      </div>
+    </section>
+
+    <p id="notebook-loading" class="coach-status" role="status">正在读取表达本…</p>
+    <div id="notebook-error" class="coach-error" role="alert" hidden>
+      <p></p><button class="coach-button" type="button">再试一次</button>
+    </div>
+    <section id="review-section" class="coach-section" aria-labelledby="review-heading" hidden>
+      <h2 id="review-heading" class="coach-section-title">上一篇留下的</h2>
+      <ul id="review-items" class="coach-grid"></ul>
+    </section>
+    <details class="coach-notebook" id="notebook">
+      <summary>我的表达本（全部）</summary>
+      <p id="notebook-empty" class="coach-status" hidden>表达本里还没有保存的表达。</p>
+      <ul id="notebook-items" class="coach-grid"></ul>
+    </details>
+  </main>
+  <script type="module" src="./prepare.js"></script>
+  <script type="module" src="./bank-library.js"></script>
+</body>
+</html>

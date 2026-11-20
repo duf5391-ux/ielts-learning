@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>图表句子练习 · 阿古门特</title>
+  <link rel="stylesheet" href="./agu-practice.css">
+  <script type="module" src="./agu-practice.js"></script>
+<script src="../word-context/vendor/cloudbase-sdk.js"></script><style>.writing-account{display:inline-block;padding:4px 8px;color:inherit;font-size:13px;text-decoration:underline}</style></head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./catalog.html" aria-label="返回写作题库"><span class="brand-mark">W</span><span>写作练习室</span></a>
+    <div class="header-actions"><span id="save-state" class="save-state" role="status">草稿自动保存</span><button class="button primary" id="review-button">查看全部作答 <span aria-hidden="true">↗</span></button></div>
+  </header>
+  <main class="page">
+    <section class="intro">
+      <div><p class="eyebrow">ARGUMENT · WRITING TASK 1</p><h1>把图表，写成自己的句子。</h1><p class="intro-text">阿古门特 P03 与 P06 · 16 句专项练习</p></div>
+      <div class="progress-block"><div><span>练习进度</span><strong id="total-count">0 <small>/ 16</small></strong></div><progress id="total-progress" max="16" value="0" aria-label="已填写题数"></progress><p id="progress-note">从任意一句开始</p></div>
+    </section>
+    <div class="tabs" role="tablist" aria-label="选择图表类型">
+      <button id="tab-line" class="tab active" role="tab" aria-selected="true" aria-controls="practice-panel" data-group="line"><span class="tab-icon" aria-hidden="true">↗</span><span>折线图 <small>Line graph</small></span><span class="tab-count" id="line-count">0 / 8</span></button>
+      <button id="tab-bar" class="tab" role="tab" aria-selected="false" aria-controls="practice-panel" data-group="bar"><span class="tab-icon" aria-hidden="true">▥</span><span>柱状图 <small>Bar chart</small></span><span class="tab-count" id="bar-count">0 / 8</span></button>
+    </div>
+    <div class="workspace" id="practice-panel" role="tabpanel" aria-labelledby="tab-line">
+      <aside class="source-panel">
+        <div class="source-heading"><span class="section-label" id="lesson-label"></span><span class="source-tag">课程原图</span></div>
+        <h2 id="chart-title"></h2><p class="chart-subtitle" id="chart-subtitle"></p>
+        <details class="chart-details" open><summary>题图 <span>点击收起 / 展开</span></summary><a class="chart-link" id="chart-link" href="#" target="_blank" rel="noopener" title="打开完整课程原图"><div class="chart-crop" id="chart-crop"><img id="chart-image" alt=""></div><span class="image-caption">查看完整原图 ↗</span></a></details>
+        <p class="source-note" id="source-note"></p>
+        <details class="vocab"><summary>词汇提示 <span>按需展开</span></summary><dl id="vocab-list"></dl></details>
+        <div class="jump-heading"><span>本组题目</span><span>实心圆表示已填写</span></div><nav class="jump-grid" id="jump-grid" aria-label="跳转到题目"></nav>
+        <p class="aside-foot">先用你自己的表达写。批改时保留你的句型，再调整语法、搭配和数据。</p>
+      </aside>
+      <section class="answer-panel" aria-label="句子练习">
+        <div class="group-heading"><div><p class="section-label" id="group-kicker"></p><h2 id="group-title"></h2></div><span id="group-count">8 题</span></div>
+        <div id="question-list"></div>
+        <div class="group-end"><span id="group-end-note"></span><button id="next-group" class="button secondary"></button></div>
+      </section>
+    </div>
+  </main>
+  <dialog id="review-dialog" aria-labelledby="review-title">
+    <div class="dialog-head"><div><p class="eyebrow">YOUR WRITING</p><h2 id="review-title">你的全部作答</h2></div><button class="close-button" id="close-review" aria-label="关闭作答汇总">×</button></div>
+    <p class="review-intro" id="review-intro"></p>
+    <div class="review-content" id="review-content"></div>
+    <div class="dialog-actions"><span>回到聊天说“写好了”，我会读取这份作答。</span><button id="copy-answers" class="button secondary">复制作答</button><button id="continue-writing" class="button primary">继续填写</button></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <noscript>请启用 JavaScript，以填写练习和保存草稿。</noscript>
+</body>
+</html>

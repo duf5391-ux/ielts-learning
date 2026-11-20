@@ -1,4 +1,4 @@
-import {sentenceSpans, wordTokens} from './lookup.js?v=509356376181';
+import {sentenceSpans, wordTokens} from './lookup.js';
 
 // Exact source slices only. Long sentences use an explicitly labelled fragment;
 // paragraph identity remains available for rotation, provenance and saved grades.

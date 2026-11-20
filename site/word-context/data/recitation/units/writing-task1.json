@@ -1,0 +1,684 @@
+{
+  "schemaVersion": 1,
+  "id": "writing-task1",
+  "title": "写作 Task 1 完整句架",
+  "description": "图表引言、概述、趋势、比较、比例、流程和地图的完整语言卡。",
+  "cards": [
+    {
+      "id": "writing-task1-t01",
+      "order": 1,
+      "cue": "该图比较了 1967 年至 2007 年间四个国家的人均二氧化碳排放量。",
+      "english": "The graph compares four countries in terms of average CO2 emissions per person between 1967 and 2007.",
+      "translation": "该图比较了 1967 年至 2007 年间四个国家的人均二氧化碳排放量。",
+      "keyPhrases": [
+        "compare X in terms of Y",
+        "The chart compares [objects] in terms of [measured variable] between [year A] and [year B]."
+      ],
+      "note": "in terms of后接名词短语；the graph作单数主语配compares。按题图保留average、total、per person及单位。 练习：用这条句架介绍英国1995–2002年三类通话总时长。 使用提示：按同一指标比较对象。 场景：引言需要同时交代比较对象和衡量指标。",
+      "sourceRef": "ZZNing写作资料 · M08:p3；M10:两张题图"
+    },
+    {
+      "id": "writing-task1-t02",
+      "order": 2,
+      "cue": "英国人均二氧化碳排放量仍然高于其他三个国家。",
+      "english": "Average CO2 emissions per person in the UK remained higher than those in the other three countries.",
+      "translation": "英国人均二氧化碳排放量仍然高于其他三个国家。",
+      "keyPhrases": [
+        "average ... per person / per-capita ...",
+        "average [emissions/consumption] per person in [place]；per-capita [emissions/consumption]"
+      ],
+      "note": "emissions配复数谓语和those；consumption配单数谓语和that。per-capita放在名词前；per person放在指标后。 练习：用“每户平均用水量”写一个完整名词短语，并说明它的分母。 使用提示：每人的平均值；per-capita作前置修饰语。 场景：题干或纵轴标明每人平均量。",
+      "sourceRef": "ZZNing写作资料 · M10:image1；M08:p7"
+    },
+    {
+      "id": "writing-task1-t03",
+      "order": 3,
+      "cue": "2002年，移动通话总时长增至约450亿分钟。",
+      "english": "The total duration of mobile calls rose to about 45 billion minutes in 2002.",
+      "translation": "2002年，移动通话总时长增至约450亿分钟。",
+      "keyPhrases": [
+        "the total duration of ...",
+        "The total duration of [activity] rose/fell to [value + time unit] in [year]."
+      ],
+      "note": "duration作单数主语；45 billion minutes中billion保持原形、minutes用复数。图中的类别名与时间单位一起保留。 练习：用the total duration of写2002年本地固定电话约720亿分钟。 使用提示：某类活动累计持续的时间。 场景：图表用分钟、小时等单位累计时长。",
+      "sourceRef": "ZZNing写作资料 · M10:image2、B27–33"
+    },
+    {
+      "id": "writing-task1-t04",
+      "order": 4,
+      "cue": "葡萄牙的这一数字从 1967 年的每人约 1 吨上升到 2007 年的约 5.5 吨。",
+      "english": "Portugal’s figure rose from about one tonne per person in 1967 to roughly 5.5 tonnes in 2007.",
+      "translation": "葡萄牙的这一数字从 1967 年的每人约 1 吨上升到 2007 年的约 5.5 吨。",
+      "keyPhrases": [
+        "rise/fall from A to B",
+        "[quantity] rose/fell from [initial value] in [year A] to [final value] in [year B]."
+      ],
+      "note": "rise–rose–risen；fall–fell–fallen。from连接起点，to连接终点；两个数值使用同一单位。 练习：手机通话从1995年约30亿分钟增至2002年约450亿分钟，写一句。 使用提示：从起始水平升到或降到终点。 场景：有两个明确的时间与数值，需要概括变化方向。",
+      "sourceRef": "ZZNing写作资料 · M08:p4、p8；M10:image2"
+    },
+    {
+      "id": "writing-task1-t05",
+      "order": 5,
+      "cue": "参观人数增加2万人至6万人。",
+      "english": "The number of visitors increased by 20,000 to 60,000.",
+      "translation": "参观人数增加2万人至6万人。",
+      "keyPhrases": [
+        "increase by A / increase to B",
+        "[quantity] increased by [difference] to [final value]."
+      ],
+      "note": "先用终点减起点计算增量，再把结果放在by后。下降幅度用正数表达：fell by 20,000 to 40,000。 练习：某值从40增至60，用by和to写一句。 使用提示：by引出增量；to引出到达的水平。 场景：需要报告增幅，或把终点与增量放进同一句。",
+      "sourceRef": "ZZNing写作资料 · M08:p8起终点结构；本轮补量差用法"
+    },
+    {
+      "id": "writing-task1-t06",
+      "order": 6,
+      "cue": "1977年后瑞典的人均排放量急剧下降。",
+      "english": "There was a sharp fall in Sweden’s per-capita emissions after 1977.",
+      "translation": "1977年后瑞典的人均排放量急剧下降。",
+      "keyPhrases": [
+        "a sharp/gradual/slight rise in ...",
+        "There was a [adjective] rise/fall in [quantity]. / [quantity] rose/fell [adverb]."
+      ],
+      "note": "形容词放在rise/fall前，副词修饰rose/fell。gradual呈现逐步变化，slight呈现小幅变化；按曲线的时间进程和幅度分别选择。 练习：将Mobile call duration rose sharply.改成There was句。 使用提示：某指标急剧、逐渐或小幅上升。 场景：需要将动词趋势句转换为名词趋势句，或强调变化特征。",
+      "sourceRef": "ZZNing写作资料 · M08:p5、p8；M10:image1–2"
+    },
+    {
+      "id": "writing-task1-t07",
+      "order": 7,
+      "cue": "本地固定电话通话时长在 1999 年达到峰值约 900 亿分钟，随后在 2002 年降至约 720 亿分钟。",
+      "english": "Local fixed-line call duration peaked at around 90 billion minutes in 1999 before falling to about 72 billion in 2002.",
+      "translation": "本地固定电话通话时长在 1999 年达到峰值约 900 亿分钟，随后在 2002 年降至约 720 亿分钟。",
+      "keyPhrases": [
+        "peak at ... before falling to ...",
+        "[quantity] rose to a peak of [value] in [year], before falling to [endpoint]. / [quantity] peaked at [value]."
+      ],
+      "note": "动词peak接at；名词a peak接of。before后用-ing衔接同一主体的下一段变化。加上起点可写rose from A to a peak of B before falling to C。 练习：用8.5、略高于10、约5.5吨写瑞典1967→1977→2007的走势。 使用提示：先到达峰值，随后下降到某水平。 场景：曲线在中间时点出现最高点，再往下走。",
+      "sourceRef": "ZZNing写作资料 · M08:p5、p9；M10:B33"
+    },
+    {
+      "id": "writing-task1-t08",
+      "order": 8,
+      "cue": "1997 年至 2007 年，意大利的数字基本保持不变，为人均不到 8 吨。",
+      "english": "Italy’s figure remained broadly unchanged at just under eight tonnes per person from 1997 to 2007.",
+      "translation": "1997 年至 2007 年，意大利的数字基本保持不变，为人均不到 8 吨。",
+      "keyPhrases": [
+        "remain broadly unchanged / stable",
+        "[quantity] remained broadly unchanged at [value] from [year A] to [year B]."
+      ],
+      "note": "remain/stay后用形容词；broadly/relatively容纳图上轻微变化。把稳定区间的起止年份写清。变化后进入平台可取T39。 练习：用Italy 1997–2007的数据写稳定段。 使用提示：在指定时段大致保持稳定。 场景：所述区间数值相同或变化很小。",
+      "sourceRef": "ZZNing写作资料 · M08:p5；M10:image1"
+    },
+    {
+      "id": "writing-task1-t09",
+      "order": 9,
+      "cue": "到 2002 年，本地通话时长已恢复到大约 1995 年的水平。",
+      "english": "By 2002, local call duration had returned to approximately its 1995 level.",
+      "translation": "到 2002 年，本地通话时长已恢复到大约 1995 年的水平。",
+      "keyPhrases": [
+        "return to its initial level",
+        "[quantity] returned to approximately its initial level by [year]."
+      ],
+      "note": "by给出观察截止点；had returned把回到起始水平这一过程放在该点之前。简单过去时returned同样可用于按时间顺序报告。 练习：写本地电话1995约72、1999约90、2002约72的一句概括。 使用提示：经历变化后回到初始水平。 场景：中间有明显起伏，终点与起点接近。",
+      "sourceRef": "ZZNing写作资料 · M10:B33；M08:p9"
+    },
+    {
+      "id": "writing-task1-t10",
+      "order": 10,
+      "cue": "意大利和葡萄牙的数据总体上升，而英国和瑞典的数据则下降。",
+      "english": "The figures for Italy and Portugal rose overall, while those for the UK and Sweden fell.",
+      "translation": "意大利和葡萄牙的数据总体上升，而英国和瑞典的数据则下降。",
+      "keyPhrases": [
+        "while / whereas",
+        "[clause A], while/whereas [clause B]."
+      ],
+      "note": "while/whereas后接完整分句；those代替复数figures。读者通过两组同维指标理解比较关系。 练习：用两组数据写电话图overview中的趋势句。 使用提示：连接两组数据的比较关系。 场景：同一句需要比较两个对象或两组走势。",
+      "sourceRef": "ZZNing写作资料 · M08:p6、p10；M10:B4"
+    },
+    {
+      "id": "writing-task1-t11",
+      "order": 11,
+      "cue": "英国的这一数字在此期间仍然最高。",
+      "english": "The figure for the UK remained the highest throughout the period.",
+      "translation": "英国的这一数字在此期间仍然最高。",
+      "keyPhrases": [
+        "remain the highest/lowest",
+        "The figure for [object] remained the highest/lowest throughout [period]."
+      ],
+      "note": "最高级前用the；throughout把排名范围覆盖到整个时段。单一时点的排名可写was the highest in [year]。 练习：写电话图中本地固定电话全期的时长排名。 使用提示：在整个指定区间持续处于最高或最低位置。 场景：所有相关时点的排名都一致。",
+      "sourceRef": "ZZNing写作资料 · M08:p9；M10:B4、B31"
+    },
+    {
+      "id": "writing-task1-t12",
+      "order": 12,
+      "cue": "最高和最低人均排放量之间的差距大幅缩小。",
+      "english": "The gap between the highest and lowest per-capita emission figures narrowed considerably.",
+      "translation": "最高和最低人均排放量之间的差距大幅缩小。",
+      "keyPhrases": [
+        "the gap between A and B narrowed/widened",
+        "The gap between [A] and [B] narrowed/widened over [period]."
+      ],
+      "note": "between后明确两个比较项；差值的单位随指标。先核前后差值，再选择narrow/widen。 练习：用CO2图概括最高与最低数值间的差距。 使用提示：两项数值的差距缩小或扩大。 场景：比较两项同单位指标在前后时点的差值。",
+      "sourceRef": "ZZNing写作资料 · M08:p11；M10:B3–6"
+    },
+    {
+      "id": "writing-task1-t13",
+      "order": 13,
+      "cue": "到1997年，意大利的数字已经超过了瑞典。",
+      "english": "By 1997, Italy’s figure had overtaken Sweden’s.",
+      "translation": "到1997年，意大利的数字已经超过了瑞典。",
+      "keyPhrases": [
+        "overtake / exceed",
+        "By [year], A had overtaken B. / A exceeded B by [difference]."
+      ],
+      "note": "overtake–overtook–overtaken；by 1997说明到该标注年已完成超过。Sweden’s省略重复的figure。exceed可直接接比较对象。 练习：意大利1987年略低于瑞典、1997年已更高，用by写一句。 使用提示：overtake表示在变化过程中超过；exceed表示某值高于另一个值。 场景：图上有排名交叉，或需要描述数值大小关系。",
+      "sourceRef": "ZZNing写作资料 · M08:p5；M10:image1"
+    },
+    {
+      "id": "writing-task1-t14",
+      "order": 14,
+      "cue": "意大利的最终数字接近每人八吨。",
+      "english": "Italy’s final figure was just under eight tonnes per person.",
+      "translation": "意大利的最终数字接近每人八吨。",
+      "keyPhrases": [
+        "about / just under / just over",
+        "[quantity] stood at about / just under / just over [value]."
+      ],
+      "note": "about/approximately可表示目标值两侧的近似；just under与just over分别标出下侧和上侧。选择读图能够支持的小数精度。 练习：7.7和8.2分别用eight为参照写短语。 使用提示：大约；略低于；略高于一个参照数值。 场景：刻度与曲线之间需要用约数定位。",
+      "sourceRef": "ZZNing写作资料 · M08:p6；M10:image1"
+    },
+    {
+      "id": "writing-task1-t15",
+      "order": 15,
+      "cue": "食品支出占家庭支出的30%。",
+      "english": "Food accounted for 30% of household expenditure.",
+      "translation": "食品支出占家庭支出的30%。",
+      "keyPhrases": [
+        "account for / make up X% of Y",
+        "[part] accounted for [percentage] of [whole]."
+      ],
+      "note": "account for / make up后接份额；of后交代分母。过去年份用accounted/made，当前截面按题干时态选。 练习：假设交通占家庭总支出的25%，写一句。 使用提示：某部分占总体的某个比例。 场景：图中有份额或可明确确定分母的总量。",
+      "sourceRef": "ZZNing写作资料 · M08:p4"
+    },
+    {
+      "id": "writing-task1-t16",
+      "order": 16,
+      "cue": "A 的数字是 B 的两倍，分别为 40 和 20。",
+      "english": "The figure for A was twice that for B, at 40 and 20 respectively.",
+      "translation": "A 的数字是 B 的两倍，分别为 40 和 20。",
+      "keyPhrases": [
+        "twice as ... as / twice the figure for",
+        "A was twice as high as B. / A was twice the figure for B."
+      ],
+      "note": "倍数句先确定相同比较单位。as high as比较数值高度；as much water as比较用水量；as many cars as比较车数。 练习：A有60辆车，B有30辆，用twice as many写一句。 使用提示：某项是另一项的两倍。 场景：同一时点两项数值可以计算出明确倍数。",
+      "sourceRef": "ZZNing写作资料 · M08:p11倍数教学"
+    },
+    {
+      "id": "writing-task1-t17",
+      "order": 17,
+      "cue": "2007 年英国和葡萄牙的数据分别约为每人 9 吨和 5.5 吨。",
+      "english": "The 2007 figures for the UK and Portugal were about nine and 5.5 tonnes per person, respectively.",
+      "translation": "2007 年英国和葡萄牙的数据分别约为每人 9 吨和 5.5 吨。",
+      "keyPhrases": [
+        "respectively",
+        "A and B stood at X and Y, respectively."
+      ],
+      "note": "respectively常放句末；先列对象A/B，再列数值X/Y。给长类别名配两句也有助于阅读。 练习：A为60、B为30，写一个带respectively的句子。 使用提示：按照前面对象的排列顺序分别对应。 场景：一句中有两项对象和两项数据，顺序清楚。",
+      "sourceRef": "ZZNing写作资料 · M08:p9；M10:image1"
+    },
+    {
+      "id": "writing-task1-t18",
+      "order": 18,
+      "cue": "到2030年，人口预计将达到200万。",
+      "english": "The population is projected to reach two million by 2030.",
+      "translation": "到2030年，人口预计将达到200万。",
+      "keyPhrases": [
+        "be projected/expected to",
+        "[quantity] is projected to reach [value] by [future year]."
+      ],
+      "note": "is projected to后接动词原形；by引出预计达到该水平的时间点。把预测段与历史段的时间标签对应。 练习：图例标注2035 projection，人口预计250万，用此结构写一句。 使用提示：图中预测某指标将达到某状态。 场景：题干或图例明确把数据标为预测。",
+      "sourceRef": "ZZNing写作资料 · M08:p6"
+    },
+    {
+      "id": "writing-task1-t19",
+      "order": 19,
+      "cue": "糖的生产从种植甘蔗开始，到干燥和冷却糖晶体结束。",
+      "english": "Sugar production begins with growing sugar cane and ends with drying and cooling the sugar crystals.",
+      "translation": "糖的生产从种植甘蔗开始，到干燥和冷却糖晶体结束。",
+      "keyPhrases": [
+        "begin with ... and end with ...",
+        "The process begins with [noun/-ing] and ends with [noun/-ing]."
+      ],
+      "note": "with后用名词或动名词；两个端点用平行结构。线性流程可按首尾概括，循环结构可配T49。 练习：用方便面图写流程起点和终点。 使用提示：从某阶段开始，以某阶段结束。 场景：流程overview需要交代输入或首阶段、输出或末阶段。",
+      "sourceRef": "ZZNing写作资料 · M08:p12–13、p15、p17"
+    },
+    {
+      "id": "writing-task1-t20",
+      "order": 20,
+      "cue": "方便面的制造由八个编号的阶段组成。",
+      "english": "The manufacture of instant noodles consists of eight numbered stages.",
+      "translation": "方便面的制造由八个编号的阶段组成。",
+      "keyPhrases": [
+        "consist of ... stages",
+        "The process consists of [number] main stages."
+      ],
+      "note": "consist of采用主动形式；process单数用consists。图中编号可直接支撑步骤总数；其他图按清楚的分段口径描述。 练习：制糖图7个编号步骤，用consist of写一句。 使用提示：由若干阶段组成。 场景：图中有清楚编号，或已定义合理的阶段分组。",
+      "sourceRef": "ZZNing写作资料 · M08:p12、p16、p18"
+    },
+    {
+      "id": "writing-task1-t21",
+      "order": 21,
+      "cue": "甘蔗可以通过机器或手工收获。",
+      "english": "Sugar cane is harvested either by machine or by hand.",
+      "translation": "甘蔗可以通过机器或手工收获。",
+      "keyPhrases": [
+        "be harvested either ... or ...",
+        "[crop] is harvested either by [means A] or by [means B]."
+      ],
+      "note": "either与or连接平行结构；by machine与by hand表示方式。两条箭头在此共同对应收割阶段。 练习：将“甘蔗机械收割或人工收割”写成一句。 使用提示：作物采用两种可选方式之一收获。 场景：图中展示同一阶段的两条替代路径。",
+      "sourceRef": "ZZNing写作资料 · M08:p15–16"
+    },
+    {
+      "id": "writing-task1-t22",
+      "order": 22,
+      "cue": "石灰石过滤器用于净化果汁。",
+      "english": "A limestone filter is used to purify the juice.",
+      "translation": "石灰石过滤器用于净化果汁。",
+      "keyPhrases": [
+        "be used to + verb",
+        "[equipment] is used to [verb] [material]."
+      ],
+      "note": "be used to do在此表达用途，to后用原形。equipment和material分别对应图中装置与物料。 练习：用离心机和糖晶体写一个功能句。 使用提示：某工具用于完成某个动作。 场景：图中机器、装置或工具的功能清楚。",
+      "sourceRef": "ZZNing写作资料 · M08:p16"
+    },
+    {
+      "id": "writing-task1-t23",
+      "order": 23,
+      "cue": "面团通过滚筒形成片状。",
+      "english": "The dough is passed through rollers to form sheets.",
+      "translation": "面团通过滚筒形成片状。",
+      "keyPhrases": [
+        "be passed through ...",
+        "[material] is passed through [equipment] to [purpose]."
+      ],
+      "note": "受处理物料作被动主语；物料自身流动可写The juice passes through a filter。用图上当前物料名称衔接阶段。 练习：写甘蔗汁通过石灰石滤器净化。 使用提示：物料被送过某个装置。 场景：图中箭头显示物料经过设备并发生处理。",
+      "sourceRef": "ZZNing写作资料 · M08:p14、p15、p17"
+    },
+    {
+      "id": "writing-task1-t24",
+      "order": 24,
+      "cue": "将面粉与水和油混合制成面团，然后将其擀成薄片。",
+      "english": "The flour is mixed with water and oil to make dough, which is then rolled into sheets.",
+      "translation": "将面粉与水和油混合制成面团，然后将其擀成薄片。",
+      "keyPhrases": [
+        "be mixed with / be added to",
+        "A is mixed with B. / B is added to A."
+      ],
+      "note": "mixed with连接混合成分；added to交代添加物的去向。按加工阶段依次使用flour、dough、sheets等物料名。 练习：用vegetables and spices与cups写方便面加料步骤。 使用提示：与另一物料混合；加入到某物料或容器中。 场景：图中标出辅料添加点或搅拌阶段。",
+      "sourceRef": "ZZNing写作资料 · M08:p14、p17–18"
+    },
+    {
+      "id": "writing-task1-t25",
+      "order": 25,
+      "cue": "塑料被粉碎后，经过清洗，制成颗粒。",
+      "english": "After being crushed, the plastic is washed and made into pellets.",
+      "translation": "塑料被粉碎后，经过清洗，制成颗粒。",
+      "keyPhrases": [
+        "after being ... / once ... has been ...",
+        "After being [past participle], [material] is [next action]. / Once [material] has been [action], it is [next action]."
+      ],
+      "note": "After being后的动作承受者与主句主语一致。Once从句提供独立主语；has been加过去分词强调前一步已完成。 练习：把“瓶子压成块，然后粉碎”合成一句。 使用提示：完成前一处理后，进入下一步骤。 场景：前后动作共享同一物料，或可用从句明确指代。",
+      "sourceRef": "ZZNing写作资料 · M08:p13、p19"
+    },
+    {
+      "id": "writing-task1-t26",
+      "order": 26,
+      "cue": "在离心机中将糖晶体从糖浆中分离出来。",
+      "english": "Sugar crystals are separated from the syrup in a centrifuge.",
+      "translation": "在离心机中将糖晶体从糖浆中分离出来。",
+      "keyPhrases": [
+        "separate A from B",
+        "A is separated from B by/in [equipment]."
+      ],
+      "note": "from引出分离来源；in表示所在设备，by可引出实施分离的装置。分离结果继续作为下一步主语。 练习：用centrifuge作主动句主语重写例句。 使用提示：从混合物或来源中分离出某物。 场景：流程明确显示分离步骤及其前后物料。",
+      "sourceRef": "ZZNing写作资料 · M08:p14–15"
+    },
+    {
+      "id": "writing-task1-t27",
+      "order": 27,
+      "cue": "新的公共停车场位于医院东侧。",
+      "english": "The new public car park was located to the east of the hospital.",
+      "translation": "新的公共停车场位于医院东侧。",
+      "keyPhrases": [
+        "be located to the ... of",
+        "A is/was located to the [direction] of B."
+      ],
+      "note": "方向短语中的the保持完整；参照物决定方位的含义。图书馆等平面图可按入口和左右组织。 练习：以Hospital Road为参照描述新巴士站。 使用提示：位于某参照物的某个方向。 场景：地图给出指南针，或选用左右等相对位置。",
+      "sourceRef": "ZZNing写作资料 · M08:p20–21、p26"
+    },
+    {
+      "id": "writing-task1-t28",
+      "order": 28,
+      "cue": "喷泉已被玫瑰园取代。",
+      "english": "The fountain has been replaced by a rose garden.",
+      "translation": "喷泉已被玫瑰园取代。",
+      "keyPhrases": [
+        "be replaced by",
+        "A was/has been replaced by B."
+      ],
+      "note": "A放被替换的原物，by后放新物。两个过去年份用was replaced；过去与today对照可用has been replaced。 练习：将图书馆咨询台变为咖啡馆写一句。 使用提示：原有设施所在位置改由新设施占用。 场景：新旧图展示清楚的同址替换。",
+      "sourceRef": "ZZNing写作资料 · M08:p20、p23、p25–26"
+    },
+    {
+      "id": "writing-task1-t29",
+      "order": 29,
+      "cue": "原阅览室已改建为电脑室。",
+      "english": "The former reading room has been converted into a computer room.",
+      "translation": "原阅览室已改建为电脑室。",
+      "keyPhrases": [
+        "be converted into",
+        "[former space] has been converted into [new use]."
+      ],
+      "note": "into后接新用途的名词。过去时点对比用was converted；过去到现在可用has been converted。 练习：用图书馆左下房间写一个过去→现在功能句。 使用提示：现有建筑或房间改成另一种用途。 场景：同一空间在新旧图中显示功能转变。",
+      "sourceRef": "ZZNing写作资料 · M08:p23、p26"
+    },
+    {
+      "id": "writing-task1-t30",
+      "order": 30,
+      "cue": "池塘被拆除，为儿童游乐区让路。",
+      "english": "The pond was removed to make way for a children’s play area.",
+      "translation": "池塘被拆除，为儿童游乐区让路。",
+      "keyPhrases": [
+        "be removed to make way for",
+        "A was removed to make way for B."
+      ],
+      "note": "make way for引入新设施；give way to也是固定搭配。单纯叙述同址结果可选T28 be replaced by。 练习：用同一公园事实写一个同址替换句。 使用提示：原设施被移除，为新设施腾出空间。 场景：规划文字或同址改建信息支持新设施占用原位置。",
+      "sourceRef": "ZZNing写作资料 · M08:p25–26"
+    },
+    {
+      "id": "writing-task1-t31",
+      "order": 31,
+      "cue": "成人小说部分已从图书馆左侧移至右侧。",
+      "english": "The adult fiction section has been relocated from the left side of the library to the right.",
+      "translation": "成人小说部分已从图书馆左侧移至右侧。",
+      "keyPhrases": [
+        "be relocated from A to B",
+        "[facility] has been relocated from [old location] to [new location]."
+      ],
+      "note": "from给旧位置，to给新位置；跟踪同一功能后选择relocated。出现全新功能时可写was added或T29 converted into。 练习：用from/to写图书馆成人小说区的位置变化。 使用提示：同一设施或类别从旧位置移到新位置。 场景：两张地图可追踪同一功能或设施的前后位置。",
+      "sourceRef": "ZZNing写作资料 · M08:p23、p26"
+    },
+    {
+      "id": "writing-task1-t32",
+      "order": 32,
+      "cue": "图书馆入口保持在原来的位置。",
+      "english": "The library entrance has remained in the same position.",
+      "translation": "图书馆入口保持在原来的位置。",
+      "keyPhrases": [
+        "remain in the same position / remain in place",
+        "[feature] has remained in the same position."
+      ],
+      "note": "挑选能帮助读者理解布局的保留项。过去到现在可用has remained；两个过去年份可用remained。 练习：写Grange Park左上玫瑰园的保留情况。 使用提示：设施位置保留。 场景：重要参照物在两张图中持续处于同一位置。",
+      "sourceRef": "ZZNing写作资料 · M08:p25–26"
+    },
+    {
+      "id": "writing-task1-t33",
+      "order": 33,
+      "cue": "1967 年英国的数字约为每人 11 吨。",
+      "english": "The UK figure stood at about 11 tonnes per person in 1967.",
+      "translation": "1967 年英国的数字约为每人 11 吨。",
+      "keyPhrases": [
+        "stand at / stood at",
+        "The figure for [object] stood at [approximation + value + unit] in [year]."
+      ],
+      "note": "stand–stood–stood；at后接数值。主语名称与题图指标保持一致，下一句可用It承接并写变化。 练习：用stood at写瑞典1967年约8.5吨人均排放。 使用提示：某指标在指定时点处于某个数值。 场景：主体段引入起点，或静态图报告某项数值。",
+      "sourceRef": "ZZNing写作资料 · M10:image1；本轮CO2整题示范"
+    },
+    {
+      "id": "writing-task1-t34",
+      "order": 34,
+      "cue": "英国在此期间创下了最高的人均排放量。",
+      "english": "The UK recorded the highest per-capita emission figures throughout the period.",
+      "translation": "英国在此期间创下了最高的人均排放量。",
+      "keyPhrases": [
+        "record the highest/lowest figure",
+        "[object] recorded the highest/lowest [figure/rate/total] in [year/period]."
+      ],
+      "note": "record作及物动词接指标。一个时点可用figure，多时点各有一项数值可用figures。recorded在此呈现图上记录到的数值。 练习：写葡萄牙在1967年的人均排放排名。 使用提示：某对象显示出比较范围中的最高或最低数值。 场景：把排名与对象放进overview或主体段。",
+      "sourceRef": "ZZNing写作资料 · M10:B4、image1；本轮CO2整题示范"
+    },
+    {
+      "id": "writing-task1-t35",
+      "order": 35,
+      "cue": "葡萄牙最初的数字约为每人1吨，最终数字约为5.5吨。",
+      "english": "Portugal’s initial figure was roughly one tonne per person, and its final figure was around 5.5 tonnes.",
+      "translation": "葡萄牙最初的数字约为每人1吨，最终数字约为5.5吨。",
+      "keyPhrases": [
+        "the initial/final figure",
+        "The initial figure for [object] was [A], and the final figure was [B]."
+      ],
+      "note": "initial和final作形容词修饰figure/level/value。先在前文说明时期，后面用这组词回指两端；原图有多阶段时写清所指区间。 练习：已说明1967–2007，用initial/final写英国约11吨→略低于9吨。 使用提示：指定时期的起始值和最终值。 场景：描述首末时点，或接续一个已明确的时间范围。",
+      "sourceRef": "ZZNing写作资料 · M10:image1；本轮CO2整题示范"
+    },
+    {
+      "id": "writing-task1-t36",
+      "order": 36,
+      "cue": "英国在此期间的数字最高。 1997 年，意大利的产量达到近 8 吨，并在接下来的十年中基本保持稳定。",
+      "english": "The UK had the highest figure throughout the period. Italy reached nearly eight tonnes in 1997 and remained broadly stable over the following decade.",
+      "translation": "英国在此期间的数字最高。 1997 年，意大利的产量达到近 8 吨，并在接下来的十年中基本保持稳定。",
+      "keyPhrases": [
+        "throughout the period / over the following decade",
+        "[state] throughout [period]. / After [reference year/event], [change] over the following decade."
+      ],
+      "note": "throughout表示全程覆盖；the following decade从前文最近的时间锚点向后数十年。名词前保留the；本例1997后的十年为1997–2007。 练习：已写UK约11吨in1967，接一句说明接下来十年大致稳定。 使用提示：贯穿整个时期；在接下来的十年中。 场景：需要标明某状态覆盖的全期，或从已提年份推进到下一段。",
+      "sourceRef": "ZZNing写作资料 · M08:p8时间段；M10:image1；本轮示范补充"
+    },
+    {
+      "id": "writing-task1-t37",
+      "order": 37,
+      "cue": "用水量以每人每天升数计算。",
+      "english": "Water consumption was measured in litres per person per day.",
+      "translation": "用水量以每人每天升数计算。",
+      "keyPhrases": [
+        "the number/amount of ... / measured in ...",
+        "the number of [plural count noun]；the amount of [mass noun]；[data] are measured in [units]."
+      ],
+      "note": "the number/amount的核心名词为单数，谓语随核心变化；数词后的million/billion保持原形。per person per day保留人均与每天两个分母。 练习：图轴标2和3，单位为thousands of cars。先介绍图轴单位，再用完整车数写趋势。 使用提示：可数对象的数量、物质量，以及图表采用的计量单位。 场景：引言或数据句需要明确量纲、计数对象和分母。",
+      "sourceRef": "ZZNing写作资料 · M08:p7；M10:两张图的单位"
+    },
+    {
+      "id": "writing-task1-t38",
+      "order": 38,
+      "cue": "这个数字在两年内从20个迅速上升到40个。在第二个系列中，二十年来逐渐出现了同样的增长。",
+      "english": "The figure rose rapidly from 20 to 40 in two years. The same increase occurred gradually over twenty years in the second series.",
+      "translation": "这个数字在两年内从20个迅速上升到40个。在第二个系列中，二十年来逐渐出现了同样的增长。",
+      "keyPhrases": [
+        "rise sharply / rise rapidly / rise gradually",
+        "[quantity] rose [adverb] from [A] to [B] over [duration]."
+      ],
+      "note": "动词后用副词；名词前用形容词，如a sharp rise、rapid growth。比较速度时同时查看时间跨度与纵轴尺度；比较幅度时查看同单位的起终点差。 练习：同为20→40，A用2年、B用20年，分别写一句说明过程。 使用提示：用幅度与时间进程描述增长的形状。 场景：图有足够时间点，且坐标尺度清楚，可判断增量和进展速度。",
+      "sourceRef": "ZZNing写作资料 · M08:p5趋势程度；本轮按功能重组"
+    },
+    {
+      "id": "writing-task1-t39",
+      "order": 39,
+      "cue": "1997 年，意大利的人均排放量升至略低于 8 吨，然后趋于平稳。",
+      "english": "Italy’s figure rose to just under eight tonnes per person in 1997 and then levelled off.",
+      "translation": "1997 年，意大利的人均排放量升至略低于 8 吨，然后趋于平稳。",
+      "keyPhrases": [
+        "level off at / reach a plateau",
+        "[quantity] rose/fell to [level] and then levelled off. / [quantity] reached a plateau at [level]."
+      ],
+      "note": "level off常作不及物短语动词；数值用at连接。英式levelled/levelling与美式leveled/leveling任选并保持一致。plateau名词配reach a plateau，适合指出平台阶段。 练习：自拟图：60→40，随后保持40。用下降＋趋稳写一句。 使用提示：变化之后进入一个大致稳定的水平。 场景：曲线先升或先降，后段呈平台。",
+      "sourceRef": "ZZNing写作资料 · M08:p5稳定；M10:image1意大利；本轮补转折组合"
+    },
+    {
+      "id": "writing-task1-t40",
+      "order": 40,
+      "cue": "全年每月需求量在 20 至 30 单位之间波动。",
+      "english": "Monthly demand fluctuated between 20 and 30 units over the year.",
+      "translation": "全年每月需求量在 20 至 30 单位之间波动。",
+      "keyPhrases": [
+        "fluctuate between ... and ... / range from ... to ...",
+        "[quantity] fluctuated between [low] and [high]. / [values] ranged from [minimum] to [maximum]."
+      ],
+      "note": "fluctuate和range在此用主动形式。between搭and；from搭to。反复升降按时间排序确认，范围按最小与最大值确认。 练习：自拟五个月数值20、30、22、28、21，用一句概括反复变化范围。 使用提示：fluctuate描述反复升降；range给出一组数值的上下限。 场景：连续时点反复变化可用fluctuate；需要概括多项观测的范围可用range。",
+      "sourceRef": "ZZNing写作资料 · M08:p5波动；本轮补范围用法"
+    },
+    {
+      "id": "writing-task1-t41",
+      "order": 41,
+      "cue": "这个数字从 40 跌至 20 的低点，然后再次上升至 35。",
+      "english": "The figure fell from 40 to a low of 20, before rising again to 35.",
+      "translation": "这个数字从 40 跌至 20 的低点，然后再次上升至 35。",
+      "keyPhrases": [
+        "reach a low of ... before rising again",
+        "[quantity] fell to a low of [B] in [year] before rising again to [C]."
+      ],
+      "note": "a low of后接数值；before后用-ing。recover to可表从低点回升到指定值；用partly/fully和具体数值说明恢复程度。 练习：自拟2010、2015、2020年分别40、20、35，写一句先降后升。 使用提示：先降至低点，随后回升。 场景：图中出现低谷，后续值重新上升。",
+      "sourceRef": "ZZNing写作资料 · M08:p5最低点；本轮补先降后升组合"
+    },
+    {
+      "id": "writing-task1-t42",
+      "order": 42,
+      "cue": "2007 年，英国的数字最高，其次是意大利，人均摄入量略低于 8 吨。",
+      "english": "In 2007, the UK had the highest figure, followed by Italy at just under eight tonnes per person.",
+      "translation": "2007 年，英国的数字最高，其次是意大利，人均摄入量略低于 8 吨。",
+      "keyPhrases": [
+        "be followed by / rank second",
+        "A had the highest figure, followed by B at [value]. / B ranked second at [value]."
+      ],
+      "note": "followed by B省略了与前面共享的比较指标；数值紧跟B。先在句中明确年份和指标，再排列对象。 练习：用2007年CO2图写意大利排名及约数。 使用提示：按数值顺序交代第二项或后续项。 场景：同一时间截面需要从大到小组织类别。",
+      "sourceRef": "ZZNing写作资料 · M08:p9静态排序；M10:image1"
+    },
+    {
+      "id": "writing-task1-t43",
+      "order": 43,
+      "cue": "2007 年，英国人均排放量比葡萄牙高出约 3.5 吨。",
+      "english": "In 2007, the UK figure was approximately 3.5 tonnes per person higher than Portugal’s.",
+      "translation": "2007 年，英国人均排放量比葡萄牙高出约 3.5 吨。",
+      "keyPhrases": [
+        "be X units higher/lower than",
+        "The figure for A was [difference + unit] higher/lower than that for B."
+      ],
+      "note": "difference前可加about/approximately。figure单数回指用that；figures复数回指用those。百分比数值之差用T44。 练习：自拟A=80、B=55吨，写A高出多少。 使用提示：两项指标相差明确数量。 场景：同一时点、同一单位的两项数值可直接相减。",
+      "sourceRef": "ZZNing写作资料 · M08:p9、p11比较；M10:image1"
+    },
+    {
+      "id": "writing-task1-t44",
+      "order": 44,
+      "cue": "比例从40%上升到50%，提升了十个百分点。",
+      "english": "The proportion rose from 40% to 50%, an increase of ten percentage points.",
+      "translation": "比例从40%上升到50%，提升了十个百分点。",
+      "keyPhrases": [
+        "an increase of ... percentage points",
+        "The proportion rose from [A%] to [B%], an increase of [B−A] percentage points."
+      ],
+      "note": "百分点差＝终点百分比数值−起点百分比数值。相对增幅＝差值÷起点×100%；40%→50%的相对增幅为25%。两种量分别写清名称。 练习：占比30%→45%，写百分点变化，再算相对增幅。 使用提示：两个百分比数值之间的差，以百分点计。 场景：起点和终点都是百分比，需报告占比变动。",
+      "sourceRef": "ZZNing写作资料 · M08:p4占比；本轮补充数学与语言说明"
+    },
+    {
+      "id": "writing-task1-t45",
+      "order": 45,
+      "cue": "用水量减半，从每人每天 120 升降至 60 升。",
+      "english": "Water consumption halved from 120 to 60 litres per person per day.",
+      "translation": "用水量减半，从每人每天 120 升降至 60 升。",
+      "keyPhrases": [
+        "double / halve",
+        "[quantity] doubled from [A] to [2A]. / [quantity] halved from [A] to [A÷2]."
+      ],
+      "note": "double与halve在此可直接作趋势动词；过去式doubled/halved。to给最终值，from给起点；精确倍数由数值计算支撑。 练习：访客20,000→40,000，用doubled写一句，并说明增量。 使用提示：增至原来的两倍；减至原来的一半。 场景：同一指标前后数值满足明确的倍数关系。",
+      "sourceRef": "ZZNing写作资料 · M08:p11倍数；本轮补动态倍数"
+    },
+    {
+      "id": "writing-task1-t46",
+      "order": 46,
+      "cue": "食品和住房合计占家庭支出的70%。剩下的30%用于其他项目。",
+      "english": "Food and housing together accounted for 70% of household spending. The remaining 30% was spent on other items.",
+      "translation": "食品和住房合计占家庭支出的70%。剩下的30%用于其他项目。",
+      "keyPhrases": [
+        "together account for ... / the remaining ...",
+        "A and B together accounted for [combined share] of [total]. The remaining [share] was accounted for by C."
+      ],
+      "note": "合计前确认类别可相加、分母一致且覆盖关系清楚。the remaining 30%回指前句同一个总体。各部分按图给的分类核总和。 练习：自拟份额A40%、B35%、C25%，用together与remaining各写一句。 使用提示：两项合计占某份额；其余部分占剩余份额。 场景：类别共同构成同一个总量，适合按大类分组。",
+      "sourceRef": "ZZNing写作资料 · M08:p4、p9份额；本轮补分组写法"
+    },
+    {
+      "id": "writing-task1-t47",
+      "order": 47,
+      "cue": "2000年至2020年间，人口净增20万。",
+      "english": "The population showed a net increase of 200,000 between 2000 and 2020.",
+      "translation": "2000年至2020年间，人口净增20万。",
+      "keyPhrases": [
+        "a net increase/decrease of ...",
+        "Between [year A] and [year B], [quantity] showed a net increase/decrease of [difference]."
+      ],
+      "note": "先比较首末两点计算净差；细节段按图可见时点展开。需要描述过程时，依据中间观测值选择gradually、fluctuated或转折结构。 练习：自拟某值2000年80、2020年100，图仅给这两点。用net increase写一句。 使用提示：以终点减起点得到的净增量或净减量。 场景：图只给两个时间截面，或overview需要概括整个时期的净变化。",
+      "sourceRef": "ZZNing写作资料 · M08:p11两时点图；本轮补净变化句架"
+    },
+    {
+      "id": "writing-task1-t48",
+      "order": 48,
+      "cue": "在此阶段，鱼要么被冷冻，要么被装入罐头中。",
+      "english": "At this stage, the fish are either frozen or packed into cans.",
+      "translation": "在此阶段，鱼要么被冷冻，要么被装入罐头中。",
+      "keyPhrases": [
+        "be divided into ... streams / be either ... or ...",
+        "At this stage, [input] is divided into [number] streams. / [items] are either [treatment A] or [treatment B]."
+      ],
+      "note": "分流两路的材料可分别作后续主语；替代处理用either...or连接平行的过去分词。图若显示汇合，接then combined交代重新合流。 练习：自拟流程：水分两路，各经过过滤器，随后合流入水箱。写2句。 使用提示：流程在某节点分成数条处理路径，或选择一种处理方式。 场景：箭头明确给出分流、替代路径，或后续合流。",
+      "sourceRef": "ZZNing写作资料 · M08:p15制糖替代收割；本轮扩展分流与合流"
+    },
+    {
+      "id": "writing-task1-t49",
+      "order": 49,
+      "cue": "当新生产的瓶子被丢弃并收集时，回收循环可以再次开始。",
+      "english": "The recycling cycle can begin again when the newly produced bottles are discarded and collected.",
+      "translation": "当新生产的瓶子被丢弃并收集时，回收循环可以再次开始。",
+      "keyPhrases": [
+        "the cycle repeats / return to the beginning of the process",
+        "The cycle repeats when [material/product] returns to [earlier stage]."
+      ],
+      "note": "cycle作名词；repeat作动词。先指出回流的具体物料和返回节点，再描述下一轮；本批回收图可追踪新瓶进入回收端。 练习：塑料瓶回收图中，新瓶用完后再次收集。用cycle写一句。 使用提示：处理结果回到先前阶段，开始下一轮。 场景：流程有返回箭头，或生命周期各阶段形成闭环。",
+      "sourceRef": "ZZNing写作资料 · M08:p19返回箭头；本轮补循环语言"
+    },
+    {
+      "id": "writing-task1-t50",
+      "order": 50,
+      "cue": "咖啡馆位于图书馆对面，穿过主干道。",
+      "english": "The café is opposite the library, across the main road.",
+      "translation": "咖啡馆位于图书馆对面，穿过主干道。",
+      "keyPhrases": [
+        "adjacent to / opposite",
+        "A was built adjacent to B. / A is opposite B, across [road/space]."
+      ],
+      "note": "adjacent通常作形容词配to；opposite在此作介词直接接地标。把参照物与中间道路一起写，有助于定位。 练习：自拟图：停车场紧邻车站；咖啡馆位于图书馆隔街对面。各写一句。 使用提示：紧邻某地标；位于某地标对面。 场景：地图上有清楚的相邻或相对位置关系。",
+      "sourceRef": "ZZNing写作资料 · M08:p20、p26方位；本轮补相邻关系"
+    },
+    {
+      "id": "writing-task1-t51",
+      "order": 51,
+      "cue": "图书馆向东扩建，新增阅览室。",
+      "english": "The library was extended to the east, with a new reading room added.",
+      "translation": "图书馆向东扩建，新增阅览室。",
+      "keyPhrases": [
+        "be extended to the ... / an extension was added",
+        "[building/road] was extended to the [direction]. / An extension was added to the [side] of [building]."
+      ],
+      "note": "extend为及物动词时可组成was extended；to the east说明延伸方向。面积倍数可由题图的尺寸或比例数据另行支持。 练习：自拟有指南针地图：学校北侧加一座翼楼。用extension写一句。 使用提示：建筑或道路向某方向延伸，或增加新部分。 场景：地图画出新增的建筑轮廓、翼楼或道路延伸段。",
+      "sourceRef": "ZZNing写作资料 · M08:p26延伸和扩建；本轮补用途承接"
+    },
+    {
+      "id": "writing-task1-t52",
+      "order": 52,
+      "cue": "2010年，公共停车场可经环路进入。",
+      "english": "In 2010, the public car park could be accessed via Ring Road.",
+      "translation": "2010年，公共停车场可经环路进入。",
+      "keyPhrases": [
+        "be accessed via / be connected to ... by ...",
+        "A can be accessed via B. / A is connected to B by [route]."
+      ],
+      "note": "be accessed强调可到达的设施；via后接经过的路径；by后在连接句中写连接设施。过去图用could be accessed/was connected。 练习：用医院图写公共停车场的通达路线。 使用提示：经某入口或道路到达；通过某路径与另一处连接。 场景：地图清楚标出道路、入口和连接关系。",
+      "sourceRef": "ZZNing写作资料 · M08:p21–22医院道路；p26连接表达"
+    }
+  ]
+}

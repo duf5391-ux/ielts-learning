@@ -1,25 +1,32 @@
-import {initializeMotion} from './motion.js?v=509356376181';
-import {installHostBridge} from './host-bridge.js?v=509356376181';
-import {currentMixedQuestion} from './mixed-practice.js?v=509356376181';
-import {importMarkedBank} from './engine.js?v=509356376181';
-import {loadEnglishDictionary,englishMeaning} from './english-dictionary.js?v=509356376181';
-import {appearanceControl,initializeAppearance,refreshAppearance} from './appearance.js?v=509356376181';
-import {createTranslations,createTranslationView} from './translations.js?v=509356376181';
-import {ensureDailyPlan,createState,startSession,startGroupedSession,newWords,dueWords,unfinishedWords,getBankPending,prioritizeBankWords,compareBankWords,mergeStudyWords,importWordBank,act,getStats,getCurrentView,getSessionStatus} from './engine.js?v=509356376181';
-import {createStore} from './storage.js?v=509356376181';
-import {createAccount} from './account.js?v=509356376181';
-import {config} from './config.js?v=509356376181';
-import {createCorpus,corpusWithBank,rotateMemoryPassages,memorySnippet} from './corpus.js?v=509356376181';
-import {createLookup,wordTokens,normalizeLookupTerm} from './lookup.js?v=509356376181';
-import {importListening,listeningSelection,dictationQueue,createPronunciation,withListeningAudio} from './listening.js?v=509356376181';
-import {listeningEntry,listeningPage,listeningLearning,listeningResults} from './listening-view.js?v=509356376181';
+import {guardComposition} from './listening-mini-question.js';
+import {resolveRecording,playRecording} from './public-media.js?v=20261118';
+import {NEW_WORD_CONFIG} from './listening-config.js';
+import {createListeningFlowController} from './listening-flow-controller.js';
+import {withJiufenListening,withJiufenHotlist,hotlistBatch,jiufenBatch,setJiufenAffixes} from './jiufen.js';
+import {initializeMotion} from './motion.js?v=33cd379debda';
+import {installHostBridge} from './host-bridge.js?v=33cd379debda';
+import {currentMixedQuestion} from './mixed-practice.js?v=33cd379debda';
+import {importMarkedBank} from './engine.js?v=synonyms-r6-20261116';
+import {loadEnglishDictionary,englishMeaning} from './english-dictionary.js?v=33cd379debda';
+import {appearanceControl,initializeAppearance,refreshAppearance} from './appearance.js?v=33cd379debda';
+import {createTranslations,createTranslationView} from './translations.js?v=33cd379debda';
+import {ensureDailyPlan,createState,startSession,startGroupedSession,newWords,dueWords,unfinishedWords,getBankPending,prioritizeBankWords,compareBankWords,mergeStudyWords,importWordBank,act,getStats,getCurrentView,getSessionStatus} from './engine.js?v=synonyms-r6-20261116';
+import {createStore} from './storage.js?v=synonyms-r6-20261116';
+import {createAccount} from './account.js?v=33cd379debda';
+import {config} from './config.js?v=33cd379debda';
+import {createCorpus,corpusWithBank,rotateMemoryPassages,memorySnippet} from './corpus.js?v=33cd379debda';
+import {createLookup,wordTokens,normalizeLookupTerm} from './lookup.js?v=33cd379debda';
+import {importListening,listeningSelection,dictationQueue,createPronunciation,withListeningAudio,withAuthenticListening,authenticQuestion,authenticPracticeWords} from './listening.js?v=33cd379debda';
+import {listeningEntry,listeningPage,listeningLearning,listeningResults} from './listening-view.js?v=33cd379debda';
+
+import {loadSynonymBook,isSynonymSession,categoryFromRoute,synonymWordsFor,synonymRound,isLegacySynonymSession,synonymCatalogue,synonymLearningContent} from './synonym-learning.js?v=synonyms-r6-20261116';
 
 const app=document.querySelector('#app'),dialog=document.querySelector('#dialog');
 const icons={back:'<path d="m14 5-7 7 7 7"/>',next:'<path d="m10 5 7 7-7 7"/>',close:'<path d="m6 6 12 12M18 6 6 18"/>',star:'<path d="m12 3 2.8 5.7 6.3.9-4.5 4.4 1.1 6.2L12 17.3l-5.7 2.9 1.1-6.2-4.5-4.4 6.3-.9Z"/>',note:'<path d="M14 4H5v16h14v-9M9 14l1-4 8-8 4 4-8 8Z"/>',sound:'<path d="M4 9v6h4l5 4V5L8 9ZM17 8c3 2 3 6 0 8m3-11c5 4 5 10 0 14"/>',pause:'<path d="M8 5v14M16 5v14"/>',more:'<circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/>',check:'<path d="m5 12 4 4L19 6"/>',light:'<path d="M8 16c0-2-3-3-3-7a7 7 0 0 1 14 0c0 4-3 5-3 7ZM9 20h6M10 23h4"/>'};
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const icon=(name,label,action,extra='')=>`<button type="button" class="icon-button ${extra}" aria-label="${esc(label)}" title="${esc(label)}" data-action="${action}"><svg viewBox="0 0 24 24" aria-hidden="true">${icons[name]||icons.more}</svg></button>`;
 const button=(label,action,cls='',extra='')=>`<button type="button" class="button ${cls}" data-action="${action}" ${extra}>${label}</button>`;
-const names={learn:'新词学习',review:'到期复习',practice:'速刷',spelling:'拼写练习',dictation:'听力听写'};
+const names={learn:'新词学习',review:'到期复习',practice:'速刷',spelling:'拼写练习',dictation:'听力必会单词'};
 let collection,baseData,baseWords=[],baseIds=new Set(),lookupEngine=null,lookupPromise=null,bankFingerprint=null,encounter=null,encounterRequest=0,bankFilter='unknown',bankSearch='',corpus,words=[],legacyWords=[],queryTopic='',wordSort='topic',store,account,accountSession={status:'checking'},route=location.hash.slice(1).split('?')[0]||'home',filter='all',search='',toastTimer,modalWordId=null,selectedScope=null,quietPending=0,scrollTimer;
 let listeningWords=[],listeningLoadError='',listeningSeed=null,seedImportRun=null;
 try{const raw=new URLSearchParams(location.hash.split('?')[1]||'').get('import');if(raw)listeningSeed=JSON.parse(atob(raw.replace(/-/g,'+').replace(/_/g,'/')));}catch{listeningLoadError='本次勾选链接不完整，请重新打开对话中的入口。';}
@@ -28,9 +35,10 @@ const decodeBankSeed=raw=>JSON.parse(new TextDecoder('utf-8',{fatal:true}).decod
 try{const raw=new URLSearchParams(location.hash.split('?')[1]||'').get('words');if(raw)bankSeed=decodeBankSeed(raw);}catch{bankSeedError='勾选链接不完整，请重新打开保存的入口。';}
 const encodeSeed=value=>btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(value)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
 const seedFragment=()=>{const params=new URLSearchParams();if(listeningSeed)params.set('import',encodeSeed(listeningSeed));if(bankSeed)params.set('words',encodeSeed(bankSeed));return params.size?'?'+params.toString():'';};
-const allStudyWords=()=>[...words,...listeningWords];
+let synonymBook,synonymWords=[],synonymLegacyWords=[];
+const allStudyWords=()=>[...words,...listeningWords,...synonymWords,...synonymLegacyWords];
 let bridge;
-const wordById=id=>words.find(w=>w.id===id)||listeningWords.find(w=>w.id===id)||legacyWords.find(w=>w.id===id);
+const wordById=id=>words.find(w=>w.id===id)||listeningWords.find(w=>w.id===id)||synonymWords.find(w=>w.id===id)||synonymLegacyWords.find(w=>w.id===id)||legacyWords.find(w=>w.id===id);
 const pronunciation=createPronunciation();let listeningAudio={busy:false,error:''},audioEpoch=0;
 function stopListeningAudio(){audioEpoch++;pronunciation.cancel();listeningAudio={busy:false,error:''};}
 function listeningState(){try{return listeningSeed?importListening(state(),listeningSeed,listeningWords):state();}catch{return state();}}
@@ -64,27 +72,51 @@ function bankImportNotice(){
  if(!bankSeed&&!bankSeedCount)return '';
  return `<p class="info-block" role="status">${bankSeedCount?`已载入 ${bankSeedCount} 个勾选词。${store.identity?.uid?'已合并到生词本，已有学习进度保留。':'登录后保存到你的账号；这个入口可重新打开。'}`:'正在载入勾选词…'}</p>`;
 }
-async function playListening(){
+async function playListening(kind='auto'){
  const s=state().session,w=view().word;if(!s||s.mode!=='dictation'||s.paused||!w||!['memory','spelling'].includes(s.phase))return;
  const owner=identityEpoch,token=++audioEpoch,guard={type:'DICTATION_HEARD',sessionId:s.id,wordId:w.id,round:s.spellingRound,spellingIndex:s.spellingIndex};
  listeningAudio={busy:true,error:''};render();
- try{if(!w.audio)throw Error('听力音源信息暂未加载，请刷新重试。');
-  const audioURL=new URL('../data/listening-audio/'+w.id+'.wav',import.meta.url);audioURL.searchParams.set('v',w.audio.sha256.slice(0,16));
-  await pronunciation.play(w.term,w.audio.locale,audioURL.href);if(owner!==identityEpoch||token!==audioEpoch)return;
-  listeningAudio={busy:false,error:''};if(s.phase==='spelling')await update(guard);else render();
+ try{
+  const question=s.phase==='spelling'||!w.audio?authenticQuestion(w,s):null;
+  if(s.phase==='spelling'&&s.plan.listeningQuestions?.[w.id]&&!question)throw Error('正在恢复这道真题的录音与题目，请刷新重试。');
+  const recording=question?(kind==='answer'||s.phase==='memory'?question.answerAudio||question.audio:question.audio):w.audio;
+  if(!recording)throw Error('当前词的录音正在补充，真题语料准备完成后即可播放。');
+  const playback=await resolveRecording(recording,question?recording.file:'data/listening-audio/'+w.id+'.wav');
+  const current=()=>owner===identityEpoch&&token===audioEpoch;
+  await playRecording(playback,(url,slice)=>pronunciation.play(w.term,w.audio?.locale||'en-GB',url,slice),current);if(!current())return;
+  listeningAudio={busy:false,error:''};if(s.phase==='spelling'&&kind!=='answer')await update(guard);else render();
  }catch(e){if(owner===identityEpoch&&token===audioEpoch){listeningAudio={busy:false,error:e.message};render();}}
 }
 async function beginListening(kind='new'){
  await applyListeningSeed();
- const selected=dictationQueue(state(),listeningWords,Date.now(),undefined,kind);
+ const due = dictationQueue(state(), listeningWords, Date.now(), undefined, 'review');
+ if (due.length) kind = 'review';
+ const selected = kind === 'review' ? due :
+  dictationQueue(state(), listeningWords, Date.now(), NEW_WORD_CONFIG.maximumPretests, kind);
  if(!selected.length){toast(kind==='review'?'现在没有到期的听力词。':'已选新词已学完，可以复习或再挑一小页。');return;}
  await begin('dictation',selected,kind);
 }
 async function handleListening(action,el){
+ if (await flowController.handle(action)) return true;
  switch(action){
  case'listening':closeDialog();goto('listening');return true;
  case'listen-start':await beginListening();return true;
  case'listen-review':await beginListening('review');return true;
+ case'listen-hotlist-start':{
+  const owner=identityEpoch,selected=hotlistBatch(listeningWords,el.dataset.unit);if(!selected.length)return true;
+  await store.update(s=>selected.reduce((next,w)=>importListening(next,{id:w.listeningQuestionId,selectedIds:[w.id],reviewedIds:[w.id]},listeningWords),s));
+  if(owner!==identityEpoch)return true;
+  await begin('dictation',selected,'hotlist',true);return true;
+ }
+ case'listen-jiufen-affix':
+ case'listen-jiufen-start':
+ case'listen-authentic-start':{
+  const owner=identityEpoch;
+  const selected=action==='listen-jiufen-affix'?jiufenBatch(state(),listeningWords.filter(w=>!w.jiufen||JSON.parse(el.dataset.words).includes(w.id))):action==='listen-jiufen-start'?jiufenBatch(state(),listeningWords):authenticPracticeWords(state(),listeningWords.filter(w=>!w.jiufen));if(!selected.length)return true;
+  await store.update(s=>selected.reduce((next,w)=>importListening(next,{id:w.authentic.questionId,selectedIds:[w.id],reviewedIds:[w.id]},listeningWords),s));
+  if(owner!==identityEpoch)return true;
+  await begin('dictation',selected,'new',true);return true;
+ }
  case'listen-screen':await applyListeningSeed();await store.update(s=>listeningSelection(s,listeningWords,{type:'open'}));render();document.querySelector('[data-listen-choice]')?.focus();return true;
  case'listen-selection-later':{const selection=document.querySelector('.listen-selection');if(selection){selection.open=false;selection.querySelector('summary')?.focus();}return true;}
  case'listen-confirm-next':
@@ -106,6 +138,7 @@ async function handleListening(action,el){
  }
  case'listen-back':stopListeningAudio();await update({type:'PAUSE'});goto('listening');return true;
  case'listen-play':await playListening();return true;
+ case'listen-play-answer':if(state().session?.spellingRevealed)await playListening('answer');return true;
  case'listen-learn-next':stopListeningAudio();await update({type:'DICTATION_LEARN_NEXT',wordId:el.dataset.word,sessionId:el.dataset.session});if(state().session?.phase==='spelling')void playListening();return true;
  case'listen-history':{const attempts=state().history.filter(e=>e.type==='spelling'&&e.mode==='dictation'&&e.sessionId===el.dataset.id);openDialog('听写结果',listeningResults(attempts,listeningWords));return true;}
  default:return false;
@@ -118,7 +151,7 @@ function translationState(p){return sentenceTranslation.select(translationKey(p)
 async function toggleTranslation(){const list=activeParagraphs(),p=list[passagePage(list)];if(p)await sentenceTranslation.toggle(translationKey(p),p.text);}
 function translationMarkup(p){const t=translationState(p);return `<div class="sentence-meaning"><button class="text-btn" data-action="sentence-meaning" aria-expanded="${t.open}" aria-controls="sentence-translation">${t.open?'收起句意':'显示句意'}</button>${t.open?`<div id="sentence-translation" class="sentence-translation" aria-live="polite">${t.status==='ready'?`<p>${esc(t.entry.zh)}</p><small>${t.entry.kind==='reviewed'?'参考译文':'机器参考译文'}</small>`:t.status==='loading'?'正在加载句意…':t.status==='missing'?'这条语料的译文待补。':`${esc(t.error)}，收起后可重新点击。`}</div>`:''}</div>`;}
 let identityEpoch=0,identityRenderPending=false;
-const stats=()=>getStats(state(),words);
+const stats=()=>getStats(state(),route==='stats'?[...words,...synonymWords]:words);
 const view=()=>getCurrentView(state(),allStudyWords());
 function toast(text){const t=document.querySelector('#toast');t.textContent=text;t.classList.add('toast-show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('toast-show'),3600);}
 function goto(value){route=value;location.hash=value+seedFragment();render();window.scrollTo(0,0);}
@@ -132,7 +165,7 @@ const navIcons={home:'<path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/>',b
 const navSvg=name=>`<svg viewBox="0 0 24 24" aria-hidden="true">${navIcons[name]}</svg>`;
 function shell(body){
  const signed=accountSession.status==='signed-in',labels={home:'学习',book:'语境词本',listening:'听力必会单词',bank:'我的生词',stats:'学习记录',settings:'设置'};
- return `<div class="shell"><aside class="sidebar"><a class="brand" href="#home"><span class="brand-icon">a</span><span>语境</span></a><nav class="nav-links" aria-label="主导航">${['home','listening','book','bank','stats'].map(r=>`<a class="nav-link ${route===r?'active':''}" href="#${r}" ${route===r?'aria-current="page"':''}>${navSvg(r)}<span>${labels[r]}</span></a>`).join('')}</nav><div class="sidebar-bottom"><a class="nav-link ${route==='settings'?'active':''}" href="#settings" aria-label="设置">${navSvg('settings')}<span>设置</span></a>${config.hostEntry?`<a class="host-link" target="_top" href="${esc(globalThis.parent&&globalThis.parent!==globalThis?'/#study':config.hostEntry)}">← 返回学习网站</a>`:''}</div></aside><div class="workspace"><header class="nav"><div class="workspace-location"><span>我的学习空间</span><b>/</b>${labels[route]||'学习'}</div><div class="workspace-tools">${syncButton()}${appearanceControl()}<button class="account" data-action="account"><span class="account-avatar" aria-hidden="true">${signed?'我':'访'}</span>${accountLabel()}</button></div></header>${body}</div></div>`;
+ return `<div class="shell"><aside class="sidebar"><a class="brand" href="#home"><span class="brand-icon">a</span><span>语境</span></a><nav class="nav-links" aria-label="主导航">${['home','listening','book','bank','stats'].map(r=>`<a class="nav-link ${route===r?'active':''}" href="#${r}" ${route===r?'aria-current="page"':''}>${navSvg(r)}<span>${labels[r]}</span></a>`).join('')}<div class="nav-divider" role="separator"></div><a class="nav-link ${route==='reading'||route.startsWith('reading/')?'active':''}" href="#reading" ${route==='reading'||route.startsWith('reading/')?'aria-current="page"':''}>${navSvg('book')}<span>阅读</span></a><a class="nav-link ${route.startsWith('synonyms')?'active':''}" href="#synonyms">${navSvg('book')}<span>同义替换</span></a></nav><div class="sidebar-bottom"><a class="nav-link ${route==='settings'?'active':''}" href="#settings" aria-label="设置">${navSvg('settings')}<span>设置</span></a>${config.hostEntry?`<a class="host-link" target="_top" href="${esc(globalThis.parent&&globalThis.parent!==globalThis?'/#study':config.hostEntry)}">← 返回学习网站</a>`:''}</div></aside><div class="workspace"><header class="nav"><div class="workspace-location"><span>我的学习空间</span><b>/</b>${labels[route]||(route.startsWith('synonyms')?'同义替换':'学习')}</div><div class="workspace-tools">${syncButton()}${appearanceControl()}<button class="account" data-action="account"><span class="account-avatar" aria-hidden="true">${signed?'我':'访'}</span>${accountLabel()}</button></div></header>${body}</div></div>`;
 }
 function countMetric(label,num,hint=''){return `<div class="metric"><small>${label}</small><div class="number">${num}</div>${hint?`<div class="hint">${hint}</div>`:''}</div>`;}
 function resumeProgress(s){
@@ -141,10 +174,10 @@ function resumeProgress(s){
 }
 function home(){
  const s=stats(),originalStats=getStats(state(),baseWords.length?baseWords:words),scopedStats=getStats(state(),corpus.ranked(queryTopic).filter(w=>w.passages.length)),pending=getSessionStatus(state())==='pending';
- return shell(`<main class="home"><div class="home-head"><div><h1>今天，学一点。</h1><p class="subtle">${new Date().toLocaleDateString('zh-CN',{month:'long',day:'numeric',weekday:'long'})}</p></div><button class="text-btn" data-action="about">词本说明</button></div>${pending?`<div class="resume-strip"><div><strong>接着上次学</strong><span>${names[state().session.mode]} · ${resumeProgress(state().session)}</span></div><button class="button primary" data-action="resume">继续这一轮</button></div>`:''}<div class="study-paths">${listeningEntry(listeningState())}<section class="context-entry"><div class="path-heading"><span class="path-icon">${navSvg('book')}</span><div><h2>语境记忆</h2><p>在原文里理解词义，再检验拼写。</p></div><button class="text-btn" data-action="book" aria-label="打开语境词本">↗</button></div><div class="path-metrics"><div><strong>${Math.min(scopedStats.newRemaining,s.dailyNewRemaining)+scopedStats.unfinished}</strong><span>今日待学</span></div><div><strong>${scopedStats.due}</strong><span>到期复习</span></div><button class="text-btn" data-action="settings">调整计划</button></div><div class="path-actions">${button('开始学习','start-learn',pending?'':'primary')}${button(scopedStats.due?`复习全部到期 · ${scopedStats.due} 词`:'暂无到期复习','start-review','',scopedStats.due?'':'disabled')}</div><div class="path-foot" data-daily-plan><span>每日新增 ${s.dailyPlan.target} 词 · 未完成内容持续结转</span><span>今日完成 ${s.todayCompleted} / ${s.dailyPlan.total} 词</span><span>复习按到期数量，可随时暂停</span></div><div class="collection-progress" title="${esc(collection.title)}"><span>原词表 ${originalStats.total} 词</span><div class="progress-track"><span style="width:${originalStats.completionPercent}%"></span></div><span>已学 ${originalStats.learned} / ${originalStats.total}</span></div></section></div>${frequencyPanel()}<div class="home-bottom">${bankSummary()}<div class="overview"><div><strong>${s.familiar}</strong><span>熟词</span></div><div><strong>${s.favorites}</strong><span>收藏</span></div><div><strong>${s.completedSessions}</strong><span>完成轮次</span></div></div></div><p class="home-save-note">${accountSession.status==='signed-in'?'学习记录自动保存到当前账号。':'当前为试学，登录后可保存学习记录。'}</p></main>`);
+ return shell(`<main class="home"><div class="home-head"><div><h1>今天，学一点。</h1><p class="subtle">${new Date().toLocaleDateString('zh-CN',{month:'long',day:'numeric',weekday:'long'})}</p></div><button class="text-btn" data-action="about">词本说明</button></div>${pending?`<div class="resume-strip"><div><strong>接着上次学</strong><span>${isSynonymSession(state().session)?'同义替换':names[state().session.mode]} · ${resumeProgress(state().session)}</span></div><button class="button primary" data-action="resume">继续这一轮</button></div>`:''}<div class="study-paths">${listeningEntry(listeningState())}<section class="context-entry"><div class="path-heading"><span class="path-icon">${navSvg('book')}</span><div><h2>语境记忆</h2><p>在原文里理解词义，再检验拼写。</p></div><button class="text-btn" data-action="book" aria-label="打开语境词本">↗</button></div><div class="path-metrics"><div><strong>${Math.min(scopedStats.newRemaining,s.dailyNewRemaining)+scopedStats.unfinished}</strong><span>今日待学</span></div><div><strong>${scopedStats.due}</strong><span>到期复习</span></div><button class="text-btn" data-action="settings">调整计划</button></div><div class="path-actions">${button('开始学习','start-learn',pending?'':'primary')}${button(scopedStats.due?`复习全部到期 · ${scopedStats.due} 词`:'暂无到期复习','start-review','',scopedStats.due?'':'disabled')}</div><div class="path-foot" data-daily-plan><span>每日新增 ${s.dailyPlan.target} 词 · 未完成内容持续结转</span><span>今日完成 ${s.todayCompleted} / ${s.dailyPlan.total} 词</span><span>复习按到期数量，可随时暂停</span></div><div class="collection-progress" title="${esc(collection.title)}"><span>原词表 ${originalStats.total} 词</span><div class="progress-track"><span style="width:${originalStats.completionPercent}%"></span></div><span>已学 ${originalStats.learned} / ${originalStats.total}</span></div></section></div>${frequencyPanel()}<p class="section-heading"><a href="../writing/catalog.html">写作工作台 →</a></p><div class="home-bottom">${bankSummary()}<div class="overview"><div><strong>${s.familiar}</strong><span>熟词</span></div><div><strong>${s.favorites}</strong><span>收藏</span></div><div><strong>${s.completedSessions}</strong><span>完成轮次</span></div></div></div><p class="home-save-note">${accountSession.status==='signed-in'?'学习记录自动保存到当前账号。':'当前为试学，登录后可保存学习记录。'}</p></main>`);
 }
 function highlight(p){let out='',at=0;for(const span of [...(p.highlight||[])].sort((a,b)=>a.start-b.start)){if(span.start<at)continue;out+=esc(p.text.slice(at,span.start))+`<mark>${esc(p.text.slice(span.start,span.end))}</mark>`;at=span.end;}return out+esc(p.text.slice(at));}
-function learningTop(s,current){const mixed=s.phase==='mixed';return `<header class="learning-top">${icon('back','返回首页并暂停','leave')}<div class="session-progress"><span>${names[s.mode]}</span><span class="thin-line"><span style="width:${mixed?s.mixedRound.progress.reduce((total,p)=>total+p.step/s.mixedRound.recipe.length,0)/s.mixedRound.wordIds.length*100:s.queue.length?((s.mode==='spelling'?s.spellingIndex:current.memoryCompleted??s.index)/s.queue.length*100):100}%"></span></span><span>${mixed?`组内练习 · ${s.mixedRound.progress.filter(p=>p.completed).length} / ${s.mixedRound.wordIds.length} 词`:current.isRetry?`本轮再记 · 还剩 ${current.memoryRemaining} 词`:`${s.phase==='memory'?current.index+1:s.phase==='spelling'?s.spellingIndex+1:s.index} / ${s.phase==='spelling'?s.spellingQueue.length:s.queue.length}`}</span></div><div class="learning-tools">${appearanceControl()}${syncButton()}${current?.word && s.phase==='memory'?icon('star','收藏当前词','favorite',state().favorites.includes(current.wordId)?'selected':'')+icon('note','写笔记','note'):''}${s.phase!=='complete'?icon('pause','暂停','pause'):''}${icon('more','更多选项','session-more')}</div></header>`;}
+function learningTop(s,current){const mixed=s.phase==='mixed';return `<header class="learning-top">${icon('back','返回首页并暂停','leave')}<div class="session-progress"><span>${isSynonymSession(s)?'同义替换':names[s.mode]}</span><span class="thin-line"><span style="width:${mixed?s.mixedRound.progress.reduce((total,p)=>total+p.step/s.mixedRound.recipe.length,0)/s.mixedRound.wordIds.length*100:s.queue.length?((s.mode==='spelling'?s.spellingIndex:current.memoryCompleted??s.index)/s.queue.length*100):100}%"></span></span><span>${mixed?`组内练习 · ${s.mixedRound.progress.filter(p=>p.completed).length} / ${s.mixedRound.wordIds.length} 词`:current.isRetry?`本轮再记 · 还剩 ${current.memoryRemaining} 词`:`${s.phase==='memory'?current.index+1:s.phase==='spelling'?s.spellingIndex+1:s.index} / ${s.phase==='spelling'?s.spellingQueue.length:s.queue.length}`}</span></div><div class="learning-tools">${appearanceControl()}${syncButton()}${current?.word && s.phase==='memory'?icon('star','收藏当前词','favorite',state().favorites.includes(current.wordId)?'selected':'')+icon('note','写笔记','note'):''}${s.phase!=='complete'?icon('pause','暂停','pause'):''}${icon('more','更多选项','session-more')}</div></header>`;}
 function meaning(word){return `<div class="meaning-panel"><div class="term-row"><span class="term">${esc(word.term)}</span>${icon('sound','朗读单词','speak-word')}<span class="phonetic">${esc(word.phonetic||'')}</span></div><p class="definition"><span class="pos">${esc(word.pos)}</span>${esc(word.meaning)}</p>${englishMeaning(word)}${word.collocations?.length?`<div class="collocations">${word.collocations.map(c=>`<span><strong>${esc(c.text)}</strong>${esc(c.meaning)}</span>`).join('')}</div>`:''}${state().notes[word.id]?`<p class="reader-note">${esc(state().notes[word.id])}</p>`:''}</div>`;}
 function activeWordIds(){const s=state().session;if(!s)return[];const n=s.plan.groupSize,start=Math.floor((view().index||0)/n)*n;const ids=s.queue.slice(start,start+n),current=view().wordId;if(current&&!ids.includes(current))ids.push(current);return ids;}
 function activeParagraphs(){
@@ -178,7 +211,7 @@ function passageCard(p,v,s,index){
  return `<article class="corpus-card ${hasFocus?'has-focus':''}" data-pid="${esc(p.id)}"><div class="corpus-card-heading"><span>${String(index+1).padStart(2,'0')} · ${esc(p.topics?.join(' / ')||'文章正文')}</span><span>${hasFocus?(p.isFragment?'原文片段':'原文例句'):'本组交叉语料'}</span></div><p class="passage" lang="en" data-pid="${esc(p.id)}">${paragraphMarkup(p,v.wordId,selected)}</p><div class="source-line"><button class="source-button" data-action="source" data-pid="${esc(p.memoryParentId||p.id)}">查看上下文 · ${esc(p.sourceLabel)} ↗</button><button class="icon-button" aria-label="朗读这段语料" data-action="speak-passage" data-pid="${esc(p.id)}"><svg viewBox="0 0 24 24">${icons.sound}</svg></button></div>${translationMarkup(p)}<p class="shared-terms">${hits.map(m=>`<span class="${m.wordId===v.wordId?'current':''}">${esc(wordById(m.wordId).term)}${v.revealed?' · '+esc(wordById(m.wordId).meaning):''}</span>`).join('')}</p></article>`;
 }
 function learning(){
- const s=state().session;if(!s)return home();if(s.mode==='dictation')return listeningLearning(state(),listeningWords,listeningAudio);const v=view();let content='';
+ const s=state().session;if(!s)return home();if(s.mode==='dictation')return listeningLearning(state(),listeningWords,listeningAudio);const v=view();if(isSynonymSession(s))return `<div class="learning syn-learning">${learningTop(s,v)}${synonymLearningContent(synonymBook,state(),v)}</div>`;let content='';
  if(!lookupEngine&&s.queue.some(id=>state().wordBank?.[id]))content='<main class="loading">正在恢复个人词库的原文句子…</main>';
  else if(s.paused)content=`<main class="paused"><span class="eyebrow">TAKE A BREATH</span><h1>休息一下</h1><p>继续时，回到刚才的语料。</p>${button('继续学习','resume','primary')}</main>`;
  else if(s.phase==='complete')content=complete(s);
@@ -227,7 +260,7 @@ function topicSelect(){return `<label class="topic-select"><span>文章话题</s
 function filteredWords(){const list=(baseWords.length?baseWords:words).filter(w=>(!search||`${w.term} ${w.meaning}`.toLowerCase().includes(search.toLowerCase()))&&(filter==='all'||filter==='favorites'&&state().favorites.includes(w.id)||filter==='notes'&&state().notes[w.id]||filter==='new'&&newWords(state(),[w]).length||filter==='familiar'&&state().progress[w.id]?.status==='familiar'||filter==='learned'&&Number.isFinite(state().progress[w.id]?.introducedAt)));return corpus.ranked(queryTopic,list,wordSort);}
 function frequencyPanel(){const available=corpus.ranked(queryTopic,baseWords.length?baseWords:words,wordSort).filter(w=>w.passages.length),list=newWords(state(),available).slice(0,6);return `<section class="frequency-panel"><div class="section-heading"><div><h2>语境词本 · ${esc(queryTopic||'接下来学习的词')}</h2><p class="subtle">${queryTopic?'按文章话题相关性选词':'按原词表顺序学习'} · ${newWords(state(),available).length} 个可学新词</p></div>${topicSelect()}</div><div class="frequency-preview">${list.length?list.map(w=>`<button data-action="word-detail" data-word="${esc(w.id)}"><strong>${esc(w.term)}</strong><span>${w.passages.filter(p=>!queryTopic||p.topics.includes(queryTopic)).length} 段${queryTopic?'本话题':''}语料</span><small>${esc(w.meaning)}</small></button>`).join(''):'<p class="empty">这个话题已没有可学新词，可以换个话题。</p>'}</div><div class="frequency-footer"><span class="subtle">“会”直接跳过并补入新词，不占每日名额。</span><button class="text-btn" data-action="book">查看${queryTopic?'本话题单词':'全部 303 词'} →</button></div></section>`;}
 
-function book(){const list=filteredWords();return shell(`<main class="content"><div class="page-title"><div><h1>${esc(collection.title)}</h1></div><button class="text-btn" data-action="print">导出词表 ↗</button></div><div class="toolbar"><input class="search" type="search" placeholder="搜索单词或词义" aria-label="搜索单词或词义" value="${esc(search)}">${topicSelect()}<select class="sort-select" data-sort aria-label="词表排序"><option value="topic" ${wordSort==='topic'?'selected':''}>话题相关</option><option value="original" ${wordSort==='original'?'selected':''}>原词表顺序</option></select></div><div class="filters">${[['all','全部'],['new','未学'],['learned','已学'],['familiar','熟词'],['favorites','收藏'],['notes','笔记']].map(([id,title])=>`<button class="chip ${filter===id?'active':''}" data-action="filter" data-filter="${id}">${title}</button>`).join('')}</div><div class="section-heading" style="margin-top:24px"><p class="subtle">检索到 ${list.length} 词</p><div class="inline-actions">${button('速刷这些词','practice-filter')}${button('拼写这些词','spelling-filter')}</div></div><div class="word-list">${list.length?list.map(w=>`<div class="word-row"><button class="word-open" data-action="word-detail" data-word="${esc(w.id)}">${esc(w.term)}</button><span class="word-meaning">${esc(w.meaning)}</span><span class="word-status">${w.semanticFrequency?.acceptedArticleCount||0} / 132 篇<br>${w.passages.length?`${w.passages.length} 段语料`:'语料待补'}</span><button class="icon-button ${state().favorites.includes(w.id)?'selected':''}" data-action="favorite" data-word="${esc(w.id)}" aria-label="${state().favorites.includes(w.id)?'取消收藏':'收藏'} ${esc(w.term)}"><svg viewBox="0 0 24 24">${icons.star}</svg></button></div>`).join(''):'<p class="empty">没有符合当前筛选的词。<br>可以换个话题或搜索条件。</p>'}</div><p class="sample-note">原词表完整保留 303 词。频次来自已检索的 132 篇剑雅正文；补充资料中的命中另列，不加入这个分母。</p></main>`);}
+function book(){const list=filteredWords();return shell(`<main class="content"><div class="book-switch"><span>语境词本</span><a href="#synonyms">同义替换 · 分类学习 →</a></div><div class="page-title"><div><h1>${esc(collection.title)}</h1></div><button class="text-btn" data-action="print">导出词表 ↗</button></div><div class="toolbar"><input class="search" type="search" placeholder="搜索单词或词义" aria-label="搜索单词或词义" value="${esc(search)}">${topicSelect()}<select class="sort-select" data-sort aria-label="词表排序"><option value="topic" ${wordSort==='topic'?'selected':''}>话题相关</option><option value="original" ${wordSort==='original'?'selected':''}>原词表顺序</option></select></div><div class="filters">${[['all','全部'],['new','未学'],['learned','已学'],['familiar','熟词'],['favorites','收藏'],['notes','笔记']].map(([id,title])=>`<button class="chip ${filter===id?'active':''}" data-action="filter" data-filter="${id}">${title}</button>`).join('')}</div><div class="section-heading" style="margin-top:24px"><p class="subtle">检索到 ${list.length} 词</p><div class="inline-actions">${button('速刷这些词','practice-filter')}${button('拼写这些词','spelling-filter')}</div></div><div class="word-list">${list.length?list.map(w=>`<div class="word-row"><button class="word-open" data-action="word-detail" data-word="${esc(w.id)}">${esc(w.term)}</button><span class="word-meaning">${esc(w.meaning)}</span><span class="word-status">${w.semanticFrequency?.acceptedArticleCount||0} / 132 篇<br>${w.passages.length?`${w.passages.length} 段语料`:'语料待补'}</span><button class="icon-button ${state().favorites.includes(w.id)?'selected':''}" data-action="favorite" data-word="${esc(w.id)}" aria-label="${state().favorites.includes(w.id)?'取消收藏':'收藏'} ${esc(w.term)}"><svg viewBox="0 0 24 24">${icons.star}</svg></button></div>`).join(''):'<p class="empty">没有符合当前筛选的词。<br>可以换个话题或搜索条件。</p>'}</div><p class="sample-note">原词表完整保留 303 词。频次来自已检索的 132 篇剑雅正文；补充资料中的命中另列，不加入这个分母。</p></main>`);}
 function frequencyInfo(){openDialog('高频的依据',`<p>统计范围是剑桥雅思 11–21 Academic 的 44 套、132 篇阅读正文，排除题干、答案和讲解。按<strong>命中的不同文章数</strong>优先，再按出现次数排序。</p><p>只计算完整词和明确的屈折、英美拼写变体；已核对检索片段与词表基本含义的关系。同一文章出现多次，只计一篇。</p><p>这是当前材料范围内的实际频次，不是官方发布的历年考频。补充雅思阅读资料提供更多上下文，单独标来源，不抬高剑雅频次。</p>`);}
 
 function recordWordIds(run){return [...new Set(state().history.filter(e=>e.sessionId===run.sessionId&&e.type===(run.mode==='spelling'?'spelling':'memory')&&!e.undone).map(e=>e.wordId))];}
@@ -252,6 +285,12 @@ function saveDailyPlan(){
   .catch(error=>{dailyPlanRetryAt=Date.now()+30000;toast(error.message);})
   .finally(()=>{dailyPlanRun=null;});
 }
+const flowController = createListeningFlowController({
+ state, update, begin: beginListening, playAudio: playListening, stopAudio: stopListeningAudio,
+ audioBusy: () => listeningAudio.busy, owner: () => identityEpoch,
+});
+document.addEventListener('keydown', guardComposition, true);
+document.addEventListener('keydown', flowController.keyboard, true);
 function render(){
  if(!store||quietPending>0&&!identityRenderPending)return;
  const canPreserveInput=!identityRenderPending,previousInput=document.querySelector('#spelling-input, #mixed-input');
@@ -260,9 +299,23 @@ function render(){
  const menuOpen=!!document.querySelector('.appearance[open]'),scene=document.querySelector('[data-listen-scene]')?.dataset.listenScene;
  const themeFocus=focused?.closest?.('.appearance')?(focused.dataset.styleChoice?`[data-style-choice="${focused.dataset.styleChoice}"]`:focused.dataset.themeChoice?`[data-theme-choice="${focused.dataset.themeChoice}"]`:focused.matches('[data-theme-auto]')?'[data-theme-auto]':'.appearance>summary'):null;
  refreshAppearance(route==='learn'&&!!state().session&&state().session.phase!=='complete');
+  if(route==='reading'||route.startsWith('reading/')){
+   const readingRoute=route,readingOwner=accountSession.status==='signed-in'?accountSession.user.owner:'';
+   const previousReading=document.querySelector('[data-reading-root]');
+   app.innerHTML=shell('<main class="content reading" data-reading-root><p>正在加载阅读材料…</p></main>');
+   let root=app.querySelector('[data-reading-root]');
+   if(canPreserveInput&&previousReading?.dataset.readingRoute===readingRoute&&previousReading.dataset.readingOwner===readingOwner){root.replaceWith(previousReading);root=previousReading;}
+   root.dataset.readingRoute=readingRoute;root.dataset.readingOwner=readingOwner;
+   app.querySelector('.workspace-location').lastChild.textContent='阅读';
+   import('../reading/view.js').then(({renderReading})=>{
+    if(root.isConnected&&route===readingRoute)return renderReading(root,readingRoute,{ensureLookup,importSeedForOwner,getAccountSession:()=>accountSession,toast});
+   }).catch(error=>{if(root.isConnected)root.textContent=error.message;});
+   return;
+  }
  const previous=document.querySelector('.corpus-reader'),oldKey=previous?.dataset.readerKey,top=previous?.scrollTop||0;
- syncBank();queryTopic=state().settings.studyTopic||'';const active=route==='learn';if(!active||state().session?.phase!=='memory'||state().session?.paused)sentenceTranslation.select(null,'');app.innerHTML=active?learning():route==='book'?book():route==='bank'?bankPage():route==='listening'?shell(listeningPage(listeningState(),listeningWords,{importPending:!!listeningSeed,loadError:listeningLoadError,persistent:!!store.identity?.uid})):route==='stats'?records():route==='settings'?settings():home();
+ syncBank();queryTopic=state().settings.studyTopic||'';const active=route==='learn';if(!active||state().session?.phase!=='memory'||state().session?.paused)sentenceTranslation.select(null,'');app.innerHTML=active?learning():route==='synonyms'||route.startsWith('synonyms/')?shell(synonymCatalogue(synonymBook,state(),categoryFromRoute(route))):route==='book'?book():route==='bank'?bankPage():route==='listening'?shell(listeningPage(listeningState(),listeningWords,{importPending:!!listeningSeed,loadError:listeningLoadError,persistent:!!store.identity?.uid})):route==='stats'?records():route==='settings'?settings():home();
  saveDailyPlan();
+ flowController.syncAudio();
  const reader=document.querySelector('.corpus-reader');
  if(reader){if(oldKey===reader.dataset.readerKey)reader.scrollTop=top;else restoreAnchor();reader.addEventListener('scroll',()=>{clearTimeout(scrollTimer);scrollTimer=setTimeout(saveAnchor,220);},{passive:true});}
  const selection=document.querySelector('.listen-selection');if(selection&&selectionOpen!==undefined)selection.open=selectionOpen;
@@ -278,17 +331,33 @@ function render(){
  else if(active&&state().session?.phase==='spelling'&&!state().session?.paused&&!menuOpen)requestAnimationFrame(()=>{if(!dialog.open&&!document.querySelector('.appearance[open]'))document.querySelector('#spelling-input')?.focus();});
 }
 async function update(action,quiet=false){if(action.type==='GRADE'){const list=activeParagraphs();action={...action,passageId:list[passagePage(list)]?.memoryParentId||list[passagePage(list)]?.id};}const beforeId=view().wordId,beforeIndex=state().session?.passageIndex;if(quiet)quietPending++;try{await store.update(s=>act(s,action,['MARK_UNKNOWN','MARK_KNOWN'].includes(action.type)?words:allStudyWords()));if(quiet)return;render();const current=view();if(state().session?.mode!=='dictation'&&state().settings.autoSpeak&&route==='learn'&&state().session?.phase==='memory'&&(beforeId!==current.wordId||beforeIndex!==state().session.passageIndex))speakCurrent(false);if(action.type==='REVEAL')requestAnimationFrame(()=>{const reader=document.querySelector('.reader');if(reader)reader.scrollTop=0;});}catch(error){toast(error.message);}finally{if(quiet)quietPending--;}}
-async function begin(mode,scope=null,listeningKind='new'){
+async function beginSynonyms(mode='learn',categoryId=categoryFromRoute(route),ids=null){
+ const category=synonymBook.categories.find(c=>c.id===categoryId);
+ if(!category){goto('synonyms');return;}
  const ownerEpoch=identityEpoch;
- if(Object.keys(state().wordBank||{}).length){await ensureLookup();syncBank();if(scope)scope=scope.map(w=>wordById(w.id)).filter(Boolean);}
+ const scope=ids?synonymWordsFor(synonymBook,categoryId).filter(w=>ids.includes(w.id)):synonymRound(synonymBook,state(),categoryId,mode);
+ if(!scope.length){toast(mode==='review'?'这一类的到期复习已完成':'这一类的本轮表达已完成');goto('synonyms/'+categoryId);return;}
+ if(getSessionStatus(state())==='pending'){
+  const previous=state().session;
+  if(isSynonymSession(previous)&&!isLegacySynonymSession(synonymBook,previous)&&previous.mode===mode&&previous.plan.categoryId===categoryId&&(!ids||previous.queue.length===ids.length&&previous.queue.every(id=>ids.includes(id)))){await handle('resume');return;}
+  selectedScope={synonyms:true,mode,categoryId,ids};
+  openDialog('还有一轮未完成',`<p>上次的判断已保存。可以继续上次，或开始“${esc(category.title)}”。</p>`,button('继续上次','resume')+button('结束上次并开始','replace-session','primary'));return;
+ }
+ await store.update(s=>startSession(s,scope,mode,Date.now(),{collectionId:'synonyms',categoryId,dailyWordIds:synonymWords.map(w=>w.id),refillSkipped:mode==='learn'}));
+ if(ownerEpoch===identityEpoch)goto('learn');
+}
+
+async function begin(mode,scope=null,listeningKind='new',exactListeningScope=false){
+ const ownerEpoch=identityEpoch;
+ if(Object.keys(state().wordBank||{}).length){await ensureLookup();syncBank();if(scope)scope=scope.map(w=>{const current=wordById(w.id);return current&&w.listeningQuestionId?{...current,listeningQuestionId:w.listeningQuestionId}:current;}).filter(Boolean);}
  if(ownerEpoch!==identityEpoch)throw new Error('账号已切换，请在当前账号重新开始。');
  if(!scope?.length&&scope!==null){toast('没有可练习的单词');return;}
  if(getSessionStatus(state())==='pending'){
   const previous=state().session;
-  const sameScope=mode==='dictation'||scope===null||(scope.length===previous.queue.length&&scope.every(w=>previous.queue.includes(w.id)));
-  const sameTask=previous.mode===mode&&sameScope&&(mode==='dictation'?previous.plan.listeningKind===listeningKind:(previous.context?.topic||'')===queryTopic);
+  const sameScope=mode==='dictation'&&!exactListeningScope||scope===null||(scope.length===previous.queue.length&&scope.every(w=>previous.queue.includes(w.id)));
+  const sameTask=!isSynonymSession(previous)&&previous.mode===mode&&sameScope&&(!exactListeningScope||scope.every(w=>w.listeningQuestionId?previous.plan.listeningQuestions?.[w.id]===w.listeningQuestionId:authenticQuestion(w,previous)))&&(mode==='dictation'?previous.plan.listeningKind===listeningKind:(previous.context?.topic||'')===queryTopic);
   if(sameTask){await handle('resume');return;}
-  selectedScope={mode,words:scope,listeningKind};
+  selectedScope={mode,words:scope,listeningKind,exactListeningScope};
   openDialog('还有一轮未完成',`<p>上次：${esc(names[previous.mode])} · ${esc(resumeProgress(previous))}。本次选择：${esc(names[mode])} · ${esc(mode==='dictation'?'听力必会单词':queryTopic||'全部话题')}。已完成的词会保留。</p>`,button('继续上次','resume')+button('结束上次并开始','replace-session','primary'));return;
  }
  if(mode==='dictation'){await store.update(s=>startSession(s,scope||[],mode,Date.now(),{listeningKind}));if(ownerEpoch===identityEpoch)goto('learn');return;}
@@ -404,7 +473,7 @@ function openLookupInput(){
 async function lookupInput(){const value=document.querySelector('#lookup-input')?.value?.trim();if(!value)return;await openEncounter(value,null);}
 
 function speak(text){if(!('speechSynthesis'in window)){toast('当前浏览器暂不支持朗读');return;}speechSynthesis.cancel();const utterance=new SpeechSynthesisUtterance(text);utterance.lang=state().settings.voice;utterance.rate=.88;const voice=speechSynthesis.getVoices().find(v=>v.lang===utterance.lang);if(voice)utterance.voice=voice;utterance.onerror=()=>toast('语音暂不可用，请检查浏览器语音设置');speechSynthesis.speak(utterance);}
-function speakCurrent(wordOnly){const w=wordById(modalWordId)||view().word;if(w)speak(wordOnly?w.term:(activeParagraphs()[0]?.text||w.passages[0]?.text||w.term));}
+function speakCurrent(wordOnly){const w=wordById(modalWordId)||view().word;if(w?.kind==='synonym-card'){if(wordOnly||state().session?.phase==='memory'||view().revealed)speak(w.term);return;}if(w?.kind==='synonym-group'){if(wordOnly||view().revealed)speak(w.spellingAnswers[0]);return;}if(w)speak(wordOnly?w.term:(activeParagraphs()[0]?.text||w.passages[0]?.text||w.term));}
 function sourceDialog(id){const input=document.querySelector('#bank-meaning');if(encounter?.entry&&input&&!encounter.entry.baseWordId&&input.value.trim()!==encounter.entry.meaning){encounter.entry={...encounter.entry,meaning:input.value.trim(),dictionarySource:'user'};}let p=displayParagraph(id)||activeParagraphs()[0];if(!p)return;if(p.parentParagraphId){const raw=lookupEngine?.getParagraph(p.parentParagraphId);if(raw)p={...p,...raw,source:p.source,id:raw.id,matches:[]};}const s=p.source;openDialog('查看上下文',`<h3>${esc(s.title)}</h3><p class="subtle">${esc(p.topics?.join(' / ')||'')}</p><p class="source-text" data-pid="${esc(p.id)}">${paragraphMarkup(p,view().wordId,state().session?.queue||[])}</p><div class="source-meta"><span>来源</span><span>${esc(p.sourceLabel)}</span><span>段落</span><span>${esc(s.paragraph)}</span><span>类型</span><span>${s.sourceQuality==='cambridge_original_book_local_transcription'?'剑雅原书阅读正文':s.section==='listening'||String(s.sourceQuality).includes('listening')?'剑雅原书听力对话':'补充雅思阅读资料正文'}</span>${p.isSentence||p.parentParagraphId?'<span>检索</span><span>从原文提取的句子；词形自动匹配，释义来自词典。</span>':''}<span>核对</span><span>${s.originalPageCheck==='visually_checked_this_batch'?'本段已对照原书扫描页核对。':'原文文本与来源文件对应；本批未对每段重新看原书扫描页。'}</span></div>`,encounter?button('返回选词','lookup-back','primary'):'');}
 async function detail(id){
  const w=wordById(id);if(!w)return;modalWordId=id;if(w.bankEntry&&!baseIds.has(id)){await bankDetail(id);return;}const list=corpus.forWord(id,'',12);
@@ -431,16 +500,27 @@ function confirmFamiliarSkip(){
 async function handle(action,el){const actionEpoch=identityEpoch;if(action==='dismiss-current'){if(!confirmFamiliarSkip())return;}else clearSkipConfirmation();const id=el?.dataset.word||modalWordId||view().wordId;if(await handleListening(action,el))return;switch(action){
  case'home':closeDialog();goto('home');break;case'bank':closeDialog();goto('bank');break;case'book':closeDialog();goto('book');break;case'frequency-info':frequencyInfo();break;case'settings':goto('settings');break;case'about':about();break;case'close-dialog':closeDialog();break;
  case'start-learn':await begin('learn');break;
+ case'syn-category':goto(el?.dataset.category?'synonyms/'+el.dataset.category:'synonyms');break;
+ case'syn-upgrade':{const categoryId=state().session?.plan.categoryId;if(!isLegacySynonymSession(synonymBook,state().session))break;await update({type:'PARK_SYNONYM_GROUP_SESSION'});if(actionEpoch===identityEpoch)await beginSynonyms('learn',categoryId);break;}
+ case'syn-home':goto(state().session?.plan.categoryId?'synonyms/'+state().session.plan.categoryId:'synonyms');break;
+ case'syn-start':await beginSynonyms(el?.dataset.mode||'learn',el?.dataset.category||categoryFromRoute(route));break;
+ case'syn-one':{const w=wordById(id);if(w?.kind==='synonym-card')await beginSynonyms('practice',w.categoryId,[id]);break;}
  case'bank-import':await applyBankSeed();break;
  case'lookup-back':renderEncounter();break;case'lookup-word':await pickToken(el);break;case'lookup-input':openLookupInput();break;case'lookup-submit':await lookupInput();break;case'lookup-candidate':chooseEncounter(Number(el.dataset.index));break;case'mark-unknown':await saveEncounter('unknown');break;case'mark-known':await saveEncounter('known');break;case'bank-word':await bankDetail(id);break;case'bank-filter':bankFilter=el.dataset.filter;render();break;case'bank-learn':await begin('learn',bankList('unknown'));break;case'bank-practice':await begin('practice',bankList('unknown').filter(w=>w.bankEntry?.ready));break;case'start-review':await begin('review');break;
- case'replace-session':{const scope=selectedScope;if(!scope)break;closeDialog();await update({type:'CLOSE_SESSION'});if(actionEpoch!==identityEpoch)break;await begin(scope.mode,scope.words,scope.listeningKind);if(actionEpoch===identityEpoch)selectedScope=null;break;}
- case'leave':await saveAnchor();if(actionEpoch!==identityEpoch)break;await update({type:'PAUSE'});if(actionEpoch!==identityEpoch)break;stopListeningAudio();goto(state().session?.mode==='dictation'?'listening':'home');break;
+ case'replace-session':{const scope=selectedScope;if(!scope)break;closeDialog();await update({type:'CLOSE_SESSION'});if(actionEpoch!==identityEpoch)break;if(scope.synonyms)await beginSynonyms(scope.mode,scope.categoryId,scope.ids);else await begin(scope.mode,scope.words,scope.listeningKind,scope.exactListeningScope);if(actionEpoch===identityEpoch)selectedScope=null;break;}
+ case'leave':await saveAnchor();if(actionEpoch!==identityEpoch)break;await update({type:'PAUSE'});if(actionEpoch!==identityEpoch)break;stopListeningAudio();goto(isSynonymSession(state().session)?'synonyms/'+state().session.plan.categoryId:state().session?.mode==='dictation'?'listening':'home');break;
  case'pause':await saveAnchor();if(actionEpoch!==identityEpoch)break;await update({type:'PAUSE'});if(actionEpoch===identityEpoch)stopListeningAudio();break;
- case'resume':closeDialog();await update({type:'RESUME'});if(actionEpoch!==identityEpoch)break;goto('learn');restoreAnchor();if(state().session?.mode==='dictation'&&state().session?.phase==='spelling'&&!state().session?.spellingRevealed)void playListening();break;
+ case 'resume':
+  closeDialog(); await update({type: 'RESUME'});
+  if (actionEpoch !== identityEpoch) break;
+  goto('learn'); restoreAnchor();
+  if (state().session?.mode === 'dictation' && state().session?.phase === 'spelling' &&
+      !state().session?.spellingRevealed && !state().session?.audioHeard) void playListening();
+  break;
  case'reveal':await update({type:'REVEAL'});break;
  case'dismiss-current':await update({type:'DISMISS_CURRENT',wordId:id,promptToken:el?.dataset.prompt||view().promptToken,sessionId:el?.dataset.session||state().session?.id});if(actionEpoch===identityEpoch&&state().progress[id]?.status==='familiar')toast('已标为会，跳过这个词，以后不再安排学习和复习');break;
  case'sentence-meaning':await toggleTranslation();break;
- case'grade-known':case'grade-forgot':if(state().session?.pendingGrade===(action==='grade-known'?'known':'forgot')&&(!el?.dataset.prompt||el.dataset.prompt===view().promptToken)){await toggleTranslation();break;}await update({type:!view().revealed||state().session?.pendingGrade?'MEMORY_CHOICE':'GRADE',grade:action==='grade-known'?'known':'forgot',wordId:id,promptToken:el?.dataset.prompt||view().promptToken,sessionId:el?.dataset.session||state().session?.id});break;
+ case'grade-known':case'grade-forgot':if(isSynonymSession(state().session)){await update({type:'MEMORY_CHOICE',grade:action==='grade-known'?'known':'forgot',wordId:id,promptToken:el?.dataset.prompt||view().promptToken,sessionId:el?.dataset.session||state().session?.id});break;}if(state().session?.pendingGrade===(action==='grade-known'?'known':'forgot')&&(!el?.dataset.prompt||el.dataset.prompt===view().promptToken)){await toggleTranslation();break;}await update({type:!view().revealed||state().session?.pendingGrade?'MEMORY_CHOICE':'GRADE',grade:action==='grade-known'?'known':'forgot',wordId:id,promptToken:el?.dataset.prompt||view().promptToken,sessionId:el?.dataset.session||state().session?.id});break;
  case'grade-continue':if(state().session?.pendingGrade)await update({type:'GRADE',grade:state().session.pendingGrade,wordId:id,promptToken:el?.dataset.prompt||view().promptToken,sessionId:el?.dataset.session||state().session?.id});break;
  case'passage':await update({type:'PASSAGE',index:Number(el.dataset.index)});break;
  case'passage-prev':case'passage-next':{const list=activeParagraphs(),index=passagePage(list),next=index+(action==='passage-next'?1:-1);if(next>=0&&next<list.length)await update({type:'PASSAGE',index:next,wordId:id,sessionId:state().session?.id});break;}
@@ -457,13 +537,13 @@ async function handle(action,el){const actionEpoch=identityEpoch;if(action==='di
  case'mixed-spell-skip':await update({type:'MIXED_REVEAL',wordId:id});if(actionEpoch===identityEpoch)await update({type:'MIXED_ANSWER',questionId:el.dataset.question,wordId:id});break;
  case'mixed-submit':{const input=document.querySelector('#mixed-input');if(!input?.value.trim()){toast('输入拼写后检查，或查看答案再练一次。');break;}await update({type:'MIXED_INPUT',value:input.value},true);if(actionEpoch===identityEpoch)await update({type:'MIXED_ANSWER',questionId:el.dataset.question,wordId:id});break;}
  case'mixed-next':await update({type:'MIXED_NEXT',questionId:el.dataset.question,wordId:id});break;
- case'spell-submit':{const input=document.querySelector('#spelling-input');if(state().session?.phase==='spelling'&&!state().session.spellingRevealed&&!(input?.value??state().session.spellingInput).trim()){const message='先输入你听到的词；不会拼可以点「不会拼，查看答案」。';const hint=document.querySelector('#listen-input-feedback');if(hint){hint.textContent=message;input?.setAttribute('aria-invalid','true');}else toast('先输入拼写；也可以点击「不会拼」。');input?.focus();break;}if(input)await update({type:'SPELL_INPUT',value:input.value},true);if(actionEpoch!==identityEpoch)break;await update({type:'SPELL_SUBMIT',wordId:id});break;}case'spell-skip':await update({type:'SPELL_SKIP',wordId:id});break;
+ case'spell-submit':{const input=document.querySelector('#spelling-input');if(state().session?.phase==='spelling'&&!state().session.spellingRevealed&&!(input?.value??state().session.spellingInput).trim()){const message='先输入你听到的词；不会拼可以点「不会拼，查看答案」。';const hint=document.querySelector('#listen-input-feedback');if(hint){hint.textContent=message;input?.setAttribute('aria-invalid','true');}else toast(isSynonymSession(state().session)?'输入这个表达后核对，也可以点击「看答案」。':'先输入拼写；也可以点击「不会拼」。');input?.focus();break;}if(input)await update({type:'SPELL_INPUT',value:input.value},true);if(actionEpoch!==identityEpoch)break;await update({type:'SPELL_SUBMIT',wordId:id});break;}case'spell-skip':await update({type:'SPELL_SKIP',wordId:id});break;
  case'spell-next':stopListeningAudio();await update({type:'SPELL_NEXT',wordId:id});if(state().session?.mode==='dictation'&&state().session?.phase==='spelling')void playListening();break;case'retry-wrong':await update({type:'RETRY_WRONG'});break;case'continue':await update({type:'CONTINUE'});break;
  case'filter':filter=el.dataset.filter;render();break;
  case'spelling-word':closeDialog();await begin('spelling',[wordById(id)]);break;
  case'word-detail':await detail(id);break;case'practice-word':closeDialog();await begin('practice',[wordById(id)]);break;
  case'practice-filter':await begin('practice',filteredWords());break;case'spelling-filter':await begin('spelling',filteredWords());break;
- case'practice-session':{const mode=state().session.mode==='spelling'?'spelling':'practice',list=state().session.queue.map(wordById);await begin(mode,list);break;}
+ case'practice-session':{if(isSynonymSession(state().session)){await beginSynonyms('practice',state().session.plan.categoryId,state().session.queue);break;}const mode=state().session.mode==='spelling'?'spelling':'practice',list=state().session.queue.map(wordById);await begin(mode,list);break;}
  case'session-more':openDialog('本轮学习','<p>暂停可以保留当前位置。提前结束会保留已经学过的词。</p>',button('我的生词','bank')+button('学习设置','session-settings')+button('提前结束','end-session','danger'));break;
  case'session-settings':closeDialog();await saveAnchor();if(actionEpoch!==identityEpoch)break;await update({type:'PAUSE'});if(actionEpoch===identityEpoch)goto('settings');break;
  case'end-session':{const back=state().session?.mode==='dictation'?'listening':'home';stopListeningAudio();closeDialog();await update({type:'CLOSE_SESSION'});goto(back);break;}
@@ -492,7 +572,7 @@ document.addEventListener('pointerup',event=>{
 });
 document.addEventListener('input',event=>{if(event.target.matches('.bank-search')){bankSearch=event.target.value;const start=event.target.selectionStart;render();const input=document.querySelector('.bank-search');input.focus();input.setSelectionRange?.(start,start);}if(event.target.matches('.search')){search=event.target.value;const start=event.target.selectionStart;render();const input=document.querySelector('.search');input.focus();input.setSelectionRange?.(start,start);}if(event.target.id==='spelling-input'){clearSkipConfirmation();event.target.removeAttribute('aria-invalid');const hint=document.querySelector('#listen-input-feedback');if(hint)hint.textContent='';update({type:'SPELL_INPUT',value:event.target.value},true);}});
 document.addEventListener('change',event=>{if(event.target.dataset.listenChoice){const id=event.target.dataset.listenChoice,checked=event.target.checked;store.update(s=>listeningSelection(s,listeningWords,{type:'toggle',id,checked})).then(()=>render()).catch(e=>toast(e.message));return;}if(event.target.matches('[data-lookup-choice]')){chooseEncounter(Number(event.target.value));return;}if(event.target.matches('[data-topic]')){update({type:'SETTINGS',patch:{studyTopic:event.target.value}});return;}if(event.target.matches('[data-sort]')){wordSort=event.target.value;render();return;}const key=event.target.dataset.setting;if(key)update({type:'SETTINGS',patch:{[key]:event.target.type==='checkbox'?event.target.checked:['newPerDay','groupSize'].includes(key)?Number(event.target.value):event.target.value}});});
-document.addEventListener('keydown',event=>{if(event.target.id==='lookup-input'&&event.key==='Enter'){event.preventDefault();lookupInput();return;}if(dialog.open||route!=='learn'||!state().session||state().session.paused)return;const s=state().session;if(event.target.id==='spelling-input'){if(event.key==='Enter'&&!event.repeat){event.preventDefault();handle(s.spellingRevealed?'spell-next':'spell-submit',null).catch(e=>toast(e.message));}return;}if(['INPUT','TEXTAREA','SELECT','BUTTON'].includes(event.target.tagName))return;if(s.mode==='dictation')return;if(s.phase==='memory'){if(event.key==='Enter'&&s.pendingGrade){event.preventDefault();handle('grade-continue');}else if(event.code==='Space'&&!view().revealed){event.preventDefault();handle('reveal');}else if(!view().isBrowsing&&['ArrowLeft','ArrowRight'].includes(event.key)){event.preventDefault();handle(event.key==='ArrowRight'?'grade-known':'grade-forgot');}}});
+document.addEventListener('keydown',event=>{if(event.target.id==='lookup-input'&&event.key==='Enter'){event.preventDefault();lookupInput();return;}if(dialog.open||route!=='learn'||!state().session||state().session.paused)return;const s=state().session;if(event.target.id==='spelling-input'){if(event.key==='Enter'&&!event.repeat){event.preventDefault();handle(s.spellingRevealed?'spell-next':'spell-submit',null).catch(e=>toast(e.message));}return;}if(['INPUT','TEXTAREA','SELECT','BUTTON'].includes(event.target.tagName))return;if(s.mode==='dictation')return;if(isLegacySynonymSession(synonymBook,s))return;if(s.phase==='memory'){if(event.key==='Enter'&&s.pendingGrade){event.preventDefault();handle('grade-continue');}else if(event.code==='Space'&&!view().revealed){event.preventDefault();handle('reveal');}else if(!view().isBrowsing&&['ArrowLeft','ArrowRight'].includes(event.key)){event.preventDefault();handle(event.key==='ArrowRight'?'grade-known':'grade-forgot');}}});
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')saveAnchor();else if(route==='home')render();});
 setInterval(()=>{if(store && route==='home' && document.visibilityState==='visible' && ensureDailyPlan(state(),Date.now(),words.map(w=>w.id))!==state())render();},30000);
 addEventListener('hashchange',()=>{
@@ -507,8 +587,7 @@ addEventListener('hashchange',()=>{
 dialog.addEventListener('click',event=>{if(event.target===dialog){const rect=dialog.getBoundingClientRect();if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)closeDialog();}});
 initializeAppearance();
 initializeMotion();
-bridge=installHostBridge({getOwner:()=>accountSession.status==='signed-in'?accountSession.user.owner:null,
- async importSeed(seed,owner,markUnknown){
+async function importSeedForOwner(seed,owner,markUnknown){
   await ensureLookup();
   const rows=lookupEngine.prepareBankImport(seed);
   await store.update(s=>{
@@ -516,12 +595,18 @@ bridge=installHostBridge({getOwner:()=>accountSession.status==='signed-in'?accou
    return markUnknown?importMarkedBank(s,rows,words):importWordBank(s,rows,words);
   });
   syncBank();render();return rows.length;
- }});
+}
+bridge=installHostBridge({getOwner:()=>accountSession.status==='signed-in'?accountSession.user.owner:null,importSeed:importSeedForOwner});
 
 try{
  const response=await fetch(config.collectionPath);if(!response.ok)throw new Error('词本加载失败');const data=await response.json();baseData=data;collection=data.collection;corpus=createCorpus(data);baseIds=new Set(data.words.map(w=>w.id));words=corpus.words;baseWords=words;try{legacyWords=(await (await fetch(new URL('../data/legacy-sample-18.json',import.meta.url))).json()).words;}catch{}
  try{const response=await fetch(new URL('../data/listening-words.json',import.meta.url));if(!response.ok)throw Error();listeningWords=(await response.json()).words;}catch{listeningLoadError='听力词表暂未加载，请刷新重试。';}
- if(listeningWords.length)try{const response=await fetch(new URL('../data/listening-audio/manifest.json',import.meta.url),{cache:'no-cache'});if(!response.ok)throw Error('听力音源信息暂未加载，请刷新重试。');listeningWords=withListeningAudio(listeningWords,await response.json());}catch(error){listeningLoadError=error.message;}
+ if(listeningWords.length)try{const response=await fetch(new URL('../data/listening-audio/manifest.json',import.meta.url),{cache:'no-cache'});if(!response.ok)throw Error('听力音源信息暂未加载，请刷新重试。');listeningWords=withListeningAudio(listeningWords,await response.json(),{allowMissing:true});}catch(error){listeningLoadError=error.message;}
+ if(listeningWords.length)try{const response=await fetch(new URL('../data/listening-corpus.json',import.meta.url),{cache:'no-cache'});if(!response.ok)throw Error('真题语料库暂未加载，请刷新重试。');listeningWords=withAuthenticListening(listeningWords,await response.json());}catch(error){listeningLoadError=[listeningLoadError,error.message].filter(Boolean).join(' ');}
+ try{const response=await fetch(new URL('../data/listening-jiufen.json',import.meta.url),{cache:'no-cache'});if(!response.ok)throw Error('九分答案词暂未加载，请刷新重试。');listeningWords=withJiufenListening(listeningWords,await response.json());}catch(error){listeningLoadError=[listeningLoadError,error.message].filter(Boolean).join(' ');}
+ try{const response=await fetch(new URL('../data/listening-hotlist.json',import.meta.url),{cache:'no-cache'});if(!response.ok)throw Error('九分七天热榜暂未加载，请刷新重试。');listeningWords=withJiufenHotlist(listeningWords,await response.json());}catch(error){listeningLoadError=[listeningLoadError,error.message].filter(Boolean).join(' ');}
+ try{const response=await fetch(new URL('../data/listening-affix.json',import.meta.url));if(!response.ok)throw Error('拼写规律表暂未加载');setJiufenAffixes(await response.json());}catch(error){listeningLoadError=[listeningLoadError,error.message].filter(Boolean).join(' ');}
+ synonymBook=await loadSynonymBook();synonymWords=synonymBook.words;synonymLegacyWords=synonymBook.groups;
  await loadEnglishDictionary();
  let renderedState=null;
  store=createStore(allStudyWords(),(next,error)=>{if(error)toast(error.message);if(next!==renderedState){renderedState=next;render();}else{const label=document.querySelector('.sync-status');if(label)label.textContent=syncLabel();}},uid=>account.assertIdentity(uid),globalThis,(uid,action,operation)=>account.wordCloud(uid,action,operation),{canUseGuest:()=>accountSession.status==='guest',canRestore:()=>!dialog.open&&!['spelling-input','mixed-input'].includes(document.activeElement?.id)});

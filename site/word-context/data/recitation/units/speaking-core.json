@@ -1,0 +1,536 @@
+{
+  "schemaVersion": 1,
+  "id": "speaking-core",
+  "title": "口语 Part 1 / Part 3 核心表达",
+  "description": "从个人信息、偏好、原因、比较到观点展开，先按中文情境回忆，再替换槽位迁移到自己的事实。",
+  "cards": [
+    {
+      "id": "speaking-core-c01",
+      "order": 1,
+      "cue": "我是那种在尝试新事物之前先检查说明的人。",
+      "english": "I'm the kind of person who checks the instructions before trying something new.",
+      "translation": "我是那种在尝试新事物之前先检查说明的人。",
+      "keyPhrases": [
+        "I'm the kind of person who + 第三人称单数动词 + 具体行为"
+      ],
+      "note": "who seeks/likes，不是who seek/like；通常the kind而非生硬的that kind。一次经历不等于性格。 使用提示：我是……这样的人；用来解释稳定偏好，不要所有答案都贴人格标签",
+      "sourceRef": "ZZNing口语资料 · P1 21/31；N1 33；原材料表达保留、频率与一致性补充。"
+    },
+    {
+      "id": "speaking-core-c02",
+      "order": 2,
+      "cue": "我非常热衷于烹饪，尤其是在周末尝试简单的食谱。",
+      "english": "I'm quite keen on cooking, especially trying simple recipes at weekends.",
+      "translation": "我非常热衷于烹饪，尤其是在周末尝试简单的食谱。",
+      "keyPhrases": [
+        "I'm (quite) keen on [doing X], especially [具体情形]."
+      ],
+      "note": "需要be；不是I keen on；两者不表示精通，也不必等同强烈passion。 使用提示：喜欢某事；keen on偏兴趣，fond of也可表达喜爱人或熟悉事物",
+      "sourceRef": "ZZNing口语资料 · N1 37；P1 53；修正N1 32/47漏be。"
+    },
+    {
+      "id": "speaking-core-c03",
+      "order": 3,
+      "cue": "记住名字并不是我的强项，所以我经常把它们写下来。",
+      "english": "Remembering names isn't really my strength, so I often write them down.",
+      "translation": "记住名字并不是我的强项，所以我经常把它们写下来。",
+      "keyPhrases": [
+        "I'm quite good at [名词/-ing]."
+      ],
+      "note": "at后用-ing；喜欢不等于擅长，擅长不自动是expert。 使用提示：擅长/不是我的强项；评价技能",
+      "sourceRef": "ZZNing口语资料 · P1 28—31；N1 43。"
+    },
+    {
+      "id": "speaking-core-c04",
+      "order": 4,
+      "cue": "我正在学习历史课程，所以我会尽量去参观博物馆。",
+      "english": "I'm taking a course in history, so I try to visit museums when I can.",
+      "translation": "我正在学习历史课程，所以我会尽量去参观博物馆。",
+      "keyPhrases": [
+        "I'm taking a course in [领域]."
+      ],
+      "note": "course不一定是完整学位；不要把用户短课改成其专业。US可major in，英国常说study。 使用提示：修读一门某领域课程；解释参观、阅读、技能与学习的关联",
+      "sourceRef": "ZZNing口语资料 · P1 27/31；N1 40。"
+    },
+    {
+      "id": "speaking-core-c05",
+      "order": 5,
+      "cue": "我最喜欢这个地区的是我可以步行到商店。",
+      "english": "What I like most about the area is that I can walk to the shops.",
+      "translation": "我最喜欢这个地区的是我可以步行到商店。",
+      "keyPhrases": [
+        "What I like most about [X] is [名词/that从句]."
+      ],
+      "note": "必须完整说出is后内容；P1/N1留空不是标准成句。 使用提示：突出最喜欢的一点；家乡、房间、工作、课程",
+      "sourceRef": "ZZNing口语资料 · P1 16/38；N1 70未完成句经补齐。"
+    },
+    {
+      "id": "speaking-core-c06",
+      "order": 6,
+      "cue": "我很喜欢这个社区，因为我在这里长大。",
+      "english": "I'm quite attached to this neighbourhood because I grew up here.",
+      "translation": "我很喜欢这个社区，因为我在这里长大。",
+      "keyPhrases": [
+        "I'm quite attached to [X] because [具体记忆/联系]."
+      ],
+      "note": "不是对所有喜欢的东西都用强情感表达；不自动填“住了20年”。 使用提示：对某人/地方有感情；解释家乡、老物件、熟悉地点",
+      "sourceRef": "ZZNing口语资料 · P1 38；N1 60/70。"
+    },
+    {
+      "id": "speaking-core-c07",
+      "order": 7,
+      "cue": "该镇以其古老的寺庙和小茶店而闻名。",
+      "english": "The town is known for its old temples and small tea shops.",
+      "translation": "该镇以其古老的寺庙和小茶店而闻名。",
+      "keyPhrases": [
+        "[地方] is known for [特产/地貌/活动]."
+      ],
+      "note": "for后对象是特色；as后是身份。没有依据别宣称某地世界闻名。 使用提示：因……闻名；known for可较中性地描述地方特点",
+      "sourceRef": "ZZNing口语资料 · P1 36/38；N1 63—64。"
+    },
+    {
+      "id": "speaking-core-c08",
+      "order": 8,
+      "cue": "自从我上大学以来，我已经在这里住了三年了。",
+      "english": "I've lived here for three years, since I started university.",
+      "translation": "自从我上大学以来，我已经在这里住了三年了。",
+      "keyPhrases": [
+        "I've lived here for [时长]."
+      ],
+      "note": "for时长，since起点；若已搬走用I lived there；不得捏造年数。 使用提示：从过去持续住到现在；回答how long",
+      "sourceRef": "ZZNing口语资料 · P1 37；N1 60；本次补时态边界。"
+    },
+    {
+      "id": "speaking-core-c09",
+      "order": 9,
+      "cue": "我做饭时姐姐陪伴我，我们谈论今天的事情。",
+      "english": "My sister keeps me company while I cook, and we talk about our day.",
+      "translation": "我做饭时姐姐陪伴我，我们谈论今天的事情。",
+      "keyPhrases": [
+        "We enjoy each other's company."
+      ],
+      "note": "company此处不可数、不是公司；不是accompanied with me。 使用提示：享受相伴/陪伴某人；朋友、家人、宠物",
+      "sourceRef": "ZZNing口语资料 · P1 41/53；53原句经修正。"
+    },
+    {
+      "id": "speaking-core-c10",
+      "order": 10,
+      "cue": "我们对摄影都有共同的兴趣，所以我们经常一起出去拍照。",
+      "english": "We share an interest in photography, so we often go out to take pictures together.",
+      "translation": "我们对摄影都有共同的兴趣，所以我们经常一起出去拍照。",
+      "keyPhrases": [
+        "We share an interest in [名词/-ing]."
+      ],
+      "note": "不是friends with common grounds；共同兴趣不保证所有意见相同。 使用提示：对某领域有共同兴趣；交朋友、社团、团队",
+      "sourceRef": "ZZNing口语资料 · P1 41“志同道合”；自然表达为本次修正。"
+    },
+    {
+      "id": "speaking-core-c11",
+      "order": 11,
+      "cue": "小组项目让学生有机会向其他人解释他们的想法。",
+      "english": "Group projects give students a chance to explain their ideas to other people.",
+      "translation": "小组项目让学生有机会向其他人解释他们的想法。",
+      "keyPhrases": [
+        "[活动] gives [人] a chance to [动作]."
+      ],
+      "note": "allow后需宾语+to；can不必每次被换掉；encourage强调鼓励，不等于allow。 使用提示：提供机会/使某事成为可能；活动收益",
+      "sourceRef": "ZZNing口语资料 · P1 43；N1 77/86；意义区别为补充。"
+    },
+    {
+      "id": "speaking-core-c12",
+      "order": 12,
+      "cue": "通过比较价格，购物者可以避免支付超出他们需要的费用。",
+      "english": "By comparing prices, shoppers can avoid paying more than they need to.",
+      "translation": "通过比较价格，购物者可以避免支付超出他们需要的费用。",
+      "keyPhrases": [
+        "By [V-ing], [同一行为主体] can [结果]."
+      ],
+      "note": "by doing的动作主体应与主句对应；不是By comparing prices, money is saved这种练习中不清晰表达。 使用提示：通过某动作达到结果；简短解释方法",
+      "sourceRef": "ZZNing口语资料 · P1 43。"
+    },
+    {
+      "id": "speaking-core-c13",
+      "order": 13,
+      "cue": "只要有可能，我都会步行去校园，因为这有助于我保持健康。",
+      "english": "I walk to campus whenever I can because it helps me keep fit.",
+      "translation": "只要有可能，我都会步行去校园，因为这有助于我保持健康。",
+      "keyPhrases": [
+        "I [活动] to keep fit."
+      ],
+      "note": "不要把常规活动的效果写成医疗保证；避免be health。 使用提示：保持体形/健康体能；运动习惯",
+      "sourceRef": "ZZNing口语资料 · P1 42。"
+    },
+    {
+      "id": "speaking-core-c14",
+      "order": 14,
+      "cue": "我在学习中短暂休息，在街区周围散步。",
+      "english": "I take a short break from studying and walk around the block.",
+      "translation": "我在学习中短暂休息，在街区周围散步。",
+      "keyPhrases": [
+        "take a (short) break from [名词/-ing]"
+      ],
+      "note": "from不是form；break是短暂停顿，不等于永久逃避责任。 使用提示：暂时离开一项持续活动；休闲、工作、学习",
+      "sourceRef": "ZZNing口语资料 · L7 35/77；P1 44思路。"
+    },
+    {
+      "id": "speaking-core-c15",
+      "order": 15,
+      "cue": "听安静的音乐可以帮助我在忙碌的一天后放松身心。",
+      "english": "Listening to quiet music helps me unwind after a busy day.",
+      "translation": "听安静的音乐可以帮助我在忙碌的一天后放松身心。",
+      "keyPhrases": [
+        "[活动] helps me unwind after [忙碌事件]."
+      ],
+      "note": "不是所有relax都能换refresh（使恢复精神）；unwind过去式unwound，但常用现在式。 使用提示：紧张或忙碌后放松；休闲、音乐、园艺",
+      "sourceRef": "ZZNing口语资料 · P1 53，L7 35/77；词义由Cambridge可见检索定义核对（见文末）。"
+    },
+    {
+      "id": "speaking-core-c16",
+      "order": 16,
+      "cue": "读小说可以让我暂时忘记工作。",
+      "english": "Reading a novel takes my mind off work for a while.",
+      "translation": "读小说可以让我暂时忘记工作。",
+      "keyPhrases": [
+        "[活动] takes my mind off [担忧/日常事务]."
+      ],
+      "note": "不是永久消除问题；off不换of；不等于失去理智。 使用提示：暂时转移对烦恼/责任的注意；书、电影、休闲",
+      "sourceRef": "ZZNing口语资料 · L8 41；本次将daily routines场景解释清楚。"
+    },
+    {
+      "id": "speaking-core-c17",
+      "order": 17,
+      "cue": "我观看烹饪视频来学习如何做简单的饭菜。",
+      "english": "I watch cooking videos to learn how to make simple meals.",
+      "translation": "我观看烹饪视频来学习如何做简单的饭菜。",
+      "keyPhrases": [
+        "gain knowledge about [领域]"
+      ],
+      "note": "knowledge不可数；获得知识不是学会所有技能；“能学到很多”后要说学什么。 使用提示：了解领域知识/学会做具体事情",
+      "sourceRef": "ZZNing口语资料 · P1 45；L7 11/35。"
+    },
+    {
+      "id": "speaking-core-c18",
+      "order": 18,
+      "cue": "有些孩子对植物如何生长感到好奇，因此一个小型园艺项目可能会让他们感兴趣。",
+      "english": "Some children are curious about how plants grow, so a small gardening project may interest them.",
+      "translation": "有些孩子对植物如何生长感到好奇，因此一个小型园艺项目可能会让他们感兴趣。",
+      "keyPhrases": [
+        "[人] may be curious about [具体事物/wh从句]."
+      ],
+      "note": "好奇与年龄没有必然一一对应；用some或条件，别children are curious about everything。 使用提示：对……好奇；解释学习兴趣、探索行为",
+      "sourceRef": "ZZNing口语资料 · L7 45；L8 16—17；范围词为本次补充。"
+    },
+    {
+      "id": "speaking-core-c19",
+      "order": 19,
+      "cue": "一些日常任务，例如检查电子邮件，可以在手机上完成。",
+      "english": "Some everyday tasks, such as checking emails, can be done on a phone.",
+      "translation": "一些日常任务，例如检查电子邮件，可以在手机上完成。",
+      "keyPhrases": [
+        "[类别], such as [名词并列]."
+      ],
+      "note": "例子必须属于前面类别；不要孤立堆名词；such as后通常不是独立主谓句。 使用提示：for example引入完整例子；such as列出类别的实例",
+      "sourceRef": "ZZNing口语资料 · L7 64—75；L8 74。"
+    },
+    {
+      "id": "speaking-core-c20",
+      "order": 20,
+      "cue": "原因之一是人们可以快速比较产品。例如，他们足不出户就可以查看多个价格。",
+      "english": "One reason is that people can compare products quickly. For example, they can check several prices without leaving home.",
+      "translation": "原因之一是人们可以快速比较产品。例如，他们足不出户就可以查看多个价格。",
+      "keyPhrases": [
+        "One reason is that [完整句]. For example, [例子]."
+      ],
+      "note": "reason is because常可理解，但练习优先清晰that从句；不要原因仅重复题目。 使用提示：交代原因；回答why，不必每次说the major reason",
+      "sourceRef": "ZZNing口语资料 · L7 59/70；本次淡化未经证明的“主要”。"
+    },
+    {
+      "id": "speaking-core-c21",
+      "order": 21,
+      "cue": "长途通勤的人可能更看重灵活的工作时间。",
+      "english": "People who commute a long way may be more likely to value flexible working hours.",
+      "translation": "长途通勤的人可能更看重灵活的工作时间。",
+      "keyPhrases": [
+        "[有范围的人群] tend to [动作]."
+      ],
+      "note": "不是统计证明；仍需合理解释；tend不能把刻板印象变真。 使用提示：倾向于/更可能；给群体概括留余地",
+      "sourceRef": "ZZNing口语资料 · L7 44/45；L8 14；限定策略为补充。"
+    },
+    {
+      "id": "speaking-core-c22",
+      "order": 22,
+      "cue": "城市公寓可能靠近公共交通，而农村房屋可能需要更长时间的车程才能上班。",
+      "english": "A city flat may be close to public transport, whereas a rural home may require a longer drive to work.",
+      "translation": "城市公寓可能靠近公共交通，而农村房屋可能需要更长时间的车程才能上班。",
+      "keyPhrases": [
+        "A [维度X表现], whereas B [同维度表现]."
+      ],
+      "note": "while也可指“同时”，语境需清晰；别把比较变成无关优点清单。 使用提示：把两个对象放在同一比较维度",
+      "sourceRef": "ZZNing口语资料 · L7 39/49/53—56。"
+    },
+    {
+      "id": "speaking-core-c23",
+      "order": 23,
+      "cue": "以前在公交车上看书，现在一般听播客。",
+      "english": "I used to read on the bus, but now I usually listen to podcasts.",
+      "translation": "以前在公交车上看书，现在一般听播客。",
+      "keyPhrases": [
+        "I used to [原形], but now I [现在情况]."
+      ],
+      "note": "不是used to reading；只发生一次的旅行用过去时；否定常用didn't use to。 使用提示：过去曾经的状态或习惯，现在不同；童年、变化",
+      "sourceRef": "ZZNing口语资料 · L7 52及实际备注；官方语言参考见文末。"
+    },
+    {
+      "id": "speaking-core-c24",
+      "order": 24,
+      "cue": "我的祖父母习惯看电视晚间新闻。",
+      "english": "My grandparents are used to watching the evening news on TV.",
+      "translation": "我的祖父母习惯看电视晚间新闻。",
+      "keyPhrases": [
+        "[人] is/are used to [doing X]."
+      ],
+      "note": "与C23意义不同；示例不代表用户祖父母；be可以变过去was/were。 使用提示：已经习惯某事；熟悉方式、生活规律",
+      "sourceRef": "ZZNing口语资料 · L8 14原句；括号误提示used to do在此澄清。"
+    },
+    {
+      "id": "speaking-core-c25",
+      "order": 25,
+      "cue": "能够进入安静的图书馆的学生可能会发现学习更容易。",
+      "english": "Students who have access to a quiet library may find it easier to study.",
+      "translation": "能够进入安静的图书馆的学生可能会发现学习更容易。",
+      "keyPhrases": [
+        "[人] have easy access to [资源]."
+      ],
+      "note": "access不可数，作名词用to；easy access不同于资源本身优秀。 使用提示：能够获取或使用服务、资源；城市、教育、科技",
+      "sourceRef": "ZZNing口语资料 · L7 36/53；本次把convenient facilities改具体服务。"
+    },
+    {
+      "id": "speaking-core-c26",
+      "order": 26,
+      "cue": "这取决于目的。如果我需要说明，我更喜欢短视频；如果我想深入研究一个主题，我可能会选择一本书。",
+      "english": "It depends on the purpose. If I need instructions, I prefer a short video; if I want to study a topic in depth, I may choose a book.",
+      "translation": "这取决于目的。如果我需要说明，我更喜欢短视频；如果我想深入研究一个主题，我可能会选择一本书。",
+      "keyPhrases": [
+        "It depends on [目的/条件]. If [A], ...; if [B], ..."
+      ],
+      "note": "不能只说it depends而无后续；两个条件不应语意重复。 使用提示：按条件作不同判断；主张必须跟明确条件",
+      "sourceRef": "ZZNing口语资料 · L8 6/40—41。"
+    },
+    {
+      "id": "speaking-core-c27",
+      "order": 27,
+      "cue": "网课方便。也就是说，实际技能可能仍然需要面对面的指导。",
+      "english": "Online lessons are convenient. That said, practical skills may still require face-to-face guidance.",
+      "translation": "网课方便。也就是说，实际技能可能仍然需要面对面的指导。",
+      "keyPhrases": [
+        "[主张+理由]. That said, [具体限制]."
+      ],
+      "note": "不是凭空反驳前面所有内容；别每答必用；与although不用机械叠加。 使用提示：承认前述观点有边界或另一面",
+      "sourceRef": "ZZNing口语资料 · L8 6/14/25/34/63。"
+    },
+    {
+      "id": "speaking-core-c28",
+      "order": 28,
+      "cue": "家长可以以身作则，在家中对垃圾进行分类。",
+      "english": "Parents can lead by example by sorting their rubbish at home.",
+      "translation": "家长可以以身作则，在家中对垃圾进行分类。",
+      "keyPhrases": [
+        "[主体] can lead by example by [实际行为]."
+      ],
+      "note": "不是只说教；by后动作应由主体实施，别替别人作决定。 使用提示：以身作则；家长、教师、经理影响他人",
+      "sourceRef": "ZZNing口语资料 · L8 54。"
+    },
+    {
+      "id": "speaking-core-c29",
+      "order": 29,
+      "cue": "老师可以给学生一分钟两人一组发言，以便每个人都有机会发言。",
+      "english": "Teachers could give students a minute to talk in pairs so that everyone has a chance to speak.",
+      "translation": "老师可以给学生一分钟两人一组发言，以便每个人都有机会发言。",
+      "keyPhrases": [
+        "[主体] could [措施] so that [受益人] can [具体结果]."
+      ],
+      "note": "so that后需完整句；建议必须真的有助于目标，不能因果跳跃。 使用提示：说明措施的目的/结果，让建议与问题连接",
+      "sourceRef": "ZZNing口语资料 · L8 44/51。"
+    },
+    {
+      "id": "speaking-core-c30",
+      "order": 30,
+      "cue": "清晰的说明让任务看起来容易多了。",
+      "english": "The clear instructions made the task seem much easier.",
+      "translation": "清晰的说明让任务看起来容易多了。",
+      "keyPhrases": [
+        "[事情] made me [原形]."
+      ],
+      "note": "made it look不是looks；feel relaxed不是feel relax；主动make后不加to。 使用提示：导致动作/感受；解释体验",
+      "sourceRef": "ZZNing口语资料 · N1 98；N1 image1的feel relax也需修正；语言参考见文末。"
+    },
+    {
+      "id": "speaking-core-u01",
+      "order": 31,
+      "cue": "一场快速的篮球比赛可以帮助我在紧张的一天后释放压力。",
+      "english": "A quick game of basketball helps me let off steam after a stressful day.",
+      "translation": "一场快速的篮球比赛可以帮助我在紧张的一天后释放压力。",
+      "keyPhrases": [
+        "[活动] helps me let off steam after [压力情境]."
+      ],
+      "note": "不是安静喝水等所有放松的同义词；不存在“用了就7分”。 使用提示：释放积压的情绪或精力，常用于紧张、烦躁之后",
+      "sourceRef": "ZZNing口语资料 · P1 44/53；原标“7分词汇”删去；Cambridge定义核对见文末。"
+    },
+    {
+      "id": "speaking-core-u02",
+      "order": 32,
+      "cue": "一起做饭可以拉近家人的距离，因为他们有时间交谈。",
+      "english": "Cooking a meal together can bring family members closer because they have time to talk.",
+      "translation": "一起做饭可以拉近家人的距离，因为他们有时间交谈。",
+      "keyPhrases": [
+        "[共同活动] can bring [人群] closer (together)."
+      ],
+      "note": "不是所有社交工具必然使关系更好；要说明互动发生了什么。 使用提示：使关系更亲近；共享活动、社区、家庭",
+      "sourceRef": "ZZNing口语资料 · P1 41。"
+    },
+    {
+      "id": "speaking-core-u03",
+      "order": 33,
+      "cue": "生物学课程可以包括动手活动，例如观察种子的生长过程。",
+      "english": "A biology lesson can include hands-on activities, such as observing seeds as they grow.",
+      "translation": "生物学课程可以包括动手活动，例如观察种子的生长过程。",
+      "keyPhrases": [
+        "[课程] includes hands-on activities, such as [操作]."
+      ],
+      "note": "不是所有interactive活动都hands-on；不能把理论科目一概说无互动。 使用提示：需要亲自操作的活动；学校科学、技能学习",
+      "sourceRef": "ZZNing口语资料 · L8 16—17。"
+    },
+    {
+      "id": "speaking-core-u04",
+      "order": 34,
+      "cue": "明确的每周目标让我学习时有方向感。",
+      "english": "A clear weekly goal gives me a sense of direction when I study.",
+      "translation": "明确的每周目标让我学习时有方向感。",
+      "keyPhrases": [
+        "[目标] gives people a sense of direction."
+      ],
+      "note": "抽象词后应说明实际表现；belonging不是物品所有权。 使用提示：方向感/归属感；目标与社区，两词意义不同",
+      "sourceRef": "ZZNing口语资料 · L8 69方向感；归属感为题库P3-08-02的配套补充。"
+    },
+    {
+      "id": "speaking-core-u05",
+      "order": 35,
+      "cue": "在考试期间兼顾兼职工作和学习可能很困难。",
+      "english": "It can be hard to juggle part-time work and study during exam periods.",
+      "translation": "在考试期间兼顾兼职工作和学习可能很困难。",
+      "keyPhrases": [
+        "juggle [责任A] and [责任B]"
+      ],
+      "note": "adults often juggle，不是are often juggle；juggle强调兼顾不易，非任意同时发生。 使用提示：同时努力兼顾多种责任；时间、工作生活平衡",
+      "sourceRef": "ZZNing口语资料 · L8 34；L7 79原句经修正。"
+    },
+    {
+      "id": "speaking-core-u06",
+      "order": 36,
+      "cue": "低收入人群可能会发现在物价昂贵的城市难以维持收支平衡。",
+      "english": "People on a low income may find it hard to make ends meet in an expensive city.",
+      "translation": "低收入人群可能会发现在物价昂贵的城市难以维持收支平衡。",
+      "keyPhrases": [
+        "find it hard to make ends meet on [收入条件]"
+      ],
+      "note": "不是发财；不把某个职业必然归为低收入。 使用提示：收支勉强平衡、够基本生活开支；工资与生活费用",
+      "sourceRef": "ZZNing口语资料 · L7 34。"
+    },
+    {
+      "id": "speaking-core-u07",
+      "order": 37,
+      "cue": "有些父母可能会看重工作保障，因为他们有固定的家庭开支。",
+      "english": "Some parents may value job security because they have regular family expenses.",
+      "translation": "有些父母可能会看重工作保障，因为他们有固定的家庭开支。",
+      "keyPhrases": [
+        "value [job security/time off] because [原因]"
+      ],
+      "note": "job security不等于工作场所安全；leave作休假不可数；the amount of time off而非amount of break。 使用提示：就业稳定性/带薪年假；薪资以外的工作因素",
+      "sourceRef": "ZZNing口语资料 · L8 23—25；L7 32。"
+    },
+    {
+      "id": "speaking-core-u08",
+      "order": 38,
+      "cue": "短期课程可能只涉及到该主题的表面，但它可以帮助初学者决定他们是否喜欢它。",
+      "english": "A short course may only scratch the surface of the subject, but it can help beginners decide whether they enjoy it.",
+      "translation": "短期课程可能只涉及到该主题的表面，但它可以帮助初学者决定他们是否喜欢它。",
+      "keyPhrases": [
+        "gain in-depth knowledge of [领域]"
+      ],
+      "note": "scratch在此不是物理刮；广泛入门不是无价值；in-depth修饰名词。 使用提示：深入了解/仅触及表面；专精与广泛学习",
+      "sourceRef": "ZZNing口语资料 · L8 27及实际slide27备注。"
+    },
+    {
+      "id": "speaking-core-u09",
+      "order": 39,
+      "cue": "比较成本和旅行时间可以帮助人们就居住地点做出明智的决定。",
+      "english": "Comparing costs and travel time can help people make an informed decision about where to live.",
+      "translation": "比较成本和旅行时间可以帮助人们就居住地点做出明智的决定。",
+      "keyPhrases": [
+        "weigh up [A and B] before [doing]"
+      ],
+      "note": "并非information越多越一定更好；不要make a decision lightly等于快速。 使用提示：权衡选项/根据相关信息决策；选择工作、住房、产品",
+      "sourceRef": "ZZNing口语资料 · L7 66—71决策思路；两条词块是本次语言补充。"
+    },
+    {
+      "id": "speaking-core-u10",
+      "order": 40,
+      "cue": "限时优惠可能会让购物者觉得他们必须迅速采取行动，从而鼓励冲动购买。",
+      "english": "Limited-time offers may encourage impulsive buying by making shoppers feel they have to act quickly.",
+      "translation": "限时优惠可能会让购物者觉得他们必须迅速采取行动，从而鼓励冲动购买。",
+      "keyPhrases": [
+        "[营销做法] may encourage impulsive buying by [机制]."
+      ],
+      "note": "广告不全是虚假；spending多不自动是浪费；消费者行为需用may等合理限定。 使用提示：冲动购买/夸大产品好处；广告利弊",
+      "sourceRef": "ZZNing口语资料 · L7 83；具体限时机制为补充示例。"
+    },
+    {
+      "id": "speaking-core-s01",
+      "order": 41,
+      "cue": "我还记得以前和朋友们打羽毛球的公园。",
+      "english": "I still remember the park where I used to play badminton with my friends.",
+      "translation": "我还记得以前和朋友们打羽毛球的公园。",
+      "keyPhrases": [
+        "I still remember [地点] where I used to [活动]."
+      ],
+      "note": "厦门和“20多年”来自N1课堂示例，不能直接填入用户答案；where修饰地点。 使用提示：童年地点与情感联系；家乡、童年好友",
+      "sourceRef": "ZZNing口语资料 · N1 60原材料故事线；badminton为本次演示槽位。"
+    },
+    {
+      "id": "speaking-core-s02",
+      "order": 42,
+      "cue": "银色，金属材质，设计简洁、时尚。",
+      "english": "It was silver and made of metal, with a simple, sleek design.",
+      "translation": "银色，金属材质，设计简洁、时尚。",
+      "keyPhrases": [
+        "It was [颜色] and made of [材质], with [设计细节]."
+      ],
+      "note": "sleek外观平滑利落，不是声音流畅；pink/metal不可当用户事实；made of通常材料可辨。 使用提示：颜色、材质、外观组成具体物品描写；礼物或手表",
+      "sourceRef": "ZZNing口语资料 · N1 98原示例粉色金属手表；修正made it looks。"
+    },
+    {
+      "id": "speaking-core-s03",
+      "order": 43,
+      "cue": "厨房对我来说就像一个小型食品实验室，因为我喜欢尝试新食谱。",
+      "english": "The kitchen is like a small food lab for me because I enjoy trying new recipes.",
+      "translation": "厨房对我来说就像一个小型食品实验室，因为我喜欢尝试新食谱。",
+      "keyPhrases": [
+        "[地点] is like a small [比喻] for me because [实际活动]."
+      ],
+      "note": "比喻必须与实际活动有关；用户不做饭就不用；避免整段照搬老师家庭陪伴故事。 使用提示：用轻松比喻表达房间对自己的作用，再加人物互动",
+      "sourceRef": "ZZNing口语资料 · P1 53原材料示例；“like”与因果为本次整理。"
+    },
+    {
+      "id": "speaking-core-s04",
+      "order": 44,
+      "cue": "我使用简短的教程来复习困难的步骤，尤其是当我陷入家庭作业问题时。",
+      "english": "I use short tutorials to review a difficult step, especially when I get stuck on a homework problem.",
+      "translation": "我使用简短的教程来复习困难的步骤，尤其是当我陷入家庭作业问题时。",
+      "keyPhrases": [
+        "I use [资源] to [具体动作], especially when [困难]."
+      ],
+      "note": "Bilibili是N1 image1示范，不代表用户常用；grades提高不能无依据保证。 使用提示：把“网站有用”具体到某学习动作；网站、视频、科技",
+      "sourceRef": "ZZNing口语资料 · N1 image1对照图：模糊relax/grades→educational videos/English/math；本次强调学习过程。"
+    }
+  ]
+}

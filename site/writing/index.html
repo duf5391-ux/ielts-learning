@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0D4A6A">
+  <title>做题模式</title>
+  <link rel="stylesheet" href="./assets/original/index-CdMK026C.css">
+  <link rel="stylesheet" href="./assets/original/LoadingProgress-DNMon3m2.css">
+  <link rel="stylesheet" href="./assets/original/useExamTimerLifecycle-vSLzb127.css">
+  <link rel="stylesheet" href="./assets/original/TextSelection-B0O_YePK.css">
+  <link rel="stylesheet" href="./assets/original/UnifiedLayout-DMf2w6Lr.css">
+  <link rel="stylesheet" href="./assets/original/TextPanel-BDmo_KzK.css">
+  <link rel="stylesheet" href="./assets/original/WritingMaterialPanel-DQayaspV.css">
+  <link rel="stylesheet" href="./assets/original/useExamConfirmDialog-DL26E0pX.css">
+  <link rel="stylesheet" href="./assets/original/WritingReviewPage-DG44U8SD.css">
+  <link rel="stylesheet" href="./assets/original/WritingExamPage-C6aQPOV7.css">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./coach.css">
+<script src="../word-context/vendor/cloudbase-sdk.js"></script><style>.writing-account{display:inline-block;padding:4px 8px;color:inherit;font-size:13px;text-decoration:underline}</style></head>
+<body data-text-scale="regular">
+  <div id="app"><div id="app-shell" class="app-shell">
+    <div data-v-32bc0a30 class="wc-bar wc-bar--win" style="height:36px;--wc-bg:#0D4A6A;--wc-fg:#ffffff;--wc-fg-muted:rgba(255,255,255,.7);--wc-hover:rgba(255,255,255,.10);--wc-active:rgba(255,255,255,.16)">
+      <div data-v-32bc0a30 class="wc-left">
+        <div data-v-32bc0a30 class="wc-menu-trigger">
+          <button data-v-32bc0a30 id="window-menu" class="wc-icon-btn" type="button" aria-label="菜单" aria-haspopup="menu" aria-expanded="false"><svg data-v-32bc0a30 width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path data-v-32bc0a30 d="M2.5 4h11M2.5 8h11M2.5 12h11"/></svg></button>
+          <div data-v-32bc0a30 id="window-menu-panel" class="wc-menu" role="menu" hidden>
+            <button data-v-32bc0a30 id="window-about" class="wc-menu-item" role="menuitem" type="button"><span data-v-32bc0a30>版本信息</span></button>
+            <div data-v-32bc0a30 class="wc-menu-sep" role="separator"></div>
+            <button data-v-32bc0a30 id="window-menu-exit" class="wc-menu-item" role="menuitem" type="button"><span data-v-32bc0a30>退出</span><span data-v-32bc0a30 class="wc-menu-shortcut">Ctrl+Q</span></button>
+          </div>
+        </div>
+        <button data-v-32bc0a30 id="nav-back" class="wc-icon-btn" type="button" aria-label="后退"><svg data-v-32bc0a30 width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path data-v-32bc0a30 d="M10 3l-5 5 5 5"/></svg></button>
+        <button data-v-32bc0a30 id="nav-forward" class="wc-icon-btn" type="button" aria-label="前进" disabled><svg data-v-32bc0a30 width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path data-v-32bc0a30 d="M6 3l5 5-5 5"/></svg></button>
+        <button data-v-32bc0a30 id="nav-reload" class="wc-icon-btn" type="button" aria-label="重新加载"><svg data-v-32bc0a30 width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path data-v-32bc0a30 d="M13 3v4h-4 M13 7A5.5 5.5 0 1011.7 12.5"/></svg></button>
+      </div>
+      <div data-v-32bc0a30 class="wc-drag"><span data-v-32bc0a30 id="window-title" class="wc-title">做题模式</span></div>
+      <div data-v-32bc0a30 class="wc-right" style="width:138px">
+        <button data-v-32bc0a30 id="window-minimize" class="window-control" type="button" aria-label="最小化"><svg data-v-32bc0a30 width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path data-v-32bc0a30 d="M0 5.5h10"/></svg></button>
+        <button data-v-32bc0a30 id="window-maximize" class="window-control" type="button" aria-label="最大化"><svg data-v-32bc0a30 width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><rect data-v-32bc0a30 x=".5" y=".5" width="9" height="9"/></svg></button>
+        <button data-v-32bc0a30 id="window-close" class="window-control window-control--close" type="button" aria-label="关闭"><svg data-v-32bc0a30 width="10" height="10" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path data-v-32bc0a30 d="M1 1l14 14M15 1L1 15"/></svg></button>
+      </div>
+    </div>
+    <div class="app-shell__body">
+      <div id="exam-view" class="app-container app-container--writing-exam">
+        <div class="content-frame">
+          <header data-v-e4eeb50d id="exam-header" class="exam-header">
+            <div data-v-e4eeb50d class="exam-header__left">
+              <div data-v-e4eeb50d class="exam-header__candidate-info"><span data-v-e4eeb50d class="label">考号: </span><span data-v-e4eeb50d id="candidate-number" class="value">[你的考号]</span></div>
+              <div data-v-e4eeb50d class="exam-header__time-remaining exam-header__time-remaining--normal"><span data-v-e4eeb50d id="timer-text">选择计时模式...</span><button data-v-e4eeb50d id="timer-settings" class="exam-header__timer-link" type="button" hidden>计时器</button><button data-v-e4eeb50d id="pause-timer" class="exam-header__timer-link" type="button" hidden>暂停</button></div>
+            </div>
+            <div data-v-e4eeb50d class="exam-header__right">
+              <div data-v-e4eeb50d class="text-scale-trigger-container">
+                <button data-v-e4eeb50d id="font-button" class="exam-header__icon-button" type="button" aria-label="字号" aria-expanded="false" disabled><svg data-v-e4eeb50d data-v-d7613b4c class="app-icon app-icon--font-size" style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path data-v-e4eeb50d data-v-d7613b4c d="M3.5 18 8 7 12.5 18"/><path data-v-e4eeb50d data-v-d7613b4c d="M5.2 14H10.8"/><path data-v-e4eeb50d data-v-d7613b4c d="M14.5 18 17.5 10.5 20.5 18"/><path data-v-e4eeb50d data-v-d7613b4c d="M15.6 15.4H19.4"/></svg></button>
+                <div data-v-e4eeb50d id="font-menu" class="text-scale-panel" role="group" aria-label="正文字号" hidden>
+                  <button data-v-e4eeb50d class="text-scale-btn text-scale-btn--regular is-active" type="button" data-scale="regular" aria-pressed="true">Regular</button>
+                  <button data-v-e4eeb50d class="text-scale-btn text-scale-btn--large" type="button" data-scale="large" aria-pressed="false">Large</button>
+                  <button data-v-e4eeb50d class="text-scale-btn text-scale-btn--xl" type="button" data-scale="xl" aria-pressed="false">Extra Large</button>
+                </div>
+              </div>
+              <button data-v-e4eeb50d id="notes-button" class="exam-header__icon-button" type="button" aria-label="Notes" disabled><svg data-v-e4eeb50d data-v-d7613b4c class="app-icon app-icon--edit" style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path data-v-e4eeb50d data-v-d7613b4c d="M16.8 4.2a2.12 2.12 0 0 1 3 3L8.5 18.5 4 20l1.5-4.5Z"/><path data-v-e4eeb50d data-v-d7613b4c d="M15 6 18 9"/></svg></button>
+            </div>
+          </header>
+          <div data-v-90f7566b class="part-header">
+            <div data-v-90f7566b class="part-header-box"><div data-v-90f7566b id="part-number" class="part-num">Part 2</div><div data-v-90f7566b id="part-description" class="part-description">You should spend about 40 minutes on this task. Write at least 250 words.</div></div>
+          </div>
+          <main class="main-content">
+              <div data-v-9c6a0fe1 id="pause-overlay" class="pause-overlay" role="button" tabindex="0" aria-label="继续考试" hidden><div data-v-9c6a0fe1 class="pause-content"><h2 data-v-9c6a0fe1 class="pause-title">已暂停</h2><p data-v-9c6a0fe1 class="pause-description">计时已暂停，页面暂时锁定<br data-v-9c6a0fe1>点击此处继续</p></div></div>
+              <div data-v-6cd01e15 id="split-layout" class="unified-layout">
+                <div data-v-6cd01e15 id="split-left" class="unified-left" style="width:calc((100% - 8px)/2);flex-shrink:0">
+                  <div data-v-6cd01e15 class="unified-left__content">
+                    <div data-v-0a170946 class="writing-material-panel" data-v-6cd01e15>
+                      <div data-v-0a170946 id="prompt-top" class="writing-material-panel__supplement writing-material-panel__supplement--top" data-highlight-toolbar-disabled="true">Write about the following topic:</div>
+                      
+                      <div data-v-b3003288 class="karaoke-player" data-v-0a170946>
+                        <div data-v-b3003288 class="karaoke-transcript" tabindex="-1">
+                          <div data-v-b3003288 data-highlight-root="text-content">
+                            <div data-v-b3003288 id="prompt-content" data-highlight-root="text-body">
+                              <p data-v-b3003288 class="karaoke-paragraph karaoke-paragraph--reading"><span data-v-b3003288 class="karaoke-sentence" data-translation-layer="source" data-sentence-index="0">The best way to make society happier is to ensure that the richest and poorest people have the smallest differences in earnings. </span></p>
+                              <p data-v-b3003288 class="karaoke-paragraph karaoke-paragraph--reading"><span data-v-b3003288 class="karaoke-sentence" data-translation-layer="source" data-sentence-index="1">To what extent do you agree or disagree? </span></p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div data-v-0a170946 id="prompt-bottom" class="writing-material-panel__supplement writing-material-panel__supplement--bottom" data-highlight-toolbar-disabled="true">Give reasons for your answer and include any relevant examples from your own knowledge or experience.</div>
+                    </div></div>
+                </div>
+                <div data-v-6cd01e15 id="split-resizer" class="unified-resizer-v" role="separator" aria-label="调整题干和作文宽度" aria-orientation="vertical" tabindex="0"><div data-v-6cd01e15 class="unified-resizer-v__handle"></div></div>
+                <div data-v-6cd01e15 id="split-right" class="unified-right" style="flex:1;min-width:420px">
+                  <div data-v-6cd01e15 class="unified-right__content"><div data-v-6cd01e15 class="unified-right__inner">
+                      <section data-v-c3b5f822 class="writing-answer-panel" aria-label="作文输入" data-v-6cd01e15>
+                        <textarea data-v-c3b5f822 id="answer" class="writing-answer-panel__textarea" placeholder="Type your response here..." aria-label="作文输入" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off" data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false" disabled></textarea>
+                        <div data-v-c3b5f822 class="writing-answer-panel__count">Word count: <span data-v-c3b5f822 id="word-count">0</span></div>
+                      </section></div></div>
+                </div>
+              </div>
+          </main>
+          <footer class="exam-footer">
+            <div class="footer-top">
+              <div id="part-nav" class="part-navigation">
+                <div class="part-section active"><div class="part-nav-header">
+                  <div class="part-label-wrapper"><div id="part-answer-indicator" class="part-answer-indicator"></div><div id="part-label" class="part-label">Part 2</div></div>
+                  <div class="question-numbers"><div class="question-number-wrapper"><div id="answer-indicator" class="answer-indicator"></div><button id="question-number" class="question-number active" type="button">2</button></div></div>
+                </div></div>
+              </div>
+            </div>
+            <div class="footer-bottom"><div class="controls">
+              <div class="control-left"><div class="time-display">Writing 题库</div><div id="page-status" class="page-status page-status--ok"><svg data-v-d7613b4c class="app-icon app-icon--check-circle" style="width:12px;height:12px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle data-v-d7613b4c cx="12" cy="12" r="9"/><path data-v-d7613b4c d="M8.5 12.5 11 15 16 9.5"/></svg><span>页面状态正常</span></div></div>
+              <div class="control-buttons"><button id="finish-button" class="footer-bottom-btn btn-secondary" type="button" disabled><svg data-v-d7613b4c class="app-icon app-icon--check-circle" style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle data-v-d7613b4c cx="12" cy="12" r="9"/><path data-v-d7613b4c d="M8.5 12.5 11 15 16 9.5"/></svg><span>Finish section</span></button><button id="exit-button" class="footer-bottom-btn btn-danger" type="button"><svg data-v-d7613b4c class="app-icon app-icon--poweroff" style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path data-v-d7613b4c d="M18.36 6.64a9 9 0 1 1-12.73 0"/><line data-v-d7613b4c x1="12" y1="3" x2="12" y2="12"/></svg><span>Exit</span></button></div>
+            </div></div>
+          </footer>
+        </div>
+        <div data-v-a86b5d75 class="text-selection-container">
+          <div data-v-a86b5d75 id="selection-toolbar" class="selection-popup" hidden><button data-v-a86b5d75 id="selection-note" class="popup-btn note-btn" type="button"><svg data-v-a86b5d75 data-v-d7613b4c class="app-icon app-icon--edit" style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path data-v-a86b5d75 data-v-d7613b4c d="M16.8 4.2a2.12 2.12 0 0 1 3 3L8.5 18.5 4 20l1.5-4.5Z"/><path data-v-a86b5d75 data-v-d7613b4c d="M15 6 18 9"/></svg><span data-v-a86b5d75>Note</span></button><button data-v-a86b5d75 id="selection-highlight" class="popup-btn highlight-btn" type="button"><svg data-v-a86b5d75 data-v-d7613b4c class="app-icon app-icon--highlight" style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path data-v-a86b5d75 data-v-d7613b4c d="M13.5 6 18 10.5 12 16.5 7.5 12 13.5 6Z"/><path data-v-a86b5d75 data-v-d7613b4c d="M7.5 12 5 17 10 14.5"/><line data-v-a86b5d75 data-v-d7613b4c x1="5" y1="20.5" x2="13" y2="20.5"/></svg><span data-v-a86b5d75>Highlight</span></button></div>
+          <div data-v-a86b5d75 id="clear-selection-toolbar" class="selection-popup clear-popup" hidden><button data-v-a86b5d75 id="selection-clear" class="popup-btn clear-btn" type="button"><svg data-v-a86b5d75 data-v-d7613b4c class="app-icon app-icon--close" style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path data-v-a86b5d75 data-v-d7613b4c d="M18 6 6 18"/><path data-v-a86b5d75 data-v-d7613b4c d="M6 6 18 18"/></svg><span data-v-a86b5d75>Clear highlight</span></button></div>
+        </div>
+        <aside data-v-82065d71 id="notes-panel" class="exam-note-panel" aria-label="Notes" hidden>
+          <div data-v-82065d71 class="sidebar-header"><span data-v-82065d71 class="sidebar-title">NOTE</span><div data-v-82065d71 class="sidebar-actions"><button data-v-82065d71 id="notes-toggle" class="action-btn" title="Toggle visibility" aria-label="Toggle visibility" type="button"><svg data-v-82065d71 data-v-d7613b4c class="app-icon app-icon--eye" style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path data-v-82065d71 data-v-d7613b4c d="M2.6 12C5 7.4 8.4 5.4 12 5.4 15.6 5.4 19 7.4 21.4 12 19 16.6 15.6 18.6 12 18.6 8.4 18.6 5 16.6 2.6 12Z"/><circle data-v-82065d71 data-v-d7613b4c cx="12" cy="12" r="3"/></svg></button><button data-v-82065d71 id="notes-close" class="action-btn close-btn" title="Close" aria-label="Close" type="button"><svg data-v-82065d71 data-v-d7613b4c class="app-icon app-icon--close" style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path data-v-82065d71 data-v-d7613b4c d="M18 6 6 18"/><path data-v-82065d71 data-v-d7613b4c d="M6 6 18 18"/></svg></button></div></div>
+          <div data-v-82065d71 id="notes-list" class="notes-list"><div data-v-82065d71 id="notes-empty" class="empty-state"><p data-v-82065d71>No notes yet</p><p data-v-82065d71 class="empty-hint">Select text and click "Note" to create a note</p></div></div>
+        </aside>
+      </div>
+    </div>
+  </div></div>
+  <div data-v-7f118aa8 id="timer-overlay" class="etm-overlay" role="presentation">
+    <section data-v-7f118aa8 id="timer-dialog" class="pack-modal etm-modal" role="dialog" aria-modal="true" aria-labelledby="etm-title">
+      <div data-v-7f118aa8 class="pack-modal-hd etm-hd"><div data-v-7f118aa8><div data-v-7f118aa8 id="etm-title" class="pack-modal-title">设定时间</div><div data-v-7f118aa8 class="pack-modal-desc">阅读 · 单篇练习 · 进入考试前，先选择本次的计时方式。</div></div><button data-v-7f118aa8 id="timer-close" class="pack-modal-x" type="button" aria-label="关闭"><svg data-v-7f118aa8 width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path data-v-7f118aa8 d="M4 4l8 8M12 4l-8 8"/></svg></button></div>
+      <div data-v-7f118aa8 class="pack-modal-bd etm-bd">
+        <div data-v-7f118aa8 class="etm-tiles" role="radiogroup" aria-label="计时方式">
+          <button data-v-7f118aa8 id="mode-untimed" class="etm-tile" type="button" role="radio" aria-checked="false"><span data-v-7f118aa8 class="etm-tile-ico"><svg data-v-7f118aa8 viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle data-v-7f118aa8 cx="12" cy="13" r="8"/><path data-v-7f118aa8 d="M12 9v4"/><path data-v-7f118aa8 d="M9 3h6"/><path data-v-7f118aa8 d="M4 5l2.5 2.5"/><path data-v-7f118aa8 d="M4.5 21.5l15-15" opacity="0.9"/></svg></span><span data-v-7f118aa8 class="etm-tile-name">不计时</span><span data-v-7f118aa8 class="etm-tile-sub">不限时间</span><span data-v-7f118aa8 class="etm-tile-check" aria-hidden="true"><svg data-v-7f118aa8 width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path data-v-7f118aa8 d="M3 8.5l3.5 3L13 5"/></svg></span></button>
+          <button data-v-7f118aa8 id="mode-timed" class="etm-tile is-selected" type="button" role="radio" aria-checked="true"><span data-v-7f118aa8 class="etm-tile-ico"><svg data-v-7f118aa8 viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle data-v-7f118aa8 cx="12" cy="13" r="8"/><path data-v-7f118aa8 d="M12 13l3-3"/><path data-v-7f118aa8 d="M9 3h6"/><path data-v-7f118aa8 d="M19 5l1.5 1.5"/></svg></span><span data-v-7f118aa8 class="etm-tile-name">计时</span><span data-v-7f118aa8 class="etm-tile-sub">计时，到时弹出提交提示</span><span data-v-7f118aa8 class="etm-tile-check" aria-hidden="true"><svg data-v-7f118aa8 width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path data-v-7f118aa8 d="M3 8.5l3.5 3L13 5"/></svg></span></button>
+        </div>
+        <div data-v-7f118aa8 id="timer-duration" class="etm-dur is-open" aria-hidden="false"><div data-v-7f118aa8 class="etm-dur-inner"><div data-v-7f118aa8 class="etm-dur-stepper">
+          <button data-v-7f118aa8 id="timer-minus" class="etm-step-btn" type="button" aria-label="减少 1 分钟"><svg data-v-7f118aa8 width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path data-v-7f118aa8 d="M3.5 8h9"/></svg></button>
+          <div data-v-7f118aa8 class="etm-dur-display"><span data-v-7f118aa8 id="timer-minutes" class="etm-dur-num">40</span><span data-v-7f118aa8 class="etm-dur-unit">分钟</span></div>
+          <button data-v-7f118aa8 id="timer-plus" class="etm-step-btn" type="button" aria-label="增加 1 分钟"><svg data-v-7f118aa8 width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path data-v-7f118aa8 d="M8 3.5v9M3.5 8h9"/></svg></button>
+        </div></div></div>
+      </div>
+      <div data-v-7f118aa8 class="pack-modal-ft etm-ft etm-ft--actions-only"><div data-v-7f118aa8 class="etm-ft-actions"><button data-v-7f118aa8 id="timer-back" class="pack-btn" type="button">返回目录页</button><button data-v-7f118aa8 id="timer-start" class="pack-btn pack-btn--primary" type="button">开始考试 <svg data-v-7f118aa8 viewBox="0 0 16 16" width="11" height="11" fill="currentColor" aria-hidden="true"><path data-v-7f118aa8 d="M4.5 3l8 5-8 5z"/></svg></button></div></div>
+    </section>
+  </div>
+  <div data-v-9e180175 id="confirm-overlay" class="exam-confirm" role="dialog" aria-modal="true" aria-labelledby="confirm-title" hidden>
+    <div data-v-9e180175 class="exam-confirm__panel"><div data-v-9e180175 class="exam-confirm__header"><div data-v-9e180175 id="confirm-icon" class="exam-confirm__icon exam-confirm__icon--submit"><svg data-v-9e180175 data-v-d7613b4c class="app-icon app-icon--check-circle" style="width:16px;height:16px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle data-v-9e180175 data-v-d7613b4c cx="12" cy="12" r="9"/><path data-v-9e180175 data-v-d7613b4c d="M8.5 12.5 11 15 16 9.5"/></svg></div><h2 data-v-9e180175 id="confirm-title" class="exam-confirm__title">提交本节？</h2></div><p data-v-9e180175 id="confirm-message" class="exam-confirm__message">提交后将进入复盘页面，确认提交当前作文吗？</p><div data-v-9e180175 class="exam-confirm__actions"><button data-v-9e180175 id="confirm-cancel" class="exam-confirm__btn exam-confirm__btn--secondary" type="button">取消</button><button data-v-9e180175 id="confirm-ok" class="exam-confirm__btn exam-confirm__btn--primary" type="button">提交</button></div></div>
+  </div>
+  <script type="module" src="./app.js"></script>
+  <script type="module" src="./coach.js"></script>
+</body>
+</html>

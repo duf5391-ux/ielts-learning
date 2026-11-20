@@ -44,6 +44,7 @@ dialog[open]{display:flex;flex-direction:column;overflow:hidden}.dialog-head{fle
 .study-paths{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .listening-entry,.context-entry{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:24px;position:relative;overflow:hidden}
 .listening-entry{border-top:3px solid var(--accent);padding-top:22px}.context-entry{border-top:3px solid var(--accent-line);padding-top:22px}
+.listening-entry>p{flex-shrink:0;grid-column:1/-1;min-width:0;margin-top:12px;font-size:12px;line-height:1.7;overflow-wrap:anywhere}
 .path-heading{display:flex;align-items:center;gap:12px}.path-heading>div{min-width:0}.path-heading h2{font-size:19px;font-weight:650;line-height:1.4;letter-spacing:-.3px}.path-heading p{font-size:12px;line-height:1.7;color:var(--muted);margin-top:5px}.path-heading>.text-btn{margin-left:auto;padding:4px;min-height:30px;font-size:20px}
 .path-icon{display:grid;place-items:center;width:42px;height:42px;flex:0 0 42px;background:var(--accent-soft);color:var(--accent);border-radius:12px}.path-icon svg{width:23px;height:23px}
 .path-metrics{display:flex;align-items:center;gap:38px;margin:25px 0 24px}.path-metrics>div{display:flex;align-items:baseline;gap:9px}.path-metrics strong{font:600 30px/1 var(--serif);letter-spacing:-1px}.path-metrics span{font-size:12px;color:var(--muted)}.path-metrics>.text-btn{margin-left:auto;font-size:12px;padding:5px 0}
@@ -76,3 +77,6 @@ dialog[open]{display:flex;flex-direction:column;overflow:hidden}.dialog-head{fle
  .sidebar-bottom,body:has(.preview-notice) .sidebar-bottom{right:12px;top:calc(10px + var(--preview-offset))}.sidebar-bottom .nav-link{padding:8px;min-height:34px}.sidebar-bottom .nav-link span{display:none}
  .home,.workspace>.content{padding-top:20px}.home-head{margin-bottom:18px}.home-head h1{font-size:23px}.home-head .subtle{font-size:12px;margin-top:5px}.path-metrics{margin:19px 0}.path-foot{margin-top:14px;padding-top:12px}.listening-entry .path-foot{margin-bottom:0}.path-heading h2{font-size:18px}
 }
+
+.nav-divider{flex-shrink:0;border-top:1px solid var(--line);margin:10px 0}
+@media(max-width:900px){.nav-divider{border-top:0;border-left:1px solid var(--line);margin:4px 6px;align-self:stretch}}

@@ -1,0 +1,9 @@
+/* WritingCatalogSurface uses its original global and scoped component CSS. */
+[hidden] { display: none !important; }
+.catalog-header{padding:24px 28px 14px}.catalog-header h1{margin:0 0 8px;font-size:24px}.catalog-header p{margin:0;color:#62716c}
+.catalog-search{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:16px 28px}.catalog-search input{flex:1;min-width:160px;max-width:600px}
+.catalog-search input,.catalog-search select,.catalog-pagination button{padding:10px 12px;border:1px solid #cbd5d1;border-radius:6px;background:white;font:inherit}
+.catalog-pagination{display:flex;align-items:center;justify-content:center;gap:24px;padding:24px}.catalog-pagination button:disabled{opacity:.45}
+.catalog-card-title{font-size:14px;margin:0 0 12px;color:#53665e}.wq-cards .wq-card{min-height:230px}.wq-cards .wq-grid-actions{opacity:1!important;visibility:visible!important;transform:none!important}
+.wq-cards a{text-decoration:none}.wq-grid-tagrow{flex-wrap:wrap}#catalog-error{padding:28px}
+@media(max-width:600px){.catalog-header,.catalog-search{padding-left:16px;padding-right:16px}}

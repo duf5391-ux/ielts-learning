@@ -1,0 +1,426 @@
+{
+  "schemaVersion": 1,
+  "title": "剑雅21 Test 1 Part 1 原音语境",
+  "questions": [
+    {
+      "questionId": "c21-t1-p1-weather-v1",
+      "wordId": "listen-e5e72beb4e3c6926",
+      "term": "weather",
+      "text": "So you learn about things like the weather, which is obviously really important and also the tides, as well as learning basic sailing skills.",
+      "answerStart": 35,
+      "answerEnd": 42,
+      "translation": "所以，你会学习天气等知识——天气显然非常重要——以及潮汐知识，同时学习基本的帆船驾驶技能。",
+      "contextMeaning": "天气",
+      "source": {
+        "title": "Cambridge IELTS 21 Academic · Test 1 · Part 1",
+        "volume": 21,
+        "test": 1,
+        "part": 1,
+        "pdfPages": [
+          98
+        ],
+        "originalQuestion": 2,
+        "sourceSha256": "f9dcea441bca98b29b9dbb1812b284910867857a8cf6443fdfedbe05fedc5160",
+        "start": 192.38,
+        "end": 202.92
+      },
+      "audio": {
+        "file": "data/listening-authentic/c21-t1-p1-weather-v1.wav",
+        "sha256": "e11804e040de1d0ca757ee9f83aaf4fb90b557c46776be4ece9112b499ee71d1",
+        "duration": 10.54
+      }
+    },
+    {
+      "questionId": "c21-t1-p1-safety-v1",
+      "wordId": "listen-856e8bd358ece398",
+      "term": "safety",
+      "text": "You go out into the harbour in special training dinghies for beginners, two people in each dinghy and an instructor. He or she will make sure you understand everything you need to know about safety.",
+      "answerStart": 191,
+      "answerEnd": 197,
+      "translation": "你们会乘坐专供初学者训练的小帆船驶入港湾，每条船上有两名学员和一名教练。教练会确保你掌握所有必需的安全知识。",
+      "contextMeaning": "安全",
+      "source": {
+        "title": "Cambridge IELTS 21 Academic · Test 1 · Part 1",
+        "volume": 21,
+        "test": 1,
+        "part": 1,
+        "pdfPages": [
+          98
+        ],
+        "originalQuestion": 3,
+        "sourceSha256": "f9dcea441bca98b29b9dbb1812b284910867857a8cf6443fdfedbe05fedc5160",
+        "start": 203.38,
+        "end": 218.78
+      },
+      "audio": {
+        "file": "data/listening-authentic/c21-t1-p1-safety-v1.wav",
+        "sha256": "e860a5520add12294a39d150797bd6bc715c20458b15370b840c3ef5b19ed149",
+        "duration": 15.4
+      }
+    },
+    {
+      "questionId": "c21-t1-p1-discount-v1",
+      "wordId": "listen-221617318bcf5128",
+      "term": "discount",
+      "text": "But it’s a bit cheaper if you decide to join the club. There's a discount for members.",
+      "answerStart": 65,
+      "answerEnd": 73,
+      "translation": "如果你决定加入俱乐部，费用会便宜一些。会员可以享受折扣。",
+      "contextMeaning": "折扣",
+      "source": {
+        "title": "Cambridge IELTS 21 Academic · Test 1 · Part 1",
+        "volume": 21,
+        "test": 1,
+        "part": 1,
+        "pdfPages": [
+          98
+        ],
+        "originalQuestion": 4,
+        "sourceSha256": "f9dcea441bca98b29b9dbb1812b284910867857a8cf6443fdfedbe05fedc5160",
+        "start": 228.45,
+        "end": 234.16
+      },
+      "audio": {
+        "file": "data/listening-authentic/c21-t1-p1-discount-v1.wav",
+        "sha256": "8abf05c882c196f0c6ad62f8093329b98e0b5c3cfc77cab97a3e59c5e0250d38",
+        "duration": 5.71
+      }
+    },
+    {
+      "questionId": "c21-t1-p1-dictionary-v1",
+      "wordId": "listen-177ca70f42def123",
+      "term": "dictionary",
+      "text": "Yes, everything's included and you also get a really good dictionary explaining all the sailing terminology.",
+      "answerStart": 58,
+      "answerEnd": 68,
+      "translation": "是的，所有费用都包含在内，你还会得到一本很好的词典，解释各种帆船运动术语。",
+      "contextMeaning": "词典",
+      "source": {
+        "title": "Cambridge IELTS 21 Academic · Test 1 · Part 1",
+        "volume": 21,
+        "test": 1,
+        "part": 1,
+        "pdfPages": [
+          98
+        ],
+        "originalQuestion": 5,
+        "sourceSha256": "f9dcea441bca98b29b9dbb1812b284910867857a8cf6443fdfedbe05fedc5160",
+        "start": 242.36,
+        "end": 251.32
+      },
+      "audio": {
+        "file": "data/listening-authentic/c21-t1-p1-dictionary-v1.wav",
+        "sha256": "84cd28f027028d42ae1c676cac9082951fbf6607a036a2c5183beace525e8fbf",
+        "duration": 8.96
+      }
+    },
+    {
+      "questionId": "c21-t1-p1-certificate-v1",
+      "wordId": "listen-03d66dd08835c1ca",
+      "term": "certificate",
+      "text": "And on completion of the course you get a certificate. Then you're ready to move on to the Level 2 course.",
+      "answerStart": 42,
+      "answerEnd": 53,
+      "translation": "完成课程后，你会获得一张证书。随后，你就可以继续学习二级课程了。",
+      "contextMeaning": "证书",
+      "source": {
+        "title": "Cambridge IELTS 21 Academic · Test 1 · Part 1",
+        "volume": 21,
+        "test": 1,
+        "part": 1,
+        "pdfPages": [
+          98
+        ],
+        "originalQuestion": 6,
+        "sourceSha256": "f9dcea441bca98b29b9dbb1812b284910867857a8cf6443fdfedbe05fedc5160",
+        "start": 259.42,
+        "end": 267.2
+      },
+      "audio": {
+        "file": "data/listening-authentic/c21-t1-p1-certificate-v1.wav",
+        "sha256": "4a2eed541f0e5554a54fcbe2505f3e8cde279d8093e1e9202267e1ae1d8eb673",
+        "duration": 7.78
+      }
+    },
+    {
+      "questionId": "c21-t1-p1-videos-v1",
+      "wordId": "listen-26760e7ce5a56f4b",
+      "term": "videos",
+      "text": "I recommend you watch some videos we use for training. They're available online.",
+      "answerStart": 27,
+      "answerEnd": 33,
+      "translation": "我建议你看一些我们用于培训的视频。这些视频可以在网上观看。",
+      "contextMeaning": "视频",
+      "source": {
+        "title": "Cambridge IELTS 21 Academic · Test 1 · Part 1",
+        "volume": 21,
+        "test": 1,
+        "part": 1,
+        "pdfPages": [
+          99
+        ],
+        "originalQuestion": 9,
+        "sourceSha256": "f9dcea441bca98b29b9dbb1812b284910867857a8cf6443fdfedbe05fedc5160",
+        "start": 367.2,
+        "end": 373.04
+      },
+      "audio": {
+        "file": "data/listening-authentic/c21-t1-p1-videos-v1.wav",
+        "sha256": "0c7efe300ae923d765465d2a61ab57a304b4deb1dbd64fe29f0ae02cab61e309",
+        "duration": 5.84
+      }
+    },
+    {
+      "questionId": "c21-t1-p1-course-v1",
+      "wordId": "listen-a908043ed469f361",
+      "term": "course",
+      "text": "The other option is the Level 1 course. These are two-day weekend courses and we run those all year round.",
+      "answerStart": 32,
+      "answerEnd": 38,
+      "translation": "另一个选择是一级课程。这类课程在周末进行，为期两天，我们全年都会开课。",
+      "contextMeaning": "课程",
+      "source": {
+        "title": "Cambridge IELTS 21 Academic · Test 1 · Part 1",
+        "volume": 21,
+        "test": 1,
+        "part": 1,
+        "pdfPages": [
+          98
+        ],
+        "originalQuestion": null,
+        "sourceSha256": "f9dcea441bca98b29b9dbb1812b284910867857a8cf6443fdfedbe05fedc5160",
+        "start": 175.7,
+        "end": 184.4
+      },
+      "audio": {
+        "file": "data/listening-authentic/c21-t1-p1-course-v1.wav",
+        "sha256": "425c48f2d54290c97caefc480a0e687a021cca870c73a06800cba8ed4834ab3e",
+        "duration": 8.7
+      }
+    },
+    {
+      "questionId": "c21-t1-p1-skills-v1",
+      "wordId": "listen-32c1cf49a2feee26",
+      "term": "skills",
+      "text": "This is a mix of theory and practical skills.",
+      "answerStart": 38,
+      "answerEnd": 44,
+      "translation": "这门课程结合了理论知识和实际操作技能。",
+      "contextMeaning": "技能",
+      "source": {
+        "title": "Cambridge IELTS 21 Academic · Test 1 · Part 1",
+        "volume": 21,
+        "test": 1,
+        "part": 1,
+        "pdfPages": [
+          98
+        ],
+        "originalQuestion": null,
+        "sourceSha256": "f9dcea441bca98b29b9dbb1812b284910867857a8cf6443fdfedbe05fedc5160",
+        "start": 188.25,
+        "end": 192.25
+      },
+      "audio": {
+        "file": "data/listening-authentic/c21-t1-p1-skills-v1.wav",
+        "sha256": "8697a66ea766cd202cdf8061c1c19faff3a7089107211d899d506e8e4190366b",
+        "duration": 4
+      }
+    },
+    {
+      "questionId": "c21-t1-p1-instructor-v1",
+      "wordId": "listen-cf2eb894cc40f5c6",
+      "term": "instructor",
+      "text": "You go out into the harbour in special training dinghies for beginners, two people in each dinghy and an instructor.",
+      "answerStart": 105,
+      "answerEnd": 115,
+      "translation": "你们会乘坐专供初学者训练的小帆船驶入港湾，每条船上有两名学员和一名教练。",
+      "contextMeaning": "教练；指导员",
+      "source": {
+        "title": "Cambridge IELTS 21 Academic · Test 1 · Part 1",
+        "volume": 21,
+        "test": 1,
+        "part": 1,
+        "pdfPages": [
+          98
+        ],
+        "originalQuestion": null,
+        "sourceSha256": "f9dcea441bca98b29b9dbb1812b284910867857a8cf6443fdfedbe05fedc5160",
+        "start": 203.38,
+        "end": 212.8
+      },
+      "audio": {
+        "file": "data/listening-authentic/c21-t1-p1-instructor-v1.wav",
+        "sha256": "6f81a902b74d379b939fb8692a0cb545ce092601405ba69ce67974e80abb93fb",
+        "duration": 9.42
+      }
+    },
+    {
+      "questionId": "c21-t1-p1-learning-v1",
+      "wordId": "listen-edd95740e339e6aa",
+      "term": "learning",
+      "text": "So you learn about things like the weather, which is obviously really important and also the tides, as well as learning basic sailing skills.",
+      "answerStart": 111,
+      "answerEnd": 119,
+      "translation": "所以，你会学习天气等知识——天气显然非常重要——以及潮汐知识，同时学习基本的帆船驾驶技能。",
+      "contextMeaning": "学习",
+      "source": {
+        "title": "Cambridge IELTS 21 Academic · Test 1 · Part 1",
+        "volume": 21,
+        "test": 1,
+        "part": 1,
+        "pdfPages": [
+          98
+        ],
+        "originalQuestion": null,
+        "sourceSha256": "f9dcea441bca98b29b9dbb1812b284910867857a8cf6443fdfedbe05fedc5160",
+        "start": 192.38,
+        "end": 202.92
+      },
+      "audio": {
+        "file": "data/listening-authentic/c21-t1-p1-learning-v1.wav",
+        "sha256": "e11804e040de1d0ca757ee9f83aaf4fb90b557c46776be4ece9112b499ee71d1",
+        "duration": 10.54
+      }
+    },
+    {
+      "questionId": "c21-t1-p1-training-v1",
+      "wordId": "listen-c2fb788c7deedbea",
+      "term": "training",
+      "text": "I recommend you watch some videos we use for training. They're available online.",
+      "answerStart": 45,
+      "answerEnd": 53,
+      "translation": "我建议你看一些我们用于培训的视频。这些视频可以在网上观看。",
+      "contextMeaning": "培训；训练",
+      "source": {
+        "title": "Cambridge IELTS 21 Academic · Test 1 · Part 1",
+        "volume": 21,
+        "test": 1,
+        "part": 1,
+        "pdfPages": [
+          99
+        ],
+        "originalQuestion": null,
+        "sourceSha256": "f9dcea441bca98b29b9dbb1812b284910867857a8cf6443fdfedbe05fedc5160",
+        "start": 367.2,
+        "end": 373.04
+      },
+      "audio": {
+        "file": "data/listening-authentic/c21-t1-p1-training-v1.wav",
+        "sha256": "0c7efe300ae923d765465d2a61ab57a304b4deb1dbd64fe29f0ae02cab61e309",
+        "duration": 5.84
+      }
+    },
+    {
+      "questionId": "c21-t1-p1-available-v1",
+      "wordId": "listen-ddd9818abacfde7a",
+      "term": "available",
+      "text": "I recommend you watch some videos we use for training. They're available online.",
+      "answerStart": 63,
+      "answerEnd": 72,
+      "translation": "我建议你看一些我们用于培训的视频。这些视频可以在网上观看。",
+      "contextMeaning": "可获取的；可观看的",
+      "source": {
+        "title": "Cambridge IELTS 21 Academic · Test 1 · Part 1",
+        "volume": 21,
+        "test": 1,
+        "part": 1,
+        "pdfPages": [
+          99
+        ],
+        "originalQuestion": null,
+        "sourceSha256": "f9dcea441bca98b29b9dbb1812b284910867857a8cf6443fdfedbe05fedc5160",
+        "start": 367.2,
+        "end": 373.04
+      },
+      "audio": {
+        "file": "data/listening-authentic/c21-t1-p1-available-v1.wav",
+        "sha256": "0c7efe300ae923d765465d2a61ab57a304b4deb1dbd64fe29f0ae02cab61e309",
+        "duration": 5.84
+      }
+    },
+    {
+      "questionId": "c21-t1-p1-online-v1",
+      "wordId": "listen-f6fc84c9f21c2490",
+      "term": "online",
+      "text": "I recommend you watch some videos we use for training. They're available online.",
+      "answerStart": 73,
+      "answerEnd": 79,
+      "translation": "我建议你看一些我们用于培训的视频。这些视频可以在网上观看。",
+      "contextMeaning": "在网上",
+      "source": {
+        "title": "Cambridge IELTS 21 Academic · Test 1 · Part 1",
+        "volume": 21,
+        "test": 1,
+        "part": 1,
+        "pdfPages": [
+          99
+        ],
+        "originalQuestion": null,
+        "sourceSha256": "f9dcea441bca98b29b9dbb1812b284910867857a8cf6443fdfedbe05fedc5160",
+        "start": 367.2,
+        "end": 373.04
+      },
+      "audio": {
+        "file": "data/listening-authentic/c21-t1-p1-online-v1.wav",
+        "sha256": "0c7efe300ae923d765465d2a61ab57a304b4deb1dbd64fe29f0ae02cab61e309",
+        "duration": 5.84
+      }
+    },
+    {
+      "questionId": "c21-t1-p1-swim-v1",
+      "wordId": "listen-d493f8869139bac7",
+      "term": "swim",
+      "text": "For example, it's really important that you know how to swim.",
+      "answerStart": 56,
+      "answerEnd": 60,
+      "translation": "例如，掌握游泳技能非常重要。",
+      "contextMeaning": "游泳",
+      "source": {
+        "title": "Cambridge IELTS 21 Academic · Test 1 · Part 1",
+        "volume": 21,
+        "test": 1,
+        "part": 1,
+        "pdfPages": [
+          98
+        ],
+        "originalQuestion": null,
+        "sourceSha256": "f9dcea441bca98b29b9dbb1812b284910867857a8cf6443fdfedbe05fedc5160",
+        "start": 316.9,
+        "end": 321.76
+      },
+      "audio": {
+        "file": "data/listening-authentic/c21-t1-p1-swim-v1.wav",
+        "sha256": "1bbb0a420dadf77b7b73ff9cdc5cca7a38df35622920ac09dc4242868576a805",
+        "duration": 4.86
+      }
+    },
+    {
+      "questionId": "c21-t1-p1-helpful-v1",
+      "wordId": "listen-8678e47531eae3d2",
+      "term": "helpful",
+      "text": "Yes, everything's included and you also get a really good dictionary explaining all the sailing terminology. A lot of people struggle with this at first. It’s got lots of pictures, so I’m sure you'd find it really helpful.",
+      "answerStart": 214,
+      "answerEnd": 221,
+      "translation": "是的，所有费用都包含在内，你还会得到一本很好的词典，解释各种帆船运动术语。很多人起初会觉得这些术语难以掌握。词典里有许多图片，所以我相信它会对你很有帮助。",
+      "contextMeaning": "有帮助的",
+      "source": {
+        "title": "Cambridge IELTS 21 Academic · Test 1 · Part 1",
+        "volume": 21,
+        "test": 1,
+        "part": 1,
+        "pdfPages": [
+          98
+        ],
+        "originalQuestion": null,
+        "sourceSha256": "f9dcea441bca98b29b9dbb1812b284910867857a8cf6443fdfedbe05fedc5160",
+        "start": 242.36,
+        "end": 259.4
+      },
+      "audio": {
+        "file": "data/listening-authentic/c21-t1-p1-helpful-v1.wav",
+        "sha256": "345bf9afa043168cb15c9102b425bfe28c928f196e799e6b224c28f075e18105",
+        "duration": 17.04
+      }
+    }
+  ]
+}

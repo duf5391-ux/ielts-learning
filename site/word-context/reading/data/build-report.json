@@ -1,0 +1,1662 @@
+{
+  "counts": {
+    "total": 405,
+    "cambridge": 132,
+    "jijing": 273,
+    "media": 0
+  },
+  "cambridge21Test1": {
+    "c21-t1-p1": {
+      "kind": "progressive",
+      "file": "progressive/content.88d77080ebbfa765565d.json",
+      "target": "ielts-progressive-anchor-184",
+      "paperId": "ux-reading-part-1-paper"
+    },
+    "c21-t1-p2": {
+      "kind": "progressive",
+      "file": "progressive/content.d59c40b1d0cdd4326e4e.json",
+      "target": "ielts-progressive-anchor-187",
+      "paperId": "ux-reading-part-2-paper"
+    },
+    "c21-t1-p3": {
+      "kind": "progressive",
+      "file": "progressive/content.d59c40b1d0cdd4326e4e.json",
+      "target": "ielts-progressive-anchor-189",
+      "paperId": "ux-reading-part-3-paper"
+    }
+  },
+  "inlineNormalization": {
+    "mergedArticles": 17,
+    "changedArticles": 17,
+    "unwrappedCases": []
+  },
+  "skipped": [],
+  "sources": {
+    "c11-t1-p1": {
+      "file": "cambridge-bank-v1/c11-t1-reading-v1.json",
+      "partIndex": 0
+    },
+    "c11-t1-p2": {
+      "file": "cambridge-bank-v1/c11-t1-reading-v1.json",
+      "partIndex": 1
+    },
+    "c11-t1-p3": {
+      "file": "cambridge-bank-v1/c11-t1-reading-v1.json",
+      "partIndex": 2
+    },
+    "c11-t2-p1": {
+      "file": "cambridge-bank-v1/c11-t2-reading-v1.json",
+      "partIndex": 0
+    },
+    "c11-t2-p2": {
+      "file": "cambridge-bank-v1/c11-t2-reading-v1.json",
+      "partIndex": 1
+    },
+    "c11-t2-p3": {
+      "file": "cambridge-bank-v1/c11-t2-reading-v1.json",
+      "partIndex": 2
+    },
+    "c11-t3-p1": {
+      "file": "cambridge-bank-v1/c11-t3-reading-v1.json",
+      "partIndex": 0
+    },
+    "c11-t3-p2": {
+      "file": "cambridge-bank-v1/c11-t3-reading-v1.json",
+      "partIndex": 1
+    },
+    "c11-t3-p3": {
+      "file": "cambridge-bank-v1/c11-t3-reading-v1.json",
+      "partIndex": 2
+    },
+    "c11-t4-p1": {
+      "file": "cambridge-bank-v1/c11-t4-reading-v1.json",
+      "partIndex": 0
+    },
+    "c11-t4-p2": {
+      "file": "cambridge-bank-v1/c11-t4-reading-v1.json",
+      "partIndex": 1
+    },
+    "c11-t4-p3": {
+      "file": "cambridge-bank-v1/c11-t4-reading-v1.json",
+      "partIndex": 2
+    },
+    "c12-t5-p1": {
+      "file": "cambridge-bank-v1/c12-t5-reading-v1.json",
+      "partIndex": 0
+    },
+    "c12-t5-p2": {
+      "file": "cambridge-bank-v1/c12-t5-reading-v1.json",
+      "partIndex": 1
+    },
+    "c12-t5-p3": {
+      "file": "cambridge-bank-v1/c12-t5-reading-v1.json",
+      "partIndex": 2
+    },
+    "c12-t6-p1": {
+      "file": "cambridge-bank-v1/c12-t6-reading-v1.json",
+      "partIndex": 0
+    },
+    "c12-t6-p2": {
+      "file": "cambridge-bank-v1/c12-t6-reading-v1.json",
+      "partIndex": 1
+    },
+    "c12-t6-p3": {
+      "file": "cambridge-bank-v1/c12-t6-reading-v1.json",
+      "partIndex": 2
+    },
+    "c12-t7-p1": {
+      "file": "cambridge-bank-v1/c12-t7-reading-v1.json",
+      "partIndex": 0
+    },
+    "c12-t7-p2": {
+      "file": "cambridge-bank-v1/c12-t7-reading-v1.json",
+      "partIndex": 1
+    },
+    "c12-t7-p3": {
+      "file": "cambridge-bank-v1/c12-t7-reading-v1.json",
+      "partIndex": 2
+    },
+    "c12-t8-p1": {
+      "file": "cambridge-bank-v1/c12-t8-reading-v1.json",
+      "partIndex": 0
+    },
+    "c12-t8-p2": {
+      "file": "cambridge-bank-v1/c12-t8-reading-v1.json",
+      "partIndex": 1
+    },
+    "c12-t8-p3": {
+      "file": "cambridge-bank-v1/c12-t8-reading-v1.json",
+      "partIndex": 2
+    },
+    "c13-t1-p1": {
+      "file": "cambridge-bank-v1/c13-t1-reading-v1.json",
+      "partIndex": 0
+    },
+    "c13-t1-p2": {
+      "file": "cambridge-bank-v1/c13-t1-reading-v1.json",
+      "partIndex": 1
+    },
+    "c13-t1-p3": {
+      "file": "cambridge-bank-v1/c13-t1-reading-v1.json",
+      "partIndex": 2
+    },
+    "c13-t2-p1": {
+      "file": "cambridge-bank-v1/c13-t2-reading-v1.json",
+      "partIndex": 0
+    },
+    "c13-t2-p2": {
+      "file": "cambridge-bank-v1/c13-t2-reading-v1.json",
+      "partIndex": 1
+    },
+    "c13-t2-p3": {
+      "file": "cambridge-bank-v1/c13-t2-reading-v1.json",
+      "partIndex": 2
+    },
+    "c13-t3-p1": {
+      "file": "cambridge-bank-v1/c13-t3-reading-v1.json",
+      "partIndex": 0
+    },
+    "c13-t3-p2": {
+      "file": "cambridge-bank-v1/c13-t3-reading-v1.json",
+      "partIndex": 1
+    },
+    "c13-t3-p3": {
+      "file": "cambridge-bank-v1/c13-t3-reading-v1.json",
+      "partIndex": 2
+    },
+    "c13-t4-p1": {
+      "file": "cambridge-bank-v1/c13-t4-reading-v1.json",
+      "partIndex": 0
+    },
+    "c13-t4-p2": {
+      "file": "cambridge-bank-v1/c13-t4-reading-v1.json",
+      "partIndex": 1
+    },
+    "c13-t4-p3": {
+      "file": "cambridge-bank-v1/c13-t4-reading-v1.json",
+      "partIndex": 2
+    },
+    "c14-t1-p1": {
+      "file": "cambridge-bank-v1/c14-t1-reading-v1.json",
+      "partIndex": 0
+    },
+    "c14-t1-p2": {
+      "file": "cambridge-bank-v1/c14-t1-reading-v1.json",
+      "partIndex": 1
+    },
+    "c14-t1-p3": {
+      "file": "cambridge-bank-v1/c14-t1-reading-v1.json",
+      "partIndex": 2
+    },
+    "c14-t2-p1": {
+      "file": "cambridge-bank-v1/c14-t2-reading-v1.json",
+      "partIndex": 0
+    },
+    "c14-t2-p2": {
+      "file": "cambridge-bank-v1/c14-t2-reading-v1.json",
+      "partIndex": 1
+    },
+    "c14-t2-p3": {
+      "file": "cambridge-bank-v1/c14-t2-reading-v1.json",
+      "partIndex": 2
+    },
+    "c14-t3-p1": {
+      "file": "cambridge-bank-v1/c14-t3-reading-v1.json",
+      "partIndex": 0
+    },
+    "c14-t3-p2": {
+      "file": "cambridge-bank-v1/c14-t3-reading-v1.json",
+      "partIndex": 1
+    },
+    "c14-t3-p3": {
+      "file": "cambridge-bank-v1/c14-t3-reading-v1.json",
+      "partIndex": 2
+    },
+    "c14-t4-p1": {
+      "file": "cambridge-bank-v1/c14-t4-reading-v1.json",
+      "partIndex": 0
+    },
+    "c14-t4-p2": {
+      "file": "cambridge-bank-v1/c14-t4-reading-v1.json",
+      "partIndex": 1
+    },
+    "c14-t4-p3": {
+      "file": "cambridge-bank-v1/c14-t4-reading-v1.json",
+      "partIndex": 2
+    },
+    "c15-t1-p1": {
+      "file": "cambridge-bank-v1/c15-t1-reading-v1.json",
+      "partIndex": 0
+    },
+    "c15-t1-p2": {
+      "file": "cambridge-bank-v1/c15-t1-reading-v1.json",
+      "partIndex": 1
+    },
+    "c15-t1-p3": {
+      "file": "cambridge-bank-v1/c15-t1-reading-v1.json",
+      "partIndex": 2
+    },
+    "c15-t2-p1": {
+      "file": "cambridge-bank-v1/c15-t2-reading-v1.json",
+      "partIndex": 0
+    },
+    "c15-t2-p2": {
+      "file": "cambridge-bank-v1/c15-t2-reading-v1.json",
+      "partIndex": 1
+    },
+    "c15-t2-p3": {
+      "file": "cambridge-bank-v1/c15-t2-reading-v1.json",
+      "partIndex": 2
+    },
+    "c15-t3-p1": {
+      "file": "cambridge-bank-v1/c15-t3-reading-v1.json",
+      "partIndex": 0
+    },
+    "c15-t3-p2": {
+      "file": "cambridge-bank-v1/c15-t3-reading-v1.json",
+      "partIndex": 1
+    },
+    "c15-t3-p3": {
+      "file": "cambridge-bank-v1/c15-t3-reading-v1.json",
+      "partIndex": 2
+    },
+    "c15-t4-p1": {
+      "file": "cambridge-bank-v1/c15-t4-reading-v1.json",
+      "partIndex": 0
+    },
+    "c15-t4-p2": {
+      "file": "cambridge-bank-v1/c15-t4-reading-v1.json",
+      "partIndex": 1
+    },
+    "c15-t4-p3": {
+      "file": "cambridge-bank-v1/c15-t4-reading-v1.json",
+      "partIndex": 2
+    },
+    "c16-t1-p1": {
+      "file": "cambridge-bank-v1/c16-t1-reading-v1.json",
+      "partIndex": 0
+    },
+    "c16-t1-p2": {
+      "file": "cambridge-bank-v1/c16-t1-reading-v1.json",
+      "partIndex": 1
+    },
+    "c16-t1-p3": {
+      "file": "cambridge-bank-v1/c16-t1-reading-v1.json",
+      "partIndex": 2
+    },
+    "c16-t2-p1": {
+      "file": "cambridge-bank-v1/c16-t2-reading-v1.json",
+      "partIndex": 0
+    },
+    "c16-t2-p2": {
+      "file": "cambridge-bank-v1/c16-t2-reading-v1.json",
+      "partIndex": 1
+    },
+    "c16-t2-p3": {
+      "file": "cambridge-bank-v1/c16-t2-reading-v1.json",
+      "partIndex": 2
+    },
+    "c16-t3-p1": {
+      "file": "cambridge-bank-v1/c16-t3-reading-v1.json",
+      "partIndex": 0
+    },
+    "c16-t3-p2": {
+      "file": "cambridge-bank-v1/c16-t3-reading-v1.json",
+      "partIndex": 1
+    },
+    "c16-t3-p3": {
+      "file": "cambridge-bank-v1/c16-t3-reading-v1.json",
+      "partIndex": 2
+    },
+    "c16-t4-p1": {
+      "file": "cambridge-bank-v1/c16-t4-reading-v1.json",
+      "partIndex": 0
+    },
+    "c16-t4-p2": {
+      "file": "cambridge-bank-v1/c16-t4-reading-v1.json",
+      "partIndex": 1
+    },
+    "c16-t4-p3": {
+      "file": "cambridge-bank-v1/c16-t4-reading-v1.json",
+      "partIndex": 2
+    },
+    "c17-t1-p1": {
+      "file": "cambridge-bank-v1/c17-t1-reading-v1.json",
+      "partIndex": 0
+    },
+    "c17-t1-p2": {
+      "file": "cambridge-bank-v1/c17-t1-reading-v1.json",
+      "partIndex": 1
+    },
+    "c17-t1-p3": {
+      "file": "cambridge-bank-v1/c17-t1-reading-v1.json",
+      "partIndex": 2
+    },
+    "c17-t2-p1": {
+      "file": "cambridge-bank-v1/c17-t2-reading-v1.json",
+      "partIndex": 0
+    },
+    "c17-t2-p2": {
+      "file": "cambridge-bank-v1/c17-t2-reading-v1.json",
+      "partIndex": 1
+    },
+    "c17-t2-p3": {
+      "file": "cambridge-bank-v1/c17-t2-reading-v1.json",
+      "partIndex": 2
+    },
+    "c17-t3-p1": {
+      "file": "cambridge-bank-v1/c17-t3-reading-v1.json",
+      "partIndex": 0
+    },
+    "c17-t3-p2": {
+      "file": "cambridge-bank-v1/c17-t3-reading-v1.json",
+      "partIndex": 1
+    },
+    "c17-t3-p3": {
+      "file": "cambridge-bank-v1/c17-t3-reading-v1.json",
+      "partIndex": 2
+    },
+    "c17-t4-p1": {
+      "file": "cambridge-bank-v1/c17-t4-reading-v1.json",
+      "partIndex": 0
+    },
+    "c17-t4-p2": {
+      "file": "cambridge-bank-v1/c17-t4-reading-v1.json",
+      "partIndex": 1
+    },
+    "c17-t4-p3": {
+      "file": "cambridge-bank-v1/c17-t4-reading-v1.json",
+      "partIndex": 2
+    },
+    "c18-t1-p1": {
+      "file": "cambridge-bank-v1/c18-t1-reading-v1.json",
+      "partIndex": 0
+    },
+    "c18-t1-p2": {
+      "file": "cambridge-bank-v1/c18-t1-reading-v1.json",
+      "partIndex": 1
+    },
+    "c18-t1-p3": {
+      "file": "cambridge-bank-v1/c18-t1-reading-v1.json",
+      "partIndex": 2
+    },
+    "c18-t2-p1": {
+      "file": "cambridge-bank-v1/c18-t2-reading-v1.json",
+      "partIndex": 0
+    },
+    "c18-t2-p2": {
+      "file": "cambridge-bank-v1/c18-t2-reading-v1.json",
+      "partIndex": 1
+    },
+    "c18-t2-p3": {
+      "file": "cambridge-bank-v1/c18-t2-reading-v1.json",
+      "partIndex": 2
+    },
+    "c18-t3-p1": {
+      "file": "cambridge-bank-v1/c18-t3-reading-v1.json",
+      "partIndex": 0
+    },
+    "c18-t3-p2": {
+      "file": "cambridge-bank-v1/c18-t3-reading-v1.json",
+      "partIndex": 1
+    },
+    "c18-t3-p3": {
+      "file": "cambridge-bank-v1/c18-t3-reading-v1.json",
+      "partIndex": 2
+    },
+    "c18-t4-p1": {
+      "file": "cambridge-bank-v1/c18-t4-reading-v1.json",
+      "partIndex": 0
+    },
+    "c18-t4-p2": {
+      "file": "cambridge-bank-v1/c18-t4-reading-v1.json",
+      "partIndex": 1
+    },
+    "c18-t4-p3": {
+      "file": "cambridge-bank-v1/c18-t4-reading-v1.json",
+      "partIndex": 2
+    },
+    "c19-t1-p1": {
+      "file": "cambridge-bank-v1/c19-t1-reading-v1.json",
+      "partIndex": 0
+    },
+    "c19-t1-p2": {
+      "file": "cambridge-bank-v1/c19-t1-reading-v1.json",
+      "partIndex": 1
+    },
+    "c19-t1-p3": {
+      "file": "cambridge-bank-v1/c19-t1-reading-v1.json",
+      "partIndex": 2
+    },
+    "c19-t2-p1": {
+      "file": "cambridge-bank-v1/c19-t2-reading-v1.json",
+      "partIndex": 0
+    },
+    "c19-t2-p2": {
+      "file": "cambridge-bank-v1/c19-t2-reading-v1.json",
+      "partIndex": 1
+    },
+    "c19-t2-p3": {
+      "file": "cambridge-bank-v1/c19-t2-reading-v1.json",
+      "partIndex": 2
+    },
+    "c19-t3-p1": {
+      "file": "cambridge-bank-v1/c19-t3-reading-v1.json",
+      "partIndex": 0
+    },
+    "c19-t3-p2": {
+      "file": "cambridge-bank-v1/c19-t3-reading-v1.json",
+      "partIndex": 1
+    },
+    "c19-t3-p3": {
+      "file": "cambridge-bank-v1/c19-t3-reading-v1.json",
+      "partIndex": 2
+    },
+    "c19-t4-p1": {
+      "file": "cambridge-bank-v1/c19-t4-reading-v1.json",
+      "partIndex": 0
+    },
+    "c19-t4-p2": {
+      "file": "cambridge-bank-v1/c19-t4-reading-v1.json",
+      "partIndex": 1
+    },
+    "c19-t4-p3": {
+      "file": "cambridge-bank-v1/c19-t4-reading-v1.json",
+      "partIndex": 2
+    },
+    "c20-t1-p1": {
+      "file": "cambridge-bank-v1/c20-t1-reading-v1.json",
+      "partIndex": 0
+    },
+    "c20-t1-p2": {
+      "file": "cambridge-bank-v1/c20-t1-reading-v1.json",
+      "partIndex": 1
+    },
+    "c20-t1-p3": {
+      "file": "cambridge-bank-v1/c20-t1-reading-v1.json",
+      "partIndex": 2
+    },
+    "c20-t2-p1": {
+      "file": "cambridge-bank-v1/c20-t2-reading-v1.json",
+      "partIndex": 0
+    },
+    "c20-t2-p2": {
+      "file": "cambridge-bank-v1/c20-t2-reading-v1.json",
+      "partIndex": 1
+    },
+    "c20-t2-p3": {
+      "file": "cambridge-bank-v1/c20-t2-reading-v1.json",
+      "partIndex": 2
+    },
+    "c20-t3-p1": {
+      "file": "cambridge-bank-v1/c20-t3-reading-v1.json",
+      "partIndex": 0
+    },
+    "c20-t3-p2": {
+      "file": "cambridge-bank-v1/c20-t3-reading-v1.json",
+      "partIndex": 1
+    },
+    "c20-t3-p3": {
+      "file": "cambridge-bank-v1/c20-t3-reading-v1.json",
+      "partIndex": 2
+    },
+    "c20-t4-p1": {
+      "file": "cambridge-bank-v1/c20-t4-reading-v1.json",
+      "partIndex": 0
+    },
+    "c20-t4-p2": {
+      "file": "cambridge-bank-v1/c20-t4-reading-v1.json",
+      "partIndex": 1
+    },
+    "c20-t4-p3": {
+      "file": "cambridge-bank-v1/c20-t4-reading-v1.json",
+      "partIndex": 2
+    },
+    "c21-t1-p1": {
+      "kind": "progressive",
+      "file": "progressive/content.88d77080ebbfa765565d.json",
+      "target": "ielts-progressive-anchor-184",
+      "paperId": "ux-reading-part-1-paper"
+    },
+    "c21-t1-p2": {
+      "kind": "progressive",
+      "file": "progressive/content.d59c40b1d0cdd4326e4e.json",
+      "target": "ielts-progressive-anchor-187",
+      "paperId": "ux-reading-part-2-paper"
+    },
+    "c21-t1-p3": {
+      "kind": "progressive",
+      "file": "progressive/content.d59c40b1d0cdd4326e4e.json",
+      "target": "ielts-progressive-anchor-189",
+      "paperId": "ux-reading-part-3-paper"
+    },
+    "c21-t2-p1": {
+      "file": "reading-bank-v1/c21-t2.json",
+      "partIndex": 0
+    },
+    "c21-t2-p2": {
+      "file": "reading-bank-v1/c21-t2.json",
+      "partIndex": 1
+    },
+    "c21-t2-p3": {
+      "file": "reading-bank-v1/c21-t2.json",
+      "partIndex": 2
+    },
+    "c21-t3-p1": {
+      "file": "reading-bank-v1/c21-t3.json",
+      "partIndex": 0
+    },
+    "c21-t3-p2": {
+      "file": "reading-bank-v1/c21-t3.json",
+      "partIndex": 1
+    },
+    "c21-t3-p3": {
+      "file": "reading-bank-v1/c21-t3.json",
+      "partIndex": 2
+    },
+    "c21-t4-p1": {
+      "file": "reading-bank-v1/c21-t4.json",
+      "partIndex": 0
+    },
+    "c21-t4-p2": {
+      "file": "reading-bank-v1/c21-t4.json",
+      "partIndex": 1
+    },
+    "c21-t4-p3": {
+      "file": "reading-bank-v1/c21-t4.json",
+      "partIndex": 2
+    },
+    "jf-2016734588640526338": {
+      "file": "reading-bank-v1/jf-2016734588640526338.json",
+      "partIndex": 0
+    },
+    "jf-2016777336785571842": {
+      "file": "reading-bank-v1/jf-2016777336785571842.json",
+      "partIndex": 0
+    },
+    "jf-2016878334334046209": {
+      "file": "reading-bank-v1/jf-2016878334334046209.json",
+      "partIndex": 0
+    },
+    "jf-2017067274563325954": {
+      "file": "reading-bank-v1/jf-2017067274563325954.json",
+      "partIndex": 0
+    },
+    "jf-2017088315125764097": {
+      "file": "reading-bank-v1/jf-2017088315125764097.json",
+      "partIndex": 0
+    },
+    "jf-2017135407969964033": {
+      "file": "reading-bank-v1/jf-2017135407969964033.json",
+      "partIndex": 0
+    },
+    "jf-2017137445822894081": {
+      "file": "reading-bank-v1/jf-2017137445822894081.json",
+      "partIndex": 0
+    },
+    "jf-2017137445822894082": {
+      "file": "reading-bank-v1/jf-2017137445822894082.json",
+      "partIndex": 0
+    },
+    "jf-2017137445822894083": {
+      "file": "reading-bank-v1/jf-2017137445822894083.json",
+      "partIndex": 0
+    },
+    "jf-2017137445827088386": {
+      "file": "reading-bank-v1/jf-2017137445827088386.json",
+      "partIndex": 0
+    },
+    "jf-2017137445827088387": {
+      "file": "reading-bank-v1/jf-2017137445827088387.json",
+      "partIndex": 0
+    },
+    "jf-2017137445831282690": {
+      "file": "reading-bank-v1/jf-2017137445831282690.json",
+      "partIndex": 0
+    },
+    "jf-2017137445831282691": {
+      "file": "reading-bank-v1/jf-2017137445831282691.json",
+      "partIndex": 0
+    },
+    "jf-2017137445835476994": {
+      "file": "reading-bank-v1/jf-2017137445835476994.json",
+      "partIndex": 0
+    },
+    "jf-2017137445835476995": {
+      "file": "reading-bank-v1/jf-2017137445835476995.json",
+      "partIndex": 0
+    },
+    "jf-2017137445835476996": {
+      "file": "reading-bank-v1/jf-2017137445835476996.json",
+      "partIndex": 0
+    },
+    "jf-2017137445839671297": {
+      "file": "reading-bank-v1/jf-2017137445839671297.json",
+      "partIndex": 0
+    },
+    "jf-2017137445839671298": {
+      "file": "reading-bank-v1/jf-2017137445839671298.json",
+      "partIndex": 0
+    },
+    "jf-2017137445843865602": {
+      "file": "reading-bank-v1/jf-2017137445843865602.json",
+      "partIndex": 0
+    },
+    "jf-2017137445843865603": {
+      "file": "reading-bank-v1/jf-2017137445843865603.json",
+      "partIndex": 0
+    },
+    "jf-2017137445848059905": {
+      "file": "reading-bank-v1/jf-2017137445848059905.json",
+      "partIndex": 0
+    },
+    "jf-2017137445848059906": {
+      "file": "reading-bank-v1/jf-2017137445848059906.json",
+      "partIndex": 0
+    },
+    "jf-2017137445848059907": {
+      "file": "reading-bank-v1/jf-2017137445848059907.json",
+      "partIndex": 0
+    },
+    "jf-2017137445852254209": {
+      "file": "reading-bank-v1/jf-2017137445852254209.json",
+      "partIndex": 0
+    },
+    "jf-2017137445852254210": {
+      "file": "reading-bank-v1/jf-2017137445852254210.json",
+      "partIndex": 0
+    },
+    "jf-2017137445852254211": {
+      "file": "reading-bank-v1/jf-2017137445852254211.json",
+      "partIndex": 0
+    },
+    "jf-2017137445856448514": {
+      "file": "reading-bank-v1/jf-2017137445856448514.json",
+      "partIndex": 0
+    },
+    "jf-2017137445856448515": {
+      "file": "reading-bank-v1/jf-2017137445856448515.json",
+      "partIndex": 0
+    },
+    "jf-2017137445856448516": {
+      "file": "reading-bank-v1/jf-2017137445856448516.json",
+      "partIndex": 0
+    },
+    "jf-2017137445860642818": {
+      "file": "reading-bank-v1/jf-2017137445860642818.json",
+      "partIndex": 0
+    },
+    "jf-2017137445860642819": {
+      "file": "reading-bank-v1/jf-2017137445860642819.json",
+      "partIndex": 0
+    },
+    "jf-2017137445860642820": {
+      "file": "reading-bank-v1/jf-2017137445860642820.json",
+      "partIndex": 0
+    },
+    "jf-2017137445864837122": {
+      "file": "reading-bank-v1/jf-2017137445864837122.json",
+      "partIndex": 0
+    },
+    "jf-2017137445864837123": {
+      "file": "reading-bank-v1/jf-2017137445864837123.json",
+      "partIndex": 0
+    },
+    "jf-2017137445864837124": {
+      "file": "reading-bank-v1/jf-2017137445864837124.json",
+      "partIndex": 0
+    },
+    "jf-2017137445869031425": {
+      "file": "reading-bank-v1/jf-2017137445869031425.json",
+      "partIndex": 0
+    },
+    "jf-2017137445869031426": {
+      "file": "reading-bank-v1/jf-2017137445869031426.json",
+      "partIndex": 0
+    },
+    "jf-2017137445869031427": {
+      "file": "reading-bank-v1/jf-2017137445869031427.json",
+      "partIndex": 0
+    },
+    "jf-2017137445873225730": {
+      "file": "reading-bank-v1/jf-2017137445873225730.json",
+      "partIndex": 0
+    },
+    "jf-2017137445873225731": {
+      "file": "reading-bank-v1/jf-2017137445873225731.json",
+      "partIndex": 0
+    },
+    "jf-2017137445873225732": {
+      "file": "reading-bank-v1/jf-2017137445873225732.json",
+      "partIndex": 0
+    },
+    "jf-2017137445877420033": {
+      "file": "reading-bank-v1/jf-2017137445877420033.json",
+      "partIndex": 0
+    },
+    "jf-2017137445877420034": {
+      "file": "reading-bank-v1/jf-2017137445877420034.json",
+      "partIndex": 0
+    },
+    "jf-2017137445877420035": {
+      "file": "reading-bank-v1/jf-2017137445877420035.json",
+      "partIndex": 0
+    },
+    "jf-2017137445881614337": {
+      "file": "reading-bank-v1/jf-2017137445881614337.json",
+      "partIndex": 0
+    },
+    "jf-2017137445881614338": {
+      "file": "reading-bank-v1/jf-2017137445881614338.json",
+      "partIndex": 0
+    },
+    "jf-2017137445881614339": {
+      "file": "reading-bank-v1/jf-2017137445881614339.json",
+      "partIndex": 0
+    },
+    "jf-2017137445885808642": {
+      "file": "reading-bank-v1/jf-2017137445885808642.json",
+      "partIndex": 0
+    },
+    "jf-2017137445885808643": {
+      "file": "reading-bank-v1/jf-2017137445885808643.json",
+      "partIndex": 0
+    },
+    "jf-2017137445885808644": {
+      "file": "reading-bank-v1/jf-2017137445885808644.json",
+      "partIndex": 0
+    },
+    "jf-2017137445890002945": {
+      "file": "reading-bank-v1/jf-2017137445890002945.json",
+      "partIndex": 0
+    },
+    "jf-2017137445890002946": {
+      "file": "reading-bank-v1/jf-2017137445890002946.json",
+      "partIndex": 0
+    },
+    "jf-2017137445894197249": {
+      "file": "reading-bank-v1/jf-2017137445894197249.json",
+      "partIndex": 0
+    },
+    "jf-2017137445894197250": {
+      "file": "reading-bank-v1/jf-2017137445894197250.json",
+      "partIndex": 0
+    },
+    "jf-2017137445894197251": {
+      "file": "reading-bank-v1/jf-2017137445894197251.json",
+      "partIndex": 0
+    },
+    "jf-2017137445898391555": {
+      "file": "reading-bank-v1/jf-2017137445898391555.json",
+      "partIndex": 0
+    },
+    "jf-2017137445902585857": {
+      "file": "reading-bank-v1/jf-2017137445902585857.json",
+      "partIndex": 0
+    },
+    "jf-2017137445902585858": {
+      "file": "reading-bank-v1/jf-2017137445902585858.json",
+      "partIndex": 0
+    },
+    "jf-2017137445906780161": {
+      "file": "reading-bank-v1/jf-2017137445906780161.json",
+      "partIndex": 0
+    },
+    "jf-2017137445906780162": {
+      "file": "reading-bank-v1/jf-2017137445906780162.json",
+      "partIndex": 0
+    },
+    "jf-2017137445910974465": {
+      "file": "reading-bank-v1/jf-2017137445910974465.json",
+      "partIndex": 0
+    },
+    "jf-2017137445910974466": {
+      "file": "reading-bank-v1/jf-2017137445910974466.json",
+      "partIndex": 0
+    },
+    "jf-2017137445915168769": {
+      "file": "reading-bank-v1/jf-2017137445915168769.json",
+      "partIndex": 0
+    },
+    "jf-2017137445915168770": {
+      "file": "reading-bank-v1/jf-2017137445915168770.json",
+      "partIndex": 0
+    },
+    "jf-2017137445915168771": {
+      "file": "reading-bank-v1/jf-2017137445915168771.json",
+      "partIndex": 0
+    },
+    "jf-2017137445919363073": {
+      "file": "reading-bank-v1/jf-2017137445919363073.json",
+      "partIndex": 0
+    },
+    "jf-2017137445919363074": {
+      "file": "reading-bank-v1/jf-2017137445919363074.json",
+      "partIndex": 0
+    },
+    "jf-2017137445919363075": {
+      "file": "reading-bank-v1/jf-2017137445919363075.json",
+      "partIndex": 0
+    },
+    "jf-2017137445923557377": {
+      "file": "reading-bank-v1/jf-2017137445923557377.json",
+      "partIndex": 0
+    },
+    "jf-2017137445923557378": {
+      "file": "reading-bank-v1/jf-2017137445923557378.json",
+      "partIndex": 0
+    },
+    "jf-2017137445923557379": {
+      "file": "reading-bank-v1/jf-2017137445923557379.json",
+      "partIndex": 0
+    },
+    "jf-2017137445927751681": {
+      "file": "reading-bank-v1/jf-2017137445927751681.json",
+      "partIndex": 0
+    },
+    "jf-2017137445927751682": {
+      "file": "reading-bank-v1/jf-2017137445927751682.json",
+      "partIndex": 0
+    },
+    "jf-2017137445927751683": {
+      "file": "reading-bank-v1/jf-2017137445927751683.json",
+      "partIndex": 0
+    },
+    "jf-2017137445931945986": {
+      "file": "reading-bank-v1/jf-2017137445931945986.json",
+      "partIndex": 0
+    },
+    "jf-2017137445931945987": {
+      "file": "reading-bank-v1/jf-2017137445931945987.json",
+      "partIndex": 0
+    },
+    "jf-2017137445931945988": {
+      "file": "reading-bank-v1/jf-2017137445931945988.json",
+      "partIndex": 0
+    },
+    "jf-2017137445931945989": {
+      "file": "reading-bank-v1/jf-2017137445931945989.json",
+      "partIndex": 0
+    },
+    "jf-2017137445936140289": {
+      "file": "reading-bank-v1/jf-2017137445936140289.json",
+      "partIndex": 0
+    },
+    "jf-2017137445936140290": {
+      "file": "reading-bank-v1/jf-2017137445936140290.json",
+      "partIndex": 0
+    },
+    "jf-2017137445936140291": {
+      "file": "reading-bank-v1/jf-2017137445936140291.json",
+      "partIndex": 0
+    },
+    "jf-2017137445940334594": {
+      "file": "reading-bank-v1/jf-2017137445940334594.json",
+      "partIndex": 0
+    },
+    "jf-2017137445940334595": {
+      "file": "reading-bank-v1/jf-2017137445940334595.json",
+      "partIndex": 0
+    },
+    "jf-2017137445940334596": {
+      "file": "reading-bank-v1/jf-2017137445940334596.json",
+      "partIndex": 0
+    },
+    "jf-2017137445944528897": {
+      "file": "reading-bank-v1/jf-2017137445944528897.json",
+      "partIndex": 0
+    },
+    "jf-2017137445944528898": {
+      "file": "reading-bank-v1/jf-2017137445944528898.json",
+      "partIndex": 0
+    },
+    "jf-2017137445944528899": {
+      "file": "reading-bank-v1/jf-2017137445944528899.json",
+      "partIndex": 0
+    },
+    "jf-2017137445948723201": {
+      "file": "reading-bank-v1/jf-2017137445948723201.json",
+      "partIndex": 0
+    },
+    "jf-2017137445948723202": {
+      "file": "reading-bank-v1/jf-2017137445948723202.json",
+      "partIndex": 0
+    },
+    "jf-2017137445948723203": {
+      "file": "reading-bank-v1/jf-2017137445948723203.json",
+      "partIndex": 0
+    },
+    "jf-2017137445952917506": {
+      "file": "reading-bank-v1/jf-2017137445952917506.json",
+      "partIndex": 0
+    },
+    "jf-2017137445952917507": {
+      "file": "reading-bank-v1/jf-2017137445952917507.json",
+      "partIndex": 0
+    },
+    "jf-2017137445957111810": {
+      "file": "reading-bank-v1/jf-2017137445957111810.json",
+      "partIndex": 0
+    },
+    "jf-2017137445957111811": {
+      "file": "reading-bank-v1/jf-2017137445957111811.json",
+      "partIndex": 0
+    },
+    "jf-2017137445961306114": {
+      "file": "reading-bank-v1/jf-2017137445961306114.json",
+      "partIndex": 0
+    },
+    "jf-2017137445961306115": {
+      "file": "reading-bank-v1/jf-2017137445961306115.json",
+      "partIndex": 0
+    },
+    "jf-2017137445965500417": {
+      "file": "reading-bank-v1/jf-2017137445965500417.json",
+      "partIndex": 0
+    },
+    "jf-2017137445965500418": {
+      "file": "reading-bank-v1/jf-2017137445965500418.json",
+      "partIndex": 0
+    },
+    "jf-2017137445969694722": {
+      "file": "reading-bank-v1/jf-2017137445969694722.json",
+      "partIndex": 0
+    },
+    "jf-2017137445969694723": {
+      "file": "reading-bank-v1/jf-2017137445969694723.json",
+      "partIndex": 0
+    },
+    "jf-2017137445969694724": {
+      "file": "reading-bank-v1/jf-2017137445969694724.json",
+      "partIndex": 0
+    },
+    "jf-2017137445973889026": {
+      "file": "reading-bank-v1/jf-2017137445973889026.json",
+      "partIndex": 0
+    },
+    "jf-2017137445973889027": {
+      "file": "reading-bank-v1/jf-2017137445973889027.json",
+      "partIndex": 0
+    },
+    "jf-2017137445973889028": {
+      "file": "reading-bank-v1/jf-2017137445973889028.json",
+      "partIndex": 0
+    },
+    "jf-2017137445978083330": {
+      "file": "reading-bank-v1/jf-2017137445978083330.json",
+      "partIndex": 0
+    },
+    "jf-2017137445978083331": {
+      "file": "reading-bank-v1/jf-2017137445978083331.json",
+      "partIndex": 0
+    },
+    "jf-2017137445978083332": {
+      "file": "reading-bank-v1/jf-2017137445978083332.json",
+      "partIndex": 0
+    },
+    "jf-2017137445982277633": {
+      "file": "reading-bank-v1/jf-2017137445982277633.json",
+      "partIndex": 0
+    },
+    "jf-2017137445982277634": {
+      "file": "reading-bank-v1/jf-2017137445982277634.json",
+      "partIndex": 0
+    },
+    "jf-2017137445982277635": {
+      "file": "reading-bank-v1/jf-2017137445982277635.json",
+      "partIndex": 0
+    },
+    "jf-2017137445986471937": {
+      "file": "reading-bank-v1/jf-2017137445986471937.json",
+      "partIndex": 0
+    },
+    "jf-2017137445986471938": {
+      "file": "reading-bank-v1/jf-2017137445986471938.json",
+      "partIndex": 0
+    },
+    "jf-2017137445986471939": {
+      "file": "reading-bank-v1/jf-2017137445986471939.json",
+      "partIndex": 0
+    },
+    "jf-2017137445990666241": {
+      "file": "reading-bank-v1/jf-2017137445990666241.json",
+      "partIndex": 0
+    },
+    "jf-2017137445990666242": {
+      "file": "reading-bank-v1/jf-2017137445990666242.json",
+      "partIndex": 0
+    },
+    "jf-2017137445990666243": {
+      "file": "reading-bank-v1/jf-2017137445990666243.json",
+      "partIndex": 0
+    },
+    "jf-2017137445994860546": {
+      "file": "reading-bank-v1/jf-2017137445994860546.json",
+      "partIndex": 0
+    },
+    "jf-2017137445994860547": {
+      "file": "reading-bank-v1/jf-2017137445994860547.json",
+      "partIndex": 0
+    },
+    "jf-2017137445994860548": {
+      "file": "reading-bank-v1/jf-2017137445994860548.json",
+      "partIndex": 0
+    },
+    "jf-2017137445999054850": {
+      "file": "reading-bank-v1/jf-2017137445999054850.json",
+      "partIndex": 0
+    },
+    "jf-2017137445999054851": {
+      "file": "reading-bank-v1/jf-2017137445999054851.json",
+      "partIndex": 0
+    },
+    "jf-2017137445999054852": {
+      "file": "reading-bank-v1/jf-2017137445999054852.json",
+      "partIndex": 0
+    },
+    "jf-2017137445999054853": {
+      "file": "reading-bank-v1/jf-2017137445999054853.json",
+      "partIndex": 0
+    },
+    "jf-2017137446003249153": {
+      "file": "reading-bank-v1/jf-2017137446003249153.json",
+      "partIndex": 0
+    },
+    "jf-2017137446003249154": {
+      "file": "reading-bank-v1/jf-2017137446003249154.json",
+      "partIndex": 0
+    },
+    "jf-2017137446007443457": {
+      "file": "reading-bank-v1/jf-2017137446007443457.json",
+      "partIndex": 0
+    },
+    "jf-2017137446007443458": {
+      "file": "reading-bank-v1/jf-2017137446007443458.json",
+      "partIndex": 0
+    },
+    "jf-2017137446011637762": {
+      "file": "reading-bank-v1/jf-2017137446011637762.json",
+      "partIndex": 0
+    },
+    "jf-2017137446011637763": {
+      "file": "reading-bank-v1/jf-2017137446011637763.json",
+      "partIndex": 0
+    },
+    "jf-2017137446015832065": {
+      "file": "reading-bank-v1/jf-2017137446015832065.json",
+      "partIndex": 0
+    },
+    "jf-2017137446015832066": {
+      "file": "reading-bank-v1/jf-2017137446015832066.json",
+      "partIndex": 0
+    },
+    "jf-2017137446020026370": {
+      "file": "reading-bank-v1/jf-2017137446020026370.json",
+      "partIndex": 0
+    },
+    "jf-2017137446020026371": {
+      "file": "reading-bank-v1/jf-2017137446020026371.json",
+      "partIndex": 0
+    },
+    "jf-2017137446024220674": {
+      "file": "reading-bank-v1/jf-2017137446024220674.json",
+      "partIndex": 0
+    },
+    "jf-2017137446024220675": {
+      "file": "reading-bank-v1/jf-2017137446024220675.json",
+      "partIndex": 0
+    },
+    "jf-2017137446028414977": {
+      "file": "reading-bank-v1/jf-2017137446028414977.json",
+      "partIndex": 0
+    },
+    "jf-2017137446028414978": {
+      "file": "reading-bank-v1/jf-2017137446028414978.json",
+      "partIndex": 0
+    },
+    "jf-2017137446028414979": {
+      "file": "reading-bank-v1/jf-2017137446028414979.json",
+      "partIndex": 0
+    },
+    "jf-2018937870721060865": {
+      "file": "reading-bank-v1/jf-2018937870721060865.json",
+      "partIndex": 0
+    },
+    "jf-2018938080192991234": {
+      "file": "reading-bank-v1/jf-2018938080192991234.json",
+      "partIndex": 0
+    },
+    "jf-2018938179899985922": {
+      "file": "reading-bank-v1/jf-2018938179899985922.json",
+      "partIndex": 0
+    },
+    "jf-2018938319750664193": {
+      "file": "reading-bank-v1/jf-2018938319750664193.json",
+      "partIndex": 0
+    },
+    "jf-2026524802170847233": {
+      "file": "reading-bank-v1/jf-2026524802170847233.json",
+      "partIndex": 0
+    },
+    "jf-2026536248367742978": {
+      "file": "reading-bank-v1/jf-2026536248367742978.json",
+      "partIndex": 0
+    },
+    "jf-2026542514917965825": {
+      "file": "reading-bank-v1/jf-2026542514917965825.json",
+      "partIndex": 0
+    },
+    "jf-2026548860543401986": {
+      "file": "reading-bank-v1/jf-2026548860543401986.json",
+      "partIndex": 0
+    },
+    "jf-2026890821288689666": {
+      "file": "reading-bank-v1/jf-2026890821288689666.json",
+      "partIndex": 0
+    },
+    "jf-2026900914650578945": {
+      "file": "reading-bank-v1/jf-2026900914650578945.json",
+      "partIndex": 0
+    },
+    "jf-2026909542610731010": {
+      "file": "reading-bank-v1/jf-2026909542610731010.json",
+      "partIndex": 0
+    },
+    "jf-2026959793455464449": {
+      "file": "reading-bank-v1/jf-2026959793455464449.json",
+      "partIndex": 0
+    },
+    "jf-2026968243518406658": {
+      "file": "reading-bank-v1/jf-2026968243518406658.json",
+      "partIndex": 0
+    },
+    "jf-2027010525068099585": {
+      "file": "reading-bank-v1/jf-2027010525068099585.json",
+      "partIndex": 0
+    },
+    "jf-2027189311877251074": {
+      "file": "reading-bank-v1/jf-2027189311877251074.json",
+      "partIndex": 0
+    },
+    "jf-2027196300808257537": {
+      "file": "reading-bank-v1/jf-2027196300808257537.json",
+      "partIndex": 0
+    },
+    "jf-2027200392309866497": {
+      "file": "reading-bank-v1/jf-2027200392309866497.json",
+      "partIndex": 0
+    },
+    "jf-2027204839308099585": {
+      "file": "reading-bank-v1/jf-2027204839308099585.json",
+      "partIndex": 0
+    },
+    "jf-2027211323798552578": {
+      "file": "reading-bank-v1/jf-2027211323798552578.json",
+      "partIndex": 0
+    },
+    "jf-2027217447373340673": {
+      "file": "reading-bank-v1/jf-2027217447373340673.json",
+      "partIndex": 0
+    },
+    "jf-2028322598247038978": {
+      "file": "reading-bank-v1/jf-2028322598247038978.json",
+      "partIndex": 0
+    },
+    "jf-2029492625222500353": {
+      "file": "reading-bank-v1/jf-2029492625222500353.json",
+      "partIndex": 0
+    },
+    "jf-2029529655675551745": {
+      "file": "reading-bank-v1/jf-2029529655675551745.json",
+      "partIndex": 0
+    },
+    "jf-2029534633798500353": {
+      "file": "reading-bank-v1/jf-2029534633798500353.json",
+      "partIndex": 0
+    },
+    "jf-2029905333637971969": {
+      "file": "reading-bank-v1/jf-2029905333637971969.json",
+      "partIndex": 0
+    },
+    "jf-2029918118929334273": {
+      "file": "reading-bank-v1/jf-2029918118929334273.json",
+      "partIndex": 0
+    },
+    "jf-2029920343550427137": {
+      "file": "reading-bank-v1/jf-2029920343550427137.json",
+      "partIndex": 0
+    },
+    "jf-2031539536272130050": {
+      "file": "reading-bank-v1/jf-2031539536272130050.json",
+      "partIndex": 0
+    },
+    "jf-2031684890984546305": {
+      "file": "reading-bank-v1/jf-2031684890984546305.json",
+      "partIndex": 0
+    },
+    "jf-2031691395389554689": {
+      "file": "reading-bank-v1/jf-2031691395389554689.json",
+      "partIndex": 0
+    },
+    "jf-2032266857518039041": {
+      "file": "reading-bank-v1/jf-2032266857518039041.json",
+      "partIndex": 0
+    },
+    "jf-2032286370749841410": {
+      "file": "reading-bank-v1/jf-2032286370749841410.json",
+      "partIndex": 0
+    },
+    "jf-2032294318268055554": {
+      "file": "reading-bank-v1/jf-2032294318268055554.json",
+      "partIndex": 0
+    },
+    "jf-2032328898140274690": {
+      "file": "reading-bank-v1/jf-2032328898140274690.json",
+      "partIndex": 0
+    },
+    "jf-2032340644712251394": {
+      "file": "reading-bank-v1/jf-2032340644712251394.json",
+      "partIndex": 0
+    },
+    "jf-2032345415636582402": {
+      "file": "reading-bank-v1/jf-2032345415636582402.json",
+      "partIndex": 0
+    },
+    "jf-2032350660626317314": {
+      "file": "reading-bank-v1/jf-2032350660626317314.json",
+      "partIndex": 0
+    },
+    "jf-2039214374939889666": {
+      "file": "reading-bank-v1/jf-2039214374939889666.json",
+      "partIndex": 0
+    },
+    "jf-2039222046997188610": {
+      "file": "reading-bank-v1/jf-2039222046997188610.json",
+      "partIndex": 0
+    },
+    "jf-2039230812471791618": {
+      "file": "reading-bank-v1/jf-2039230812471791618.json",
+      "partIndex": 0
+    },
+    "jf-2039239871488954370": {
+      "file": "reading-bank-v1/jf-2039239871488954370.json",
+      "partIndex": 0
+    },
+    "jf-2039249304562536450": {
+      "file": "reading-bank-v1/jf-2039249304562536450.json",
+      "partIndex": 0
+    },
+    "jf-2039255772934279169": {
+      "file": "reading-bank-v1/jf-2039255772934279169.json",
+      "partIndex": 0
+    },
+    "jf-2039262733515984898": {
+      "file": "reading-bank-v1/jf-2039262733515984898.json",
+      "partIndex": 0
+    },
+    "jf-2048010667774545921": {
+      "file": "reading-bank-v1/jf-2048010667774545921.json",
+      "partIndex": 0
+    },
+    "jf-2051168670866575362": {
+      "file": "reading-bank-v1/jf-2051168670866575362.json",
+      "partIndex": 0
+    },
+    "jf-2051173834394537985": {
+      "file": "reading-bank-v1/jf-2051173834394537985.json",
+      "partIndex": 0
+    },
+    "jf-2051178617000005634": {
+      "file": "reading-bank-v1/jf-2051178617000005634.json",
+      "partIndex": 0
+    },
+    "jf-2051183514571345921": {
+      "file": "reading-bank-v1/jf-2051183514571345921.json",
+      "partIndex": 0
+    },
+    "jf-2051188830495150082": {
+      "file": "reading-bank-v1/jf-2051188830495150082.json",
+      "partIndex": 0
+    },
+    "jf-2051195409483272193": {
+      "file": "reading-bank-v1/jf-2051195409483272193.json",
+      "partIndex": 0
+    },
+    "jf-2059138245116624897": {
+      "file": "reading-bank-v1/jf-2059138245116624897.json",
+      "partIndex": 0
+    },
+    "jf-2059562072237735937": {
+      "file": "reading-bank-v1/jf-2059562072237735937.json",
+      "partIndex": 0
+    },
+    "jf-2059578887835811842": {
+      "file": "reading-bank-v1/jf-2059578887835811842.json",
+      "partIndex": 0
+    },
+    "jf-2059586945504837634": {
+      "file": "reading-bank-v1/jf-2059586945504837634.json",
+      "partIndex": 0
+    },
+    "jf-2061649466436456450": {
+      "file": "reading-bank-v1/jf-2061649466436456450.json",
+      "partIndex": 0
+    },
+    "jf-2061655211043295234": {
+      "file": "reading-bank-v1/jf-2061655211043295234.json",
+      "partIndex": 0
+    },
+    "jf-2061672455014027265": {
+      "file": "reading-bank-v1/jf-2061672455014027265.json",
+      "partIndex": 0
+    },
+    "jf-2062787709631512578": {
+      "file": "reading-bank-v1/jf-2062787709631512578.json",
+      "partIndex": 0
+    },
+    "jf-2063871798731182081": {
+      "file": "reading-bank-v1/jf-2063871798731182081.json",
+      "partIndex": 0
+    },
+    "jf-2065363082307223553": {
+      "file": "reading-bank-v1/jf-2065363082307223553.json",
+      "partIndex": 0
+    },
+    "jf-2065384151424483329": {
+      "file": "reading-bank-v1/jf-2065384151424483329.json",
+      "partIndex": 0
+    },
+    "jf-2067134329310515202": {
+      "file": "reading-bank-v1/jf-2067134329310515202.json",
+      "partIndex": 0
+    },
+    "jf-2069378538465759234": {
+      "file": "reading-bank-v1/jf-2069378538465759234.json",
+      "partIndex": 0
+    },
+    "jf-2069384182220558338": {
+      "file": "reading-bank-v1/jf-2069384182220558338.json",
+      "partIndex": 0
+    },
+    "jf-2070468321867268097": {
+      "file": "reading-bank-v1/jf-2070468321867268097.json",
+      "partIndex": 0
+    },
+    "jf-2070474303930433538": {
+      "file": "reading-bank-v1/jf-2070474303930433538.json",
+      "partIndex": 0
+    },
+    "jf-2070479175396425730": {
+      "file": "reading-bank-v1/jf-2070479175396425730.json",
+      "partIndex": 0
+    },
+    "jf-2071422589235937282": {
+      "file": "reading-bank-v1/jf-2071422589235937282.json",
+      "partIndex": 0
+    },
+    "jf-2071522493547462658": {
+      "file": "reading-bank-v1/jf-2071522493547462658.json",
+      "partIndex": 0
+    },
+    "jf-2072342265255268353": {
+      "file": "reading-bank-v1/jf-2072342265255268353.json",
+      "partIndex": 0
+    },
+    "jf-2074391885423116290": {
+      "file": "reading-bank-v1/jf-2074391885423116290.json",
+      "partIndex": 0
+    },
+    "jf-2082782761832742914": {
+      "file": "reading-bank-v1/jf-2082782761832742914.json",
+      "partIndex": 0
+    },
+    "jf-2083032895997394946": {
+      "file": "reading-bank-v1/jf-2083032895997394946.json",
+      "partIndex": 0
+    },
+    "jf-2083537343270141954": {
+      "file": "reading-bank-v1/jf-2083537343270141954.json",
+      "partIndex": 0
+    },
+    "jf-2083551950118371329": {
+      "file": "reading-bank-v1/jf-2083551950118371329.json",
+      "partIndex": 0
+    },
+    "jf-2083565165720158210": {
+      "file": "reading-bank-v1/jf-2083565165720158210.json",
+      "partIndex": 0
+    },
+    "jf-2083787165939597314": {
+      "file": "reading-bank-v1/jf-2083787165939597314.json",
+      "partIndex": 0
+    },
+    "jf-2083798697532522498": {
+      "file": "reading-bank-v1/jf-2083798697532522498.json",
+      "partIndex": 0
+    },
+    "jf-2083812436285652994": {
+      "file": "reading-bank-v1/jf-2083812436285652994.json",
+      "partIndex": 0
+    },
+    "jf-2083874979888824321": {
+      "file": "reading-bank-v1/jf-2083874979888824321.json",
+      "partIndex": 0
+    },
+    "jf-2083898551881498625": {
+      "file": "reading-bank-v1/jf-2083898551881498625.json",
+      "partIndex": 0
+    },
+    "jf-2083912679597604866": {
+      "file": "reading-bank-v1/jf-2083912679597604866.json",
+      "partIndex": 0
+    },
+    "jf-2084114270246207489": {
+      "file": "reading-bank-v1/jf-2084114270246207489.json",
+      "partIndex": 0
+    },
+    "jf-2084474402910044161": {
+      "file": "reading-bank-v1/jf-2084474402910044161.json",
+      "partIndex": 0
+    },
+    "jf-2084506521724059650": {
+      "file": "reading-bank-v1/jf-2084506521724059650.json",
+      "partIndex": 0
+    },
+    "jf-2084525421475987457": {
+      "file": "reading-bank-v1/jf-2084525421475987457.json",
+      "partIndex": 0
+    },
+    "jf-2086077090558967809": {
+      "file": "reading-bank-v1/jf-2086077090558967809.json",
+      "partIndex": 0
+    },
+    "jf-2086794659980967938": {
+      "file": "reading-bank-v1/jf-2086794659980967938.json",
+      "partIndex": 0
+    },
+    "jf-2086991294228434946": {
+      "file": "reading-bank-v1/jf-2086991294228434946.json",
+      "partIndex": 0
+    },
+    "jf-2086997082074353666": {
+      "file": "reading-bank-v1/jf-2086997082074353666.json",
+      "partIndex": 0
+    },
+    "jf-2087003543655518210": {
+      "file": "reading-bank-v1/jf-2087003543655518210.json",
+      "partIndex": 0
+    },
+    "jf-2087008972141858817": {
+      "file": "reading-bank-v1/jf-2087008972141858817.json",
+      "partIndex": 0
+    },
+    "jf-2087014491845922818": {
+      "file": "reading-bank-v1/jf-2087014491845922818.json",
+      "partIndex": 0
+    },
+    "jf-2087046753970917377": {
+      "file": "reading-bank-v1/jf-2087046753970917377.json",
+      "partIndex": 0
+    },
+    "jf-2087054610552426498": {
+      "file": "reading-bank-v1/jf-2087054610552426498.json",
+      "partIndex": 0
+    },
+    "jf-2087062522846875649": {
+      "file": "reading-bank-v1/jf-2087062522846875649.json",
+      "partIndex": 0
+    },
+    "jf-2087068130341916673": {
+      "file": "reading-bank-v1/jf-2087068130341916673.json",
+      "partIndex": 0
+    },
+    "jf-2087078060117561345": {
+      "file": "reading-bank-v1/jf-2087078060117561345.json",
+      "partIndex": 0
+    },
+    "jf-2087084700397047810": {
+      "file": "reading-bank-v1/jf-2087084700397047810.json",
+      "partIndex": 0
+    },
+    "jf-2087089141217071106": {
+      "file": "reading-bank-v1/jf-2087089141217071106.json",
+      "partIndex": 0
+    },
+    "jf-2087096361312948225": {
+      "file": "reading-bank-v1/jf-2087096361312948225.json",
+      "partIndex": 0
+    },
+    "jf-2087107859187863554": {
+      "file": "reading-bank-v1/jf-2087107859187863554.json",
+      "partIndex": 0
+    },
+    "jf-2087349250686517249": {
+      "file": "reading-bank-v1/jf-2087349250686517249.json",
+      "partIndex": 0
+    },
+    "jf-2087355455957958658": {
+      "file": "reading-bank-v1/jf-2087355455957958658.json",
+      "partIndex": 0
+    },
+    "jf-2087361510154764289": {
+      "file": "reading-bank-v1/jf-2087361510154764289.json",
+      "partIndex": 0
+    },
+    "jf-2087367343437578241": {
+      "file": "reading-bank-v1/jf-2087367343437578241.json",
+      "partIndex": 0
+    },
+    "jf-2087372830757421058": {
+      "file": "reading-bank-v1/jf-2087372830757421058.json",
+      "partIndex": 0
+    },
+    "jf-2087378664233172993": {
+      "file": "reading-bank-v1/jf-2087378664233172993.json",
+      "partIndex": 0
+    },
+    "jf-2087426267800993794": {
+      "file": "reading-bank-v1/jf-2087426267800993794.json",
+      "partIndex": 0
+    },
+    "jf-2087430533001314305": {
+      "file": "reading-bank-v1/jf-2087430533001314305.json",
+      "partIndex": 0
+    },
+    "jf-2087437080242749442": {
+      "file": "reading-bank-v1/jf-2087437080242749442.json",
+      "partIndex": 0
+    },
+    "jf-2089255134308139010": {
+      "file": "reading-bank-v1/jf-2089255134308139010.json",
+      "partIndex": 0
+    },
+    "jf-2089260572445573122": {
+      "file": "reading-bank-v1/jf-2089260572445573122.json",
+      "partIndex": 0
+    },
+    "jf-2089266304784072706": {
+      "file": "reading-bank-v1/jf-2089266304784072706.json",
+      "partIndex": 0
+    },
+    "jf-2093249119968100353": {
+      "file": "reading-bank-v1/jf-2093249119968100353.json",
+      "partIndex": 0
+    },
+    "jf-2094320666641195010": {
+      "file": "reading-bank-v1/jf-2094320666641195010.json",
+      "partIndex": 0
+    },
+    "jf-2094695313828294658": {
+      "file": "reading-bank-v1/jf-2094695313828294658.json",
+      "partIndex": 0
+    },
+    "jf-2094701427374501889": {
+      "file": "reading-bank-v1/jf-2094701427374501889.json",
+      "partIndex": 0
+    },
+    "jf-2094705592150601729": {
+      "file": "reading-bank-v1/jf-2094705592150601729.json",
+      "partIndex": 0
+    },
+    "jf-2094709849499185154": {
+      "file": "reading-bank-v1/jf-2094709849499185154.json",
+      "partIndex": 0
+    },
+    "jf-2094715062339579905": {
+      "file": "reading-bank-v1/jf-2094715062339579905.json",
+      "partIndex": 0
+    },
+    "jf-2094727566155395074": {
+      "file": "reading-bank-v1/jf-2094727566155395074.json",
+      "partIndex": 0
+    },
+    "jf-2094732905663770626": {
+      "file": "reading-bank-v1/jf-2094732905663770626.json",
+      "partIndex": 0
+    },
+    "jf-2094990118005321730": {
+      "file": "reading-bank-v1/jf-2094990118005321730.json",
+      "partIndex": 0
+    },
+    "jf-2098315583738171393": {
+      "file": "reading-bank-v1/jf-2098315583738171393.json",
+      "partIndex": 0
+    },
+    "jf-2098329531707379714": {
+      "file": "reading-bank-v1/jf-2098329531707379714.json",
+      "partIndex": 0
+    },
+    "jf-2098334757042606082": {
+      "file": "reading-bank-v1/jf-2098334757042606082.json",
+      "partIndex": 0
+    },
+    "jf-2098339869517500417": {
+      "file": "reading-bank-v1/jf-2098339869517500417.json",
+      "partIndex": 0
+    },
+    "jf-2098344769064357889": {
+      "file": "reading-bank-v1/jf-2098344769064357889.json",
+      "partIndex": 0
+    },
+    "jf-2098355588057616386": {
+      "file": "reading-bank-v1/jf-2098355588057616386.json",
+      "partIndex": 0
+    },
+    "jf-2098361569789431810": {
+      "file": "reading-bank-v1/jf-2098361569789431810.json",
+      "partIndex": 0
+    },
+    "jf-2098366997239779330": {
+      "file": "reading-bank-v1/jf-2098366997239779330.json",
+      "partIndex": 0
+    },
+    "jf-2098373241165926401": {
+      "file": "reading-bank-v1/jf-2098373241165926401.json",
+      "partIndex": 0
+    },
+    "jf-2100895426585563138": {
+      "file": "reading-bank-v1/jf-2100895426585563138.json",
+      "partIndex": 0
+    }
+  }
+}

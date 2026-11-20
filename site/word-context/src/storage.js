@@ -1,5 +1,5 @@
-import {createState, validateState, reconcileCollection, mergeStudyWords} from './engine.js?v=509356376181';
-import {config} from './config.js?v=509356376181';
+import {createState, validateState, reconcileCollection, mergeStudyWords} from './engine.js?v=synonyms-r6-20261116';
+import {config} from './config.js';
 
 // PostgreSQL jsonb reorders object keys; that is not a competing edit.
 const canonical = value => value && typeof value === 'object'

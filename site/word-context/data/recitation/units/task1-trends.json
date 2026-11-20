@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "id": "task1-trends",
+  "title": "Task 1 趋势走向",
+  "description": "上升、下降、峰值、稳定、差距和比较的快速背诵卡。",
+  "cards": [
+    {
+      "id": "task1-trends-t04",
+      "order": 1,
+      "cue": "葡萄牙的这一数字从 1967 年的每人约 1 吨上升到 2007 年的约 5.5 吨。",
+      "english": "Portugal’s figure rose from about one tonne per person in 1967 to roughly 5.5 tonnes in 2007.",
+      "translation": "葡萄牙的这一数字从 1967 年的每人约 1 吨上升到 2007 年的约 5.5 吨。",
+      "keyPhrases": [
+        "rise/fall from A to B",
+        "[quantity] rose/fell from [initial value] in [year A] to [final value] in [year B]."
+      ],
+      "note": "rise–rose–risen；fall–fell–fallen。from连接起点，to连接终点；两个数值使用同一单位。 练习：手机通话从1995年约30亿分钟增至2002年约450亿分钟，写一句。 使用提示：从起始水平升到或降到终点。 场景：有两个明确的时间与数值，需要概括变化方向。",
+      "sourceRef": "ZZNing写作资料 · M08:p4、p8；M10:image2"
+    },
+    {
+      "id": "task1-trends-t05",
+      "order": 2,
+      "cue": "参观人数增加2万人至6万人。",
+      "english": "The number of visitors increased by 20,000 to 60,000.",
+      "translation": "参观人数增加2万人至6万人。",
+      "keyPhrases": [
+        "increase by A / increase to B",
+        "[quantity] increased by [difference] to [final value]."
+      ],
+      "note": "先用终点减起点计算增量，再把结果放在by后。下降幅度用正数表达：fell by 20,000 to 40,000。 练习：某值从40增至60，用by和to写一句。 使用提示：by引出增量；to引出到达的水平。 场景：需要报告增幅，或把终点与增量放进同一句。",
+      "sourceRef": "ZZNing写作资料 · M08:p8起终点结构；本轮补量差用法"
+    },
+    {
+      "id": "task1-trends-t06",
+      "order": 3,
+      "cue": "1977年后瑞典的人均排放量急剧下降。",
+      "english": "There was a sharp fall in Sweden’s per-capita emissions after 1977.",
+      "translation": "1977年后瑞典的人均排放量急剧下降。",
+      "keyPhrases": [
+        "a sharp/gradual/slight rise in ...",
+        "There was a [adjective] rise/fall in [quantity]. / [quantity] rose/fell [adverb]."
+      ],
+      "note": "形容词放在rise/fall前，副词修饰rose/fell。gradual呈现逐步变化，slight呈现小幅变化；按曲线的时间进程和幅度分别选择。 练习：将Mobile call duration rose sharply.改成There was句。 使用提示：某指标急剧、逐渐或小幅上升。 场景：需要将动词趋势句转换为名词趋势句，或强调变化特征。",
+      "sourceRef": "ZZNing写作资料 · M08:p5、p8；M10:image1–2"
+    },
+    {
+      "id": "task1-trends-t07",
+      "order": 4,
+      "cue": "本地固定电话通话时长在 1999 年达到峰值约 900 亿分钟，随后在 2002 年降至约 720 亿分钟。",
+      "english": "Local fixed-line call duration peaked at around 90 billion minutes in 1999 before falling to about 72 billion in 2002.",
+      "translation": "本地固定电话通话时长在 1999 年达到峰值约 900 亿分钟，随后在 2002 年降至约 720 亿分钟。",
+      "keyPhrases": [
+        "peak at ... before falling to ...",
+        "[quantity] rose to a peak of [value] in [year], before falling to [endpoint]. / [quantity] peaked at [value]."
+      ],
+      "note": "动词peak接at；名词a peak接of。before后用-ing衔接同一主体的下一段变化。加上起点可写rose from A to a peak of B before falling to C。 练习：用8.5、略高于10、约5.5吨写瑞典1967→1977→2007的走势。 使用提示：先到达峰值，随后下降到某水平。 场景：曲线在中间时点出现最高点，再往下走。",
+      "sourceRef": "ZZNing写作资料 · M08:p5、p9；M10:B33"
+    },
+    {
+      "id": "task1-trends-t08",
+      "order": 5,
+      "cue": "1997 年至 2007 年，意大利的数字基本保持不变，为人均不到 8 吨。",
+      "english": "Italy’s figure remained broadly unchanged at just under eight tonnes per person from 1997 to 2007.",
+      "translation": "1997 年至 2007 年，意大利的数字基本保持不变，为人均不到 8 吨。",
+      "keyPhrases": [
+        "remain broadly unchanged / stable",
+        "[quantity] remained broadly unchanged at [value] from [year A] to [year B]."
+      ],
+      "note": "remain/stay后用形容词；broadly/relatively容纳图上轻微变化。把稳定区间的起止年份写清。变化后进入平台可取T39。 练习：用Italy 1997–2007的数据写稳定段。 使用提示：在指定时段大致保持稳定。 场景：所述区间数值相同或变化很小。",
+      "sourceRef": "ZZNing写作资料 · M08:p5；M10:image1"
+    },
+    {
+      "id": "task1-trends-t09",
+      "order": 6,
+      "cue": "到 2002 年，本地通话时长已恢复到大约 1995 年的水平。",
+      "english": "By 2002, local call duration had returned to approximately its 1995 level.",
+      "translation": "到 2002 年，本地通话时长已恢复到大约 1995 年的水平。",
+      "keyPhrases": [
+        "return to its initial level",
+        "[quantity] returned to approximately its initial level by [year]."
+      ],
+      "note": "by给出观察截止点；had returned把回到起始水平这一过程放在该点之前。简单过去时returned同样可用于按时间顺序报告。 练习：写本地电话1995约72、1999约90、2002约72的一句概括。 使用提示：经历变化后回到初始水平。 场景：中间有明显起伏，终点与起点接近。",
+      "sourceRef": "ZZNing写作资料 · M10:B33；M08:p9"
+    },
+    {
+      "id": "task1-trends-t10",
+      "order": 7,
+      "cue": "意大利和葡萄牙的数据总体上升，而英国和瑞典的数据则下降。",
+      "english": "The figures for Italy and Portugal rose overall, while those for the UK and Sweden fell.",
+      "translation": "意大利和葡萄牙的数据总体上升，而英国和瑞典的数据则下降。",
+      "keyPhrases": [
+        "while / whereas",
+        "[clause A], while/whereas [clause B]."
+      ],
+      "note": "while/whereas后接完整分句；those代替复数figures。读者通过两组同维指标理解比较关系。 练习：用两组数据写电话图overview中的趋势句。 使用提示：连接两组数据的比较关系。 场景：同一句需要比较两个对象或两组走势。",
+      "sourceRef": "ZZNing写作资料 · M08:p6、p10；M10:B4"
+    },
+    {
+      "id": "task1-trends-t11",
+      "order": 8,
+      "cue": "英国的这一数字在此期间仍然最高。",
+      "english": "The figure for the UK remained the highest throughout the period.",
+      "translation": "英国的这一数字在此期间仍然最高。",
+      "keyPhrases": [
+        "remain the highest/lowest",
+        "The figure for [object] remained the highest/lowest throughout [period]."
+      ],
+      "note": "最高级前用the；throughout把排名范围覆盖到整个时段。单一时点的排名可写was the highest in [year]。 练习：写电话图中本地固定电话全期的时长排名。 使用提示：在整个指定区间持续处于最高或最低位置。 场景：所有相关时点的排名都一致。",
+      "sourceRef": "ZZNing写作资料 · M08:p9；M10:B4、B31"
+    },
+    {
+      "id": "task1-trends-t12",
+      "order": 9,
+      "cue": "最高和最低人均排放量之间的差距大幅缩小。",
+      "english": "The gap between the highest and lowest per-capita emission figures narrowed considerably.",
+      "translation": "最高和最低人均排放量之间的差距大幅缩小。",
+      "keyPhrases": [
+        "the gap between A and B narrowed/widened",
+        "The gap between [A] and [B] narrowed/widened over [period]."
+      ],
+      "note": "between后明确两个比较项；差值的单位随指标。先核前后差值，再选择narrow/widen。 练习：用CO2图概括最高与最低数值间的差距。 使用提示：两项数值的差距缩小或扩大。 场景：比较两项同单位指标在前后时点的差值。",
+      "sourceRef": "ZZNing写作资料 · M08:p11；M10:B3–6"
+    },
+    {
+      "id": "task1-trends-t13",
+      "order": 10,
+      "cue": "到1997年，意大利的数字已经超过了瑞典。",
+      "english": "By 1997, Italy’s figure had overtaken Sweden’s.",
+      "translation": "到1997年，意大利的数字已经超过了瑞典。",
+      "keyPhrases": [
+        "overtake / exceed",
+        "By [year], A had overtaken B. / A exceeded B by [difference]."
+      ],
+      "note": "overtake–overtook–overtaken；by 1997说明到该标注年已完成超过。Sweden’s省略重复的figure。exceed可直接接比较对象。 练习：意大利1987年略低于瑞典、1997年已更高，用by写一句。 使用提示：overtake表示在变化过程中超过；exceed表示某值高于另一个值。 场景：图上有排名交叉，或需要描述数值大小关系。",
+      "sourceRef": "ZZNing写作资料 · M08:p5；M10:image1"
+    },
+    {
+      "id": "task1-trends-t14",
+      "order": 11,
+      "cue": "意大利的最终数字接近每人八吨。",
+      "english": "Italy’s final figure was just under eight tonnes per person.",
+      "translation": "意大利的最终数字接近每人八吨。",
+      "keyPhrases": [
+        "about / just under / just over",
+        "[quantity] stood at about / just under / just over [value]."
+      ],
+      "note": "about/approximately可表示目标值两侧的近似；just under与just over分别标出下侧和上侧。选择读图能够支持的小数精度。 练习：7.7和8.2分别用eight为参照写短语。 使用提示：大约；略低于；略高于一个参照数值。 场景：刻度与曲线之间需要用约数定位。",
+      "sourceRef": "ZZNing写作资料 · M08:p6；M10:image1"
+    },
+    {
+      "id": "task1-trends-t15",
+      "order": 12,
+      "cue": "食品支出占家庭支出的30%。",
+      "english": "Food accounted for 30% of household expenditure.",
+      "translation": "食品支出占家庭支出的30%。",
+      "keyPhrases": [
+        "account for / make up X% of Y",
+        "[part] accounted for [percentage] of [whole]."
+      ],
+      "note": "account for / make up后接份额；of后交代分母。过去年份用accounted/made，当前截面按题干时态选。 练习：假设交通占家庭总支出的25%，写一句。 使用提示：某部分占总体的某个比例。 场景：图中有份额或可明确确定分母的总量。",
+      "sourceRef": "ZZNing写作资料 · M08:p4"
+    },
+    {
+      "id": "task1-trends-t16",
+      "order": 13,
+      "cue": "A 的数字是 B 的两倍，分别为 40 和 20。",
+      "english": "The figure for A was twice that for B, at 40 and 20 respectively.",
+      "translation": "A 的数字是 B 的两倍，分别为 40 和 20。",
+      "keyPhrases": [
+        "twice as ... as / twice the figure for",
+        "A was twice as high as B. / A was twice the figure for B."
+      ],
+      "note": "倍数句先确定相同比较单位。as high as比较数值高度；as much water as比较用水量；as many cars as比较车数。 练习：A有60辆车，B有30辆，用twice as many写一句。 使用提示：某项是另一项的两倍。 场景：同一时点两项数值可以计算出明确倍数。",
+      "sourceRef": "ZZNing写作资料 · M08:p11倍数教学"
+    },
+    {
+      "id": "task1-trends-t17",
+      "order": 14,
+      "cue": "2007 年英国和葡萄牙的数据分别约为每人 9 吨和 5.5 吨。",
+      "english": "The 2007 figures for the UK and Portugal were about nine and 5.5 tonnes per person, respectively.",
+      "translation": "2007 年英国和葡萄牙的数据分别约为每人 9 吨和 5.5 吨。",
+      "keyPhrases": [
+        "respectively",
+        "A and B stood at X and Y, respectively."
+      ],
+      "note": "respectively常放句末；先列对象A/B，再列数值X/Y。给长类别名配两句也有助于阅读。 练习：A为60、B为30，写一个带respectively的句子。 使用提示：按照前面对象的排列顺序分别对应。 场景：一句中有两项对象和两项数据，顺序清楚。",
+      "sourceRef": "ZZNing写作资料 · M08:p9；M10:image1"
+    },
+    {
+      "id": "task1-trends-t18",
+      "order": 15,
+      "cue": "到2030年，人口预计将达到200万。",
+      "english": "The population is projected to reach two million by 2030.",
+      "translation": "到2030年，人口预计将达到200万。",
+      "keyPhrases": [
+        "be projected/expected to",
+        "[quantity] is projected to reach [value] by [future year]."
+      ],
+      "note": "is projected to后接动词原形；by引出预计达到该水平的时间点。把预测段与历史段的时间标签对应。 练习：图例标注2035 projection，人口预计250万，用此结构写一句。 使用提示：图中预测某指标将达到某状态。 场景：题干或图例明确把数据标为预测。",
+      "sourceRef": "ZZNing写作资料 · M08:p6"
+    },
+    {
+      "id": "task1-trends-t36",
+      "order": 16,
+      "cue": "英国在此期间的数字最高。 1997 年，意大利的产量达到近 8 吨，并在接下来的十年中基本保持稳定。",
+      "english": "The UK had the highest figure throughout the period. Italy reached nearly eight tonnes in 1997 and remained broadly stable over the following decade.",
+      "translation": "英国在此期间的数字最高。 1997 年，意大利的产量达到近 8 吨，并在接下来的十年中基本保持稳定。",
+      "keyPhrases": [
+        "throughout the period / over the following decade",
+        "[state] throughout [period]. / After [reference year/event], [change] over the following decade."
+      ],
+      "note": "throughout表示全程覆盖；the following decade从前文最近的时间锚点向后数十年。名词前保留the；本例1997后的十年为1997–2007。 练习：已写UK约11吨in1967，接一句说明接下来十年大致稳定。 使用提示：贯穿整个时期；在接下来的十年中。 场景：需要标明某状态覆盖的全期，或从已提年份推进到下一段。",
+      "sourceRef": "ZZNing写作资料 · M08:p8时间段；M10:image1；本轮示范补充"
+    },
+    {
+      "id": "task1-trends-t38",
+      "order": 17,
+      "cue": "这个数字在两年内从20个迅速上升到40个。在第二个系列中，二十年来逐渐出现了同样的增长。",
+      "english": "The figure rose rapidly from 20 to 40 in two years. The same increase occurred gradually over twenty years in the second series.",
+      "translation": "这个数字在两年内从20个迅速上升到40个。在第二个系列中，二十年来逐渐出现了同样的增长。",
+      "keyPhrases": [
+        "rise sharply / rise rapidly / rise gradually",
+        "[quantity] rose [adverb] from [A] to [B] over [duration]."
+      ],
+      "note": "动词后用副词；名词前用形容词，如a sharp rise、rapid growth。比较速度时同时查看时间跨度与纵轴尺度；比较幅度时查看同单位的起终点差。 练习：同为20→40，A用2年、B用20年，分别写一句说明过程。 使用提示：用幅度与时间进程描述增长的形状。 场景：图有足够时间点，且坐标尺度清楚，可判断增量和进展速度。",
+      "sourceRef": "ZZNing写作资料 · M08:p5趋势程度；本轮按功能重组"
+    },
+    {
+      "id": "task1-trends-t39",
+      "order": 18,
+      "cue": "1997 年，意大利的人均排放量升至略低于 8 吨，然后趋于平稳。",
+      "english": "Italy’s figure rose to just under eight tonnes per person in 1997 and then levelled off.",
+      "translation": "1997 年，意大利的人均排放量升至略低于 8 吨，然后趋于平稳。",
+      "keyPhrases": [
+        "level off at / reach a plateau",
+        "[quantity] rose/fell to [level] and then levelled off. / [quantity] reached a plateau at [level]."
+      ],
+      "note": "level off常作不及物短语动词；数值用at连接。英式levelled/levelling与美式leveled/leveling任选并保持一致。plateau名词配reach a plateau，适合指出平台阶段。 练习：自拟图：60→40，随后保持40。用下降＋趋稳写一句。 使用提示：变化之后进入一个大致稳定的水平。 场景：曲线先升或先降，后段呈平台。",
+      "sourceRef": "ZZNing写作资料 · M08:p5稳定；M10:image1意大利；本轮补转折组合"
+    }
+  ]
+}

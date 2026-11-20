@@ -1,0 +1,824 @@
+{
+  "schemaVersion": 1,
+  "id": "speaking-part2",
+  "title": "口语 Part 2 话题词块",
+  "description": "地点、人物、事件和媒体四类 Part 2 词块。每张卡保留句架、可替换位置和语用提醒，帮助把故事讲完整。",
+  "cards": [
+    {
+      "id": "speaking-part2-l01",
+      "order": 1,
+      "cue": "图书馆位于中央车站附近。",
+      "english": "The library is located near the main station.",
+      "translation": "图书馆位于中央车站附近。",
+      "keyPhrases": [
+        "[place] is located in [area] / near [landmark]"
+      ],
+      "note": "in表示范围内，near只说靠近；具体方位按实际，不照笔记“不需要是真的”。 使用提示：位于某区域内/靠近某地；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L01"
+    },
+    {
+      "id": "speaking-part2-l02",
+      "order": 2,
+      "cue": "该镇以其古老的木屋而闻名。",
+      "english": "The town is known for its old wooden houses.",
+      "translation": "该镇以其古老的木屋而闻名。",
+      "keyPhrases": [
+        "[city] is known as [nickname] / for [feature]"
+      ],
+      "note": "known as spicy food不成立。 使用提示：as后是称号/身份，for后是出名的原因；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L02"
+    },
+    {
+      "id": "speaking-part2-l03",
+      "order": 3,
+      "cue": "我第一次知道这个博物馆是通过​​一个旅游博客。",
+      "english": "I first learned about the museum through a travel blog.",
+      "translation": "我第一次知道这个博物馆是通过​​一个旅游博客。",
+      "keyPhrases": [
+        "I first learned about [topic] through [source]"
+      ],
+      "note": "原I knew it from不适合表达“初次得知”；know someone与know about someone不同。 使用提示：首次通过某渠道了解到；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L03"
+    },
+    {
+      "id": "speaking-part2-l04",
+      "order": 4,
+      "cue": "在寻找菜谱时，我看到了一个关于街头市场的视频。",
+      "english": "While looking for a recipe, I came across a video about street markets.",
+      "translation": "在寻找菜谱时，我看到了一个关于街头市场的视频。",
+      "keyPhrases": [
+        "While [doing], I came across [thing]"
+      ],
+      "note": "偶然性与“特意找到”不同；过去式came。 使用提示：偶然发现/碰见；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L04"
+    },
+    {
+      "id": "speaking-part2-l05",
+      "order": 5,
+      "cue": "我的动态中突然出现了一段烹饪短片。",
+      "english": "A short cooking video popped up on my feed.",
+      "translation": "我的动态中突然出现了一段烹饪短片。",
+      "keyPhrases": [
+        "[content] popped up on my [platform] feed"
+      ],
+      "note": "原popped out/clicked in宜改popped up/clicked on it；不要说算法确切原因。 使用提示：在信息流突然出现；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L05"
+    },
+    {
+      "id": "speaking-part2-l06",
+      "order": 6,
+      "cue": "从阳台上可以清楚地看到河流的景色。",
+      "english": "From the balcony, you get a clear view of the river.",
+      "translation": "从阳台上可以清楚地看到河流的景色。",
+      "keyPhrases": [
+        "From [spot], you get a view of [landscape]"
+      ],
+      "note": "view可数，scenery通常不可数；可见性要真实。 使用提示：看到某景观/从高处或窗口俯瞰；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L06"
+    },
+    {
+      "id": "speaking-part2-l07",
+      "order": 7,
+      "cue": "这个街区是老房子和现代咖啡馆的混合体。",
+      "english": "The neighbourhood is a mix of old houses and modern cafés.",
+      "translation": "这个街区是老房子和现代咖啡馆的混合体。",
+      "keyPhrases": [
+        "a mix of [noun A] and [noun B]"
+      ],
+      "note": "原a mix of natural and city life应nature and city life；两边结构匹配。 使用提示：两种元素的结合；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L07"
+    },
+    {
+      "id": "speaking-part2-l08",
+      "order": 8,
+      "cue": "我对沿着山坡延伸的古老街道着迷。",
+      "english": "I was fascinated by the way the old streets followed the hillside.",
+      "translation": "我对沿着山坡延伸的古老街道着迷。",
+      "keyPhrases": [
+        "I was fascinated by [feature]"
+      ],
+      "note": "fascinated是人的感受，fascinating是令人着迷；原“迷人的”错配。 使用提示：对……着迷/深感兴趣；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L08"
+    },
+    {
+      "id": "speaking-part2-l09",
+      "order": 9,
+      "cue": "我想尝尝当地的美食，尤其是面食。",
+      "english": "I wanted to try the local cuisine, especially the noodle dishes.",
+      "translation": "我想尝尝当地的美食，尤其是面食。",
+      "keyPhrases": [
+        "try the local cuisine, especially [dish]"
+      ],
+      "note": "不能按原笔记当完全同义；“three cuisines”不等于三道菜。 使用提示：cuisine指当地烹饪风格/菜系，dishes指一道道菜；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L09"
+    },
+    {
+      "id": "speaking-part2-l10",
+      "order": 10,
+      "cue": "我通常选择咸味零食而不是甜糕点。",
+      "english": "I usually choose savoury snacks rather than sweet pastries.",
+      "translation": "我通常选择咸味零食而不是甜糕点。",
+      "keyPhrases": [
+        "savoury [snacks/pancakes/dishes]"
+      ],
+      "note": "不等于一切“好吃”，甜点不能因美味就叫savoury。 使用提示：食物非甜、偏咸/香料味；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L10"
+    },
+    {
+      "id": "speaking-part2-l11",
+      "order": 11,
+      "cue": "新鲜出炉的面包香气扑鼻而来。",
+      "english": "The smell of freshly baked bread was mouth-watering.",
+      "translation": "新鲜出炉的面包香气扑鼻而来。",
+      "keyPhrases": [
+        "mouth-watering [food] / a mouth-watering smell"
+      ],
+      "note": "用于食物感官，别当一般good的替换；不必每道菜都夸张。 使用提示：让人垂涎的；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L11"
+    },
+    {
+      "id": "speaking-part2-l12",
+      "order": 12,
+      "cue": "咖啡馆气氛悠闲，似乎没有人着急。",
+      "english": "The café has a laid-back atmosphere, and nobody seems to rush.",
+      "translation": "咖啡馆气氛悠闲，似乎没有人着急。",
+      "keyPhrases": [
+        "[place] has a laid-back atmosphere"
+      ],
+      "note": "atmosphere描述场所，lifestyle描述生活方式；不要泛化全城人。 使用提示：轻松、不赶迫的氛围/生活方式；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L12"
+    },
+    {
+      "id": "speaking-part2-l13",
+      "order": 13,
+      "cue": "我们坐在河边，沉浸在轻松的氛围中。",
+      "english": "We sat by the river and soaked up the relaxed atmosphere.",
+      "translation": "我们坐在河边，沉浸在轻松的氛围中。",
+      "keyPhrases": [
+        "soak up the [relaxed/festive] atmosphere"
+      ],
+      "note": "不是把任何“学习”都说soak up；接vibe/atmosphere比抽象所有文化都可观更具体。 使用提示：沉浸、尽情感受环境；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L13"
+    },
+    {
+      "id": "speaking-part2-l14",
+      "order": 14,
+      "cue": "音乐节一开始，广场就热闹起来。",
+      "english": "The square came alive with music when the festival started.",
+      "translation": "音乐节一开始，广场就热闹起来。",
+      "keyPhrases": [
+        "[place] comes/came alive with [sound/activity]"
+      ],
+      "note": "地方不必本来“死去”；这是比喻，不宜用于安静图书馆无差别称赞。 使用提示：因某活动而变得活跃热闹；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L14"
+    },
+    {
+      "id": "speaking-part2-l15",
+      "order": 15,
+      "cue": "博物馆通过陶器展示帮助我了解了小镇的文化遗产。",
+      "english": "The museum helped me understand the town’s cultural heritage through its pottery displays.",
+      "translation": "博物馆通过陶器展示帮助我了解了小镇的文化遗产。",
+      "keyPhrases": [
+        "[place]'s cultural heritage, such as [example]"
+      ],
+      "note": "heritage不是每件新流行事物；用具体遗产避免空泛。 使用提示：丰富的文化遗产/传承；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L15"
+    },
+    {
+      "id": "speaking-part2-l16",
+      "order": 16,
+      "cue": "给我印象最深的是导游耐心解答我们的问题。",
+      "english": "What impressed me most was how patiently the guide answered our questions.",
+      "translation": "给我印象最深的是导游耐心解答我们的问题。",
+      "keyPhrases": [
+        "What [verb] me most was [noun/clause]"
+      ],
+      "note": "what从句需要完整结构；同段反复most会失去主次。 使用提示：突出最深印象；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L16"
+    },
+    {
+      "id": "speaking-part2-l17",
+      "order": 17,
+      "cue": "我被这家小书店吸引，因为里面有当地作家的书。",
+      "english": "I was drawn to the small bookshop because it stocked local writers.",
+      "translation": "我被这家小书店吸引，因为里面有当地作家的书。",
+      "keyPhrases": [
+        "I was drawn to [feature] because [reason]"
+      ],
+      "note": "不是“被画到”；不能替代所有被动感受词。 使用提示：被吸引、对某特征有兴趣；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L17"
+    },
+    {
+      "id": "speaking-part2-l18",
+      "order": 18,
+      "cue": "与我现在的公寓不同，我理想的家应该有一个安静的书房。",
+      "english": "Unlike my current flat, my ideal home would have a quiet study.",
+      "translation": "与我现在的公寓不同，我理想的家应该有一个安静的书房。",
+      "keyPhrases": [
+        "Unlike [noun], [subject+verb]"
+      ],
+      "note": "比较同类对象；unlike后不直接接完整句子。 使用提示：与某物构成反差；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L18"
+    },
+    {
+      "id": "speaking-part2-l19",
+      "order": 19,
+      "cue": "图书馆原本昏暗，现在明亮又温馨。",
+      "english": "The library used to be dark, but now it’s bright and welcoming.",
+      "translation": "图书馆原本昏暗，现在明亮又温馨。",
+      "keyPhrases": [
+        "[place] used to be [old], but now it is [new]"
+      ],
+      "note": "used to后动词原形；区别be used to doing“习惯于”。 使用提示：过去常是某状态、现在已改变；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L19"
+    },
+    {
+      "id": "speaking-part2-l20",
+      "order": 20,
+      "cue": "他们增加了更多的桌子，这使得找到学习空间变得更容易。",
+      "english": "They’ve added more desks, which has made it easier to find a study space.",
+      "translation": "他们增加了更多的桌子，这使得找到学习空间变得更容易。",
+      "keyPhrases": [
+        "They’ve [change], which has made [effect]"
+      ],
+      "note": "which指整项改造时谓语单数；明确过去时间用过去式，不说have added last year。 使用提示：完成的改造及现在影响；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L20"
+    },
+    {
+      "id": "speaking-part2-l21",
+      "order": 21,
+      "cue": "新实验室拥有最先进的检测设备。",
+      "english": "The new lab has state-of-the-art testing equipment.",
+      "translation": "新实验室拥有最先进的检测设备。",
+      "keyPhrases": [
+        "state-of-the-art [equipment/facilities]"
+      ],
+      "note": "不是艺术级；新不一定最先进。 使用提示：采用最新技术或理念的先进的；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L21"
+    },
+    {
+      "id": "speaking-part2-l22",
+      "order": 22,
+      "cue": "工作地点附近有一套小公寓就可以满足我现在的需求了。",
+      "english": "A small flat near work would meet my current needs.",
+      "translation": "工作地点附近有一套小公寓就可以满足我现在的需求了。",
+      "keyPhrases": [
+        "meet [person/group]'s needs"
+      ],
+      "note": "meet不是meet with；“高级”不必然“适合”。 使用提示：满足需求；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L22"
+    },
+    {
+      "id": "speaking-part2-l23",
+      "order": 23,
+      "cue": "我想要一个开放式厨房，这样我可以一边做饭一边和客人聊天。",
+      "english": "I’d like an open-plan kitchen so I could chat with guests while cooking.",
+      "translation": "我想要一个开放式厨房，这样我可以一边做饭一边和客人聊天。",
+      "keyPhrases": [
+        "an open-plan [kitchen/living area]"
+      ],
+      "note": "open plan不是“开放计划”；说明功能而非只列风格。 使用提示：无明显隔墙分区的开放式起居空间；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L23"
+    },
+    {
+      "id": "speaking-part2-l24",
+      "order": 24,
+      "cue": "我想要一个可以在下班后放松身心的阅读角。",
+      "english": "I’d love a reading corner where I could unwind after work.",
+      "translation": "我想要一个可以在下班后放松身心的阅读角。",
+      "keyPhrases": [
+        "a [reading/coffee] corner where I could [activity]"
+      ],
+      "note": "where从句要有主语谓语；真实住宅可用can。 使用提示：空间特色连到用途；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L24"
+    },
+    {
+      "id": "speaking-part2-l25",
+      "order": 25,
+      "cue": "如果我有一个小花园，我会种一些草药。",
+      "english": "If I had a small garden, I’d grow a few herbs.",
+      "translation": "如果我有一个小花园，我会种一些草药。",
+      "keyPhrases": [
+        "If I had [condition], I would/could [action]"
+      ],
+      "note": "if从句通常不用would；没有假设需求不强行虚拟。 使用提示：设想当前没有/不确定能有的条件；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L25"
+    },
+    {
+      "id": "speaking-part2-l26",
+      "order": 26,
+      "cue": "房间虽小，但很舒适，虽然桌子比较凌乱。",
+      "english": "The room is small but cosy, although the desk is rather cluttered.",
+      "translation": "房间虽小，但很舒适，虽然桌子比较凌乱。",
+      "keyPhrases": [
+        "[room] feels cosy / looks cluttered"
+      ],
+      "note": "cosy不等于“很大”；cluttered针对物品杂乱，不是普通繁忙。 使用提示：舒适温馨/因东西过多而拥挤杂乱；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L26"
+    },
+    {
+      "id": "speaking-part2-l27",
+      "order": 27,
+      "cue": "她以写儿童故事而闻名。",
+      "english": "She’s best known for writing children’s stories.",
+      "translation": "她以写儿童故事而闻名。",
+      "keyPhrases": [
+        "[person] is best known for [noun/doing]"
+      ],
+      "note": "后面doing而非to do；真实成就要可靠，排名不要照旧课件。 使用提示：最为人所知的原因/成就；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L27"
+    },
+    {
+      "id": "speaking-part2-l28",
+      "order": 28,
+      "cue": "我叔叔热衷于烹饪，经常尝试新菜肴。",
+      "english": "My uncle is passionate about cooking and often experiments with new dishes.",
+      "translation": "我叔叔热衷于烹饪，经常尝试新菜肴。",
+      "keyPhrases": [
+        "be passionate about [noun/doing]"
+      ],
+      "note": "about而非to；“工作热情”要动作支撑。 使用提示：热衷并投入；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L28"
+    },
+    {
+      "id": "speaking-part2-l29",
+      "order": 29,
+      "cue": "她的好奇心驱使她不断学习新技能。",
+      "english": "Her curiosity drives her to keep learning new skills.",
+      "translation": "她的好奇心驱使她不断学习新技能。",
+      "keyPhrases": [
+        "[motivation] drives [person] to [action]"
+      ],
+      "note": "原passion to technology→passion for technology；drive过去式drove。 使用提示：促使/激励某人行动；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L29"
+    },
+    {
+      "id": "speaking-part2-l30",
+      "order": 30,
+      "cue": "尽管遇到了一些挫折，她仍然坚持这个项目。",
+      "english": "Despite facing several setbacks, she kept working on the project.",
+      "translation": "尽管遇到了一些挫折，她仍然坚持这个项目。",
+      "keyPhrases": [
+        "Despite [noun/doing], [main clause]"
+      ],
+      "note": "despite不直接接he failed等完整句；可用although he failed。 使用提示：尽管面对某困难；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L30"
+    },
+    {
+      "id": "speaking-part2-l31",
+      "order": 31,
+      "cue": "我很尊敬我阿姨处理困难情况的方式。",
+      "english": "I look up to my aunt for the way she handles difficult situations.",
+      "translation": "我很尊敬我阿姨处理困难情况的方式。",
+      "keyPhrases": [
+        "look up to [person] for [quality/action]"
+      ],
+      "note": "不是look up查词，也不等于单纯look at。 使用提示：尊敬/仰慕；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L31"
+    },
+    {
+      "id": "speaking-part2-l32",
+      "order": 32,
+      "cue": "我很佩服他承认自己的错误并从中吸取教训。",
+      "english": "I admire him for admitting his mistakes and learning from them.",
+      "translation": "我很佩服他承认自己的错误并从中吸取教训。",
+      "keyPhrases": [
+        "admire [person] for [noun/doing]"
+      ],
+      "note": "admire无须加to；appreciate有欣赏/感激义，不处处替换。 使用提示：钦佩某人的品质或行为；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L32"
+    },
+    {
+      "id": "speaking-part2-l33",
+      "order": 33,
+      "cue": "她的鼓励对我的信心产生了积极的影响。",
+      "english": "Her encouragement had a positive impact on my confidence.",
+      "translation": "她的鼓励对我的信心产生了积极的影响。",
+      "keyPhrases": [
+        "have an impact on [person/outcome]"
+      ],
+      "note": "impact on而非to；说明影响的机制，避免“everyone”。 使用提示：对某人/某方面有积极影响；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L33"
+    },
+    {
+      "id": "speaking-part2-l34",
+      "order": 34,
+      "cue": "他耐心地向我解释了这个问题，用了一个更简单的例子。",
+      "english": "He explained the problem to me patiently, using a simpler example.",
+      "translation": "他耐心地向我解释了这个问题，用了一个更简单的例子。",
+      "keyPhrases": [
+        "explain [idea] to [person] patiently"
+      ],
+      "note": "不是explain me；patience名词、patient形容词。 使用提示：耐心解释问题；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L34"
+    },
+    {
+      "id": "speaking-part2-l35",
+      "order": 35,
+      "cue": "她给了我关于如何组织复习的实用建议。",
+      "english": "She gave me practical advice on how to organise my revision.",
+      "translation": "她给了我关于如何组织复习的实用建议。",
+      "keyPhrases": [
+        "give [person] advice on [topic]"
+      ],
+      "note": "advice不可数，不能an advice/advices；suggestion可数。 使用提示：给可执行的建议；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L35"
+    },
+    {
+      "id": "speaking-part2-l36",
+      "order": 36,
+      "cue": "他有一个词汇笔记本来记录电影中有用的短语。",
+      "english": "He keeps a vocabulary notebook to record useful phrases from films.",
+      "translation": "他有一个词汇笔记本来记录电影中有用的短语。",
+      "keyPhrases": [
+        "keep a [type] notebook to [purpose]"
+      ],
+      "note": "记录本身不等于学会，要说明复习/应用；authentic不等于所有电影句都适合考试。 使用提示：持续使用词汇本；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L36"
+    },
+    {
+      "id": "speaking-part2-l37",
+      "order": 37,
+      "cue": "餐厅以新鲜的食物和友好的服务而闻名。",
+      "english": "The restaurant built a reputation for fresh food and friendly service.",
+      "translation": "餐厅以新鲜的食物和友好的服务而闻名。",
+      "keyPhrases": [
+        "build a reputation for [quality]"
+      ],
+      "note": "reputation是名声，popular不说明盈利；举回头客等证据。 使用提示：逐步建立可靠口碑；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L37"
+    },
+    {
+      "id": "speaking-part2-l38",
+      "order": 38,
+      "cue": "与家人一起工作给了他强烈的归属感。",
+      "english": "Working with his family gives him a strong sense of belonging.",
+      "translation": "与家人一起工作给了他强烈的归属感。",
+      "keyPhrases": [
+        "give [person] a sense of belonging"
+      ],
+      "note": "不是“所有权”；不能仅因一家人必然断言感受。 使用提示：感到被接纳/属于某群体；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L38"
+    },
+    {
+      "id": "speaking-part2-l39",
+      "order": 39,
+      "cue": "在开办自己的面包店之前，她通过在面包店工作获得了实践经验。",
+      "english": "She gained practical experience by working in a bakery before opening her own.",
+      "translation": "在开办自己的面包店之前，她通过在面包店工作获得了实践经验。",
+      "keyPhrases": [
+        "gain experience in [field] by [doing]"
+      ],
+      "note": "experience此处通常不可数；an experience是一次经历。 使用提示：获得实际操作经验；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L39"
+    },
+    {
+      "id": "speaking-part2-l40",
+      "order": 40,
+      "cue": "艺术家将传统图案与现代材料相结合。",
+      "english": "The artist combines traditional patterns with modern materials.",
+      "translation": "艺术家将传统图案与现代材料相结合。",
+      "keyPhrases": [
+        "combine [A] with [B] to [effect]"
+      ],
+      "note": "光说different不证明creative，要说明组合怎样产生新效果。 使用提示：把两个元素结合；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L40"
+    },
+    {
+      "id": "speaking-part2-l41",
+      "order": 41,
+      "cue": "当我们都休息的时候，我们计划了一次短途旅行。",
+      "english": "When we all had some time off, we planned a short trip.",
+      "translation": "当我们都休息的时候，我们计划了一次短途旅行。",
+      "keyPhrases": [
+        "When [person] had some time off, [action]"
+      ],
+      "note": "不是take off time；不用编造具体日期撑背景。 使用提示：有一段不工作/不上课的时间；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L41"
+    },
+    {
+      "id": "speaking-part2-l42",
+      "order": 42,
+      "cue": "忙碌了一周后，我去散步放松一下。",
+      "english": "I went for a walk to unwind after a busy week.",
+      "translation": "忙碌了一周后，我去散步放松一下。",
+      "keyPhrases": [
+        "unwind after [event] / take a break from [noun/doing]"
+      ],
+      "note": "relaxed是当下放松，refreshed偏恢复精力，不是无差别同义。 使用提示：紧张后放松/暂时离开日常事务；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L42"
+    },
+    {
+      "id": "speaking-part2-l43",
+      "order": 43,
+      "cue": "老剧院保存完好，喜欢建筑的人值得一看。",
+      "english": "The old theatre is well preserved and worth seeing if you enjoy architecture.",
+      "translation": "老剧院保存完好，喜欢建筑的人值得一看。",
+      "keyPhrases": [
+        "a well-preserved [building] that is a must-see for [group]"
+      ],
+      "note": "must-see是个人推荐也可，不是考试必考；自然山脉一般不按旧建筑的“保存”说法。 使用提示：值得一看的景点/保存完好的物体；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L43"
+    },
+    {
+      "id": "speaking-part2-l44",
+      "order": 44,
+      "cue": "这是我第一次尝试滑雪，所以心里很紧张。",
+      "english": "It was the very first time I had tried skiing, so I felt nervous.",
+      "translation": "这是我第一次尝试滑雪，所以心里很紧张。",
+      "keyPhrases": [
+        "It was the first time I had [past participle]"
+      ],
+      "note": "原the first time when I tried不必加when；叙述主句过去，had tried体现截至当时。 使用提示：直到当时第一次经历；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L44"
+    },
+    {
+      "id": "speaking-part2-l45",
+      "order": 45,
+      "cue": "我们探索市场并尝试新零食度过了愉快的时光。",
+      "english": "We had a good time exploring the market and trying new snacks.",
+      "translation": "我们探索市场并尝试新零食度过了愉快的时光。",
+      "keyPhrases": [
+        "had a good time [doing]"
+      ],
+      "note": "不是have a good time to do；whale习语不用每次强插。 使用提示：做某事玩得开心/玩得非常尽兴（口语夸张）；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L45"
+    },
+    {
+      "id": "speaking-part2-l46",
+      "order": 46,
+      "cue": "当我拍照时，我的朋友注意到公共汽车要出发了。",
+      "english": "While I was taking a photo, my friend noticed that the bus was leaving.",
+      "translation": "当我拍照时，我的朋友注意到公共汽车要出发了。",
+      "keyPhrases": [
+        "While [subject] was [doing], [past action]"
+      ],
+      "note": "while背景持续，主事件过去式；不能两个动作都机械过去进行。 使用提示：进行中的背景被事件打断；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L46"
+    },
+    {
+      "id": "speaking-part2-l47",
+      "order": 47,
+      "cue": "后悔没有查看等待时间就加入了队列。",
+      "english": "I regretted joining the queue without checking the waiting time.",
+      "translation": "后悔没有查看等待时间就加入了队列。",
+      "keyPhrases": [
+        "I regretted [doing] because [reason]"
+      ],
+      "note": "不是felt regret joining；regret to inform是遗憾告知，意思不同。 使用提示：对已做的事后悔；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L47"
+    },
+    {
+      "id": "speaking-part2-l48",
+      "order": 48,
+      "cue": "等了近一个小时，终于轮到我们进去了。",
+      "english": "After nearly an hour, it was finally our turn to go in.",
+      "translation": "等了近一个小时，终于轮到我们进去了。",
+      "keyPhrases": [
+        "It was [possessive] turn to [do]"
+      ],
+      "note": "原one turn→one’s turn；有主语的完整句。 使用提示：轮到某人；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L48"
+    },
+    {
+      "id": "speaking-part2-l49",
+      "order": 49,
+      "cue": "当我们找到该文件的最新备份时，我松了口气。",
+      "english": "I felt relieved when we found a recent backup of the file.",
+      "translation": "当我们找到该文件的最新备份时，我松了口气。",
+      "keyPhrases": [
+        "I felt relieved when [result]"
+      ],
+      "note": "不等于普通relaxed；需要先有担心。 使用提示：担心解除后的放松/一阵释然；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L49"
+    },
+    {
+      "id": "speaking-part2-l50",
+      "order": 50,
+      "cue": "虽然等待令人沮丧，但这顿饭还是值得的。",
+      "english": "Although the wait was frustrating, the meal was worth it.",
+      "translation": "虽然等待令人沮丧，但这顿饭还是值得的。",
+      "keyPhrases": [
+        "Although [clause], [main clause]"
+      ],
+      "note": "不同时用although和but连接同一对分句；不为纯负面经历硬编正面。 使用提示：承认小缺点后保留总体判断；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L50"
+    },
+    {
+      "id": "speaking-part2-l51",
+      "order": 51,
+      "cue": "火车票卖完了，我们改用B计划，坐长途汽车。",
+      "english": "When the train tickets sold out, we switched to Plan B and took a coach.",
+      "translation": "火车票卖完了，我们改用B计划，坐长途汽车。",
+      "keyPhrases": [
+        "switch to [alternative] because [reason]"
+      ],
+      "note": "要说明原计划、新计划和原因；a plan已改与未来可能改不同。 使用提示：准备备用方案/转用备选方案；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L51"
+    },
+    {
+      "id": "speaking-part2-l52",
+      "order": 52,
+      "cue": "我们分工并设法在截止日期前完成工作。",
+      "english": "We divided up the work and managed to meet the deadline.",
+      "translation": "我们分工并设法在截止日期前完成工作。",
+      "keyPhrases": [
+        "divide up [tasks] so that [result]"
+      ],
+      "note": "divide and conquer不处处等于合作，分工可直接表达；达到截止时间≠碰面。 使用提示：按时完成/分配任务；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L52"
+    },
+    {
+      "id": "speaking-part2-l53",
+      "order": 53,
+      "cue": "程序崩溃，之后文件打不开。",
+      "english": "The program crashed, and the file wouldn’t open afterwards.",
+      "translation": "程序崩溃，之后文件打不开。",
+      "keyPhrases": [
+        "[system] crashed while [activity]"
+      ],
+      "note": "死机、崩溃、数据丢失是不同事实；不为丰富词汇全部声称发生。 使用提示：系统崩溃/文件损坏不可正常读取；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L53"
+    },
+    {
+      "id": "speaking-part2-l54",
+      "order": 54,
+      "cue": "我鼓励她先和她一起练习来进行演示。",
+      "english": "I encouraged her to give the presentation by practising with her first.",
+      "translation": "我鼓励她先和她一起练习来进行演示。",
+      "keyPhrases": [
+        "encourage [person] to [action] by [method]"
+      ],
+      "note": "要有起初不愿做的原因和后续反应；不是encourage sb doing。 使用提示：鼓励某人行动/尝试不熟悉且有挑战的事情；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L54"
+    },
+    {
+      "id": "speaking-part2-l55",
+      "order": 55,
+      "cue": "一个小时没有收到回复，我开始担心了。",
+      "english": "I received no reply for an hour, so I started to worry.",
+      "translation": "一个小时没有收到回复，我开始担心了。",
+      "keyPhrases": [
+        "I received no reply for [time]"
+      ],
+      "note": "无信号/没电不能证明已读；微信场景不能凭空补已读回执。 使用提示：前者已读却未回；后者只说没有答复",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L55"
+    },
+    {
+      "id": "speaking-part2-l56",
+      "order": 56,
+      "cue": "主要讲述年轻厨师回国拯救家庭餐厅的故事。",
+      "english": "It’s mainly about a young chef who returns home to save the family restaurant.",
+      "translation": "主要讲述年轻厨师回国拯救家庭餐厅的故事。",
+      "keyPhrases": [
+        "It’s mainly about [person] who [central action]"
+      ],
+      "note": "内容可用现在时，何时看用过去时；概述不等于逐幕复述。 使用提示：概述核心内容；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L56"
+    },
+    {
+      "id": "speaking-part2-l57",
+      "order": 57,
+      "cue": "我最喜欢的场景之一是最安静的角色终于开口说话。",
+      "english": "One of my favourite scenes is when the quietest character finally speaks up.",
+      "translation": "我最喜欢的场景之一是最安静的角色终于开口说话。",
+      "keyPhrases": [
+        "One of my favourite scenes is when [event]"
+      ],
+      "note": "one of后名词复数scenes；原is that改为when通常更自然。 使用提示：挑一个具体场景；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L57"
+    },
+    {
+      "id": "speaking-part2-l58",
+      "order": 58,
+      "cue": "他完全出乎意料的回答让我笑了。",
+      "english": "His completely unexpected reply cracked me up.",
+      "translation": "他完全出乎意料的回答让我笑了。",
+      "keyPhrases": [
+        "[scene/person] cracked me up"
+      ],
+      "note": "不是crack up me；说明笑点而非只替换funny。 使用提示：使我大笑（非正式口语）；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L58"
+    },
+    {
+      "id": "speaking-part2-l59",
+      "order": 59,
+      "cue": "未解答的问题让我着迷，直到最后一幕。",
+      "english": "The unanswered questions kept me hooked until the final scene.",
+      "translation": "未解答的问题让我着迷，直到最后一幕。",
+      "keyPhrases": [
+        "[feature] kept me hooked from [start] to [end]"
+      ],
+      "note": "解释悬念或叙事怎样吸引，不把所有喜欢都叫hooked。 使用提示：持续吸引注意；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L59"
+    },
+    {
+      "id": "speaking-part2-l60",
+      "order": 60,
+      "cue": "这部电影让我思考什么才是好朋友。",
+      "english": "The film gave me food for thought about what makes a good friend.",
+      "translation": "这部电影让我思考什么才是好朋友。",
+      "keyPhrases": [
+        "give [person] food for thought about [issue]"
+      ],
+      "note": "thought通常单数；不是已经掌握明确教训的必然同义。 使用提示：给人值得进一步思考的问题；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L60"
+    },
+    {
+      "id": "speaking-part2-l61",
+      "order": 61,
+      "cue": "配乐令人振奋，让结局充满希望。",
+      "english": "The soundtrack was uplifting, and it made the ending feel hopeful.",
+      "translation": "配乐令人振奋，让结局充满希望。",
+      "keyPhrases": [
+        "The soundtrack was [adjective], which [effect]"
+      ],
+      "note": "三词不是互换同义；soundtrack不是演员台词的总称。 使用提示：uplifting振奋、soothing舒缓、catchy容易记住；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L61"
+    },
+    {
+      "id": "speaking-part2-l62",
+      "order": 62,
+      "cue": "展览超出了我的预期，因为每个房间都有互动。",
+      "english": "The exhibition exceeded my expectations because every room had something interactive.",
+      "translation": "展览超出了我的预期，因为每个房间都有互动。",
+      "keyPhrases": [
+        "[experience] exceeded my expectations because [detail]"
+      ],
+      "note": "需要隐含或简述原预期；不是“满足预期”任何程度都exceed。 使用提示：实际比预期好；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L62"
+    },
+    {
+      "id": "speaking-part2-l63",
+      "order": 63,
+      "cue": "该广告传达了这样的信息：小善举很重要。",
+      "english": "The advert conveyed the message that small acts of kindness matter.",
+      "translation": "该广告传达了这样的信息：小善举很重要。",
+      "keyPhrases": [
+        "convey the message that [clause]"
+      ],
+      "note": "区分作品主旨与我的解读；不能每部作品都套learn a lesson。 使用提示：作品传达意思/促使我意识到；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L63"
+    },
+    {
+      "id": "speaking-part2-l64",
+      "order": 64,
+      "cue": "导游的热情给我留下了深刻的印象。",
+      "english": "The guide’s enthusiasm left a lasting impression on me.",
+      "translation": "导游的热情给我留下了深刻的印象。",
+      "keyPhrases": [
+        "leave a lasting impression on [person]"
+      ],
+      "note": "memorable and unforgettable基本重复；深刻不等于一定正面。 使用提示：留下持久印象；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L64"
+    },
+    {
+      "id": "speaking-part2-l65",
+      "order": 65,
+      "cue": "我很期待和朋友们讨论结局。",
+      "english": "I’m looking forward to discussing the ending with my friends.",
+      "translation": "我很期待和朋友们讨论结局。",
+      "keyPhrases": [
+        "I hope [clause] / look forward to [noun/doing]"
+      ],
+      "note": "to为介词，后接doing；“I look forward to it the next year”宜明确returning next year。 使用提示：hope希望、expect预期、look forward to期待；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L65"
+    },
+    {
+      "id": "speaking-part2-l66",
+      "order": 66,
+      "cue": "出于好奇，我看了第一集，很快就沉浸在故事中。",
+      "english": "Out of curiosity, I watched the first episode and soon lost myself in the story.",
+      "translation": "出于好奇，我看了第一集，很快就沉浸在故事中。",
+      "keyPhrases": [
+        "Out of curiosity, I [action]"
+      ],
+      "note": "myself随主语变化；原opened the screen改turned on the TV/opened my laptop，按设备事实选择。 使用提示：出于好奇/沉浸投入；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L66"
+    },
+    {
+      "id": "speaking-part2-l67",
+      "order": 67,
+      "cue": "在课堂示例中，演讲者记得沿着山丘延伸的街道。",
+      "english": "In the classroom example, the speaker remembers streets that follow the hills.",
+      "translation": "在课堂示例中，演讲者记得沿着山丘延伸的街道。",
+      "keyPhrases": [
+        "[city]—[feature]—[observed detail]"
+      ],
+      "note": "原“去年与家人两小时飞行”属于范例人物，不能转为用户经历；重庆也不能自动变成用户非家乡。 使用提示：课内重庆例子的称号、饮食、山城建筑事实组；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L67"
+    },
+    {
+      "id": "speaking-part2-l68",
+      "order": 68,
+      "cue": "例子中，店主精选新鲜食材，有助于吸引回头客。",
+      "english": "In the example, the owner selects fresh ingredients, which helps bring customers back.",
+      "translation": "例子中，店主精选新鲜食材，有助于吸引回头客。",
+      "keyPhrases": [
+        "[person] [specific action], so [customer outcome]"
+      ],
+      "note": "不能把材料里的叔叔当用户叔叔；因果需有观察依据，口碑不证明所有财务指标。 使用提示：课内叔叔餐馆如何通过日常经营获得回头客；",
+      "sourceRef": "ZZNing口语资料 · part2-language.md · L68"
+    }
+  ]
+}

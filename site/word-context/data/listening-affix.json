@@ -1,0 +1,2142 @@
+{
+  "schemaVersion": 1,
+  "title": "答案词构词与拼写频率表",
+  "sourceEntryCount": 657,
+  "distinctHeadwords": 617,
+  "annotatedHeadwords": 92,
+  "groups": [
+    {
+      "id": "affix-7",
+      "label": "-tion / -ation",
+      "kind": "拼写结尾组",
+      "meaning": "常见动作或过程名词",
+      "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。",
+      "wordCount": 21,
+      "sourceEntryCount": 23,
+      "transcriptCount": 464,
+      "examples": [
+        {
+          "word": "action",
+          "base": "act",
+          "wordIds": [
+            "listen-121a2d986310a4da"
+          ],
+          "transcriptCount": 21,
+          "recordingCount": 12,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/action"
+        },
+        {
+          "word": "migration",
+          "base": "migrate",
+          "wordIds": [
+            "listen-1671eb22f28dd924"
+          ],
+          "transcriptCount": 23,
+          "recordingCount": 16,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/migration"
+        },
+        {
+          "word": "location",
+          "base": "locate",
+          "wordIds": [
+            "listen-ae8d4c13e5816b8d"
+          ],
+          "transcriptCount": 35,
+          "recordingCount": 31,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/location"
+        },
+        {
+          "word": "communication",
+          "base": "communicate",
+          "wordIds": [
+            "listen-5b8b63f1cc6b66c6"
+          ],
+          "transcriptCount": 26,
+          "recordingCount": 22,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/communication"
+        },
+        {
+          "word": "information",
+          "base": "inform",
+          "wordIds": [
+            "listen-7903e967fb38308e"
+          ],
+          "transcriptCount": 225,
+          "recordingCount": 123,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/information"
+        },
+        {
+          "word": "observation",
+          "base": "observe",
+          "wordIds": [
+            "listen-4b3708a03aaeea4e"
+          ],
+          "transcriptCount": 9,
+          "recordingCount": 8,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/observation"
+        },
+        {
+          "word": "cooperation",
+          "base": "cooperate",
+          "wordIds": [
+            "listen-d66934223d349c3b",
+            "listen-f39240b2decdee43"
+          ],
+          "transcriptCount": 9,
+          "recordingCount": 7,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/cooperation"
+        },
+        {
+          "word": "transportation",
+          "base": "transport",
+          "wordIds": [
+            "listen-3010dc21d9a754f7"
+          ],
+          "transcriptCount": 10,
+          "recordingCount": 9,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/transportation"
+        },
+        {
+          "word": "relaxation",
+          "base": "relax",
+          "wordIds": [
+            "listen-ba06ea2450df7415"
+          ],
+          "transcriptCount": 4,
+          "recordingCount": 4,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/relaxation"
+        },
+        {
+          "word": "evaporation",
+          "base": "evaporate",
+          "wordIds": [
+            "listen-45a53c331873254c",
+            "listen-ee64c8dea424ccf1"
+          ],
+          "transcriptCount": 1,
+          "recordingCount": 1,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/evaporation"
+        },
+        {
+          "word": "regulation",
+          "base": "regulate",
+          "wordIds": [
+            "listen-4527decaa7dce880"
+          ],
+          "transcriptCount": 4,
+          "recordingCount": 3,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/regulation"
+        },
+        {
+          "word": "education",
+          "base": "educate",
+          "wordIds": [
+            "listen-803fcb7a2e980503"
+          ],
+          "transcriptCount": 30,
+          "recordingCount": 17,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/education"
+        },
+        {
+          "word": "protection",
+          "base": "protect",
+          "wordIds": [
+            "listen-c14c51a19d7fbbbd"
+          ],
+          "transcriptCount": 23,
+          "recordingCount": 19,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/protection"
+        },
+        {
+          "word": "distribution",
+          "base": "distribute",
+          "wordIds": [
+            "listen-a76d7649e3a0d765"
+          ],
+          "transcriptCount": 12,
+          "recordingCount": 8,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/distribution"
+        },
+        {
+          "word": "circulation",
+          "base": "circulate",
+          "wordIds": [
+            "listen-a6faeef10f02b703"
+          ],
+          "transcriptCount": 2,
+          "recordingCount": 2,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/circulation"
+        },
+        {
+          "word": "variation",
+          "base": "vary",
+          "wordIds": [
+            "listen-3f929a60bc1612cb"
+          ],
+          "transcriptCount": 6,
+          "recordingCount": 4,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/variation"
+        },
+        {
+          "word": "irrigation",
+          "base": "irrigate",
+          "wordIds": [
+            "listen-e7aaf1572a6d820f"
+          ],
+          "transcriptCount": 7,
+          "recordingCount": 5,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/irrigation"
+        },
+        {
+          "word": "medication",
+          "base": "medicate",
+          "wordIds": [
+            "listen-f4affa50254c51fe"
+          ],
+          "transcriptCount": 2,
+          "recordingCount": 2,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/medication"
+        },
+        {
+          "word": "reproduction",
+          "base": "reproduce",
+          "wordIds": [
+            "listen-ab3bf4c238db1efe"
+          ],
+          "transcriptCount": 2,
+          "recordingCount": 2,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/reproduction"
+        },
+        {
+          "word": "identification",
+          "base": "identify",
+          "wordIds": [
+            "listen-55d2c0e6526154ba"
+          ],
+          "transcriptCount": 9,
+          "recordingCount": 7,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/identification"
+        },
+        {
+          "word": "classification",
+          "base": "classify",
+          "wordIds": [
+            "listen-385a3d0db4197b96"
+          ],
+          "transcriptCount": 4,
+          "recordingCount": 2,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/classification"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-0",
+      "label": "-ing",
+      "kind": "词缀",
+      "meaning": "动作或活动",
+      "rule": "先保留词基；遇到下面列出的词，留意去 e 或双写。",
+      "wordCount": 12,
+      "sourceEntryCount": 13,
+      "transcriptCount": 424,
+      "examples": [
+        {
+          "word": "parking",
+          "base": "park",
+          "wordIds": [
+            "listen-afc8c3770572aeee"
+          ],
+          "transcriptCount": 18,
+          "recordingCount": 15,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/parking"
+        },
+        {
+          "word": "painting",
+          "base": "paint",
+          "wordIds": [
+            "listen-0213029a7df456d2"
+          ],
+          "transcriptCount": 28,
+          "recordingCount": 13,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/painting"
+        },
+        {
+          "word": "training",
+          "base": "train",
+          "wordIds": [
+            "listen-872203682b50478c"
+          ],
+          "transcriptCount": 51,
+          "recordingCount": 31,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/training"
+        },
+        {
+          "word": "farming",
+          "base": "farm",
+          "wordIds": [
+            "listen-b49af9c02b4d6e4e"
+          ],
+          "transcriptCount": 52,
+          "recordingCount": 17,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/farming"
+        },
+        {
+          "word": "sailing",
+          "base": "sail",
+          "wordIds": [
+            "listen-88a733571c1a907b"
+          ],
+          "transcriptCount": 5,
+          "recordingCount": 5,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/sailing"
+        },
+        {
+          "word": "lighting",
+          "base": "light",
+          "wordIds": [
+            "listen-e5d3acc10479806c"
+          ],
+          "transcriptCount": 6,
+          "recordingCount": 6,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/lighting"
+        },
+        {
+          "word": "recording",
+          "base": "record",
+          "wordIds": [
+            "listen-fb41a158eb9471b6"
+          ],
+          "transcriptCount": 25,
+          "recordingCount": 13,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/recording"
+        },
+        {
+          "word": "learning",
+          "base": "learn",
+          "wordIds": [
+            "listen-e7db62e2543dce9e"
+          ],
+          "transcriptCount": 56,
+          "recordingCount": 29,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/learning"
+        },
+        {
+          "word": "hearing",
+          "base": "hear",
+          "wordIds": [
+            "listen-1c1060540250b7b2"
+          ],
+          "transcriptCount": 4,
+          "recordingCount": 4,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/hearing"
+        },
+        {
+          "word": "building",
+          "base": "build",
+          "wordIds": [
+            "listen-ffb7b7eb614d0dee"
+          ],
+          "transcriptCount": 160,
+          "recordingCount": 68,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/building"
+        },
+        {
+          "word": "meaning",
+          "base": "mean",
+          "wordIds": [
+            "listen-803798714b2805e5",
+            "listen-e922f1f54a7937e5"
+          ],
+          "transcriptCount": 16,
+          "recordingCount": 13,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/meaning"
+        },
+        {
+          "word": "warning",
+          "base": "warn",
+          "wordIds": [
+            "listen-bacc81b78af941b2"
+          ],
+          "transcriptCount": 3,
+          "recordingCount": 3,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/warning"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-4",
+      "label": "-er",
+      "kind": "词缀",
+      "meaning": "做事的人或工具",
+      "rule": "词基后加 er；词基末尾已有 e 时只加 r。",
+      "wordCount": 8,
+      "sourceEntryCount": 8,
+      "transcriptCount": 104,
+      "examples": [
+        {
+          "word": "leader",
+          "base": "lead",
+          "wordIds": [
+            "listen-40e58bb740e9f043"
+          ],
+          "transcriptCount": 11,
+          "recordingCount": 6,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/leader"
+        },
+        {
+          "word": "waiter",
+          "base": "wait",
+          "wordIds": [
+            "listen-4044896f092adb5f"
+          ],
+          "transcriptCount": 4,
+          "recordingCount": 4,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/waiter"
+        },
+        {
+          "word": "driver",
+          "base": "drive",
+          "wordIds": [
+            "listen-de29abf9ea1f503b"
+          ],
+          "transcriptCount": 9,
+          "recordingCount": 5,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/driver"
+        },
+        {
+          "word": "explorer",
+          "base": "explore",
+          "wordIds": [
+            "listen-bb1018e9c0d0b8a7"
+          ],
+          "transcriptCount": 5,
+          "recordingCount": 3,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/explorer"
+        },
+        {
+          "word": "manager",
+          "base": "manage",
+          "wordIds": [
+            "listen-7d3f79349b951c03"
+          ],
+          "transcriptCount": 54,
+          "recordingCount": 43,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/manager"
+        },
+        {
+          "word": "container",
+          "base": "contain",
+          "wordIds": [
+            "listen-06329cdd1aab053f"
+          ],
+          "transcriptCount": 13,
+          "recordingCount": 8,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/container"
+        },
+        {
+          "word": "locker",
+          "base": "lock",
+          "wordIds": [
+            "listen-47a4f1526a9680d3"
+          ],
+          "transcriptCount": 4,
+          "recordingCount": 4,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/locker"
+        },
+        {
+          "word": "fertilizer",
+          "base": "fertilize",
+          "wordIds": [
+            "listen-3039387fcaab5d3a"
+          ],
+          "transcriptCount": 4,
+          "recordingCount": 4,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/fertilizer"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-1",
+      "label": "-ing · 去 e",
+      "kind": "拼写变化",
+      "meaning": "词尾不发音的 e",
+      "rule": "这组先去掉末尾 e，再加 ing。",
+      "wordCount": 7,
+      "sourceEntryCount": 7,
+      "transcriptCount": 72,
+      "examples": [
+        {
+          "word": "diving",
+          "base": "dive",
+          "wordIds": [
+            "listen-b60dcd11d541cf26"
+          ],
+          "transcriptCount": 5,
+          "recordingCount": 5,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/diving"
+        },
+        {
+          "word": "driving",
+          "base": "drive",
+          "wordIds": [
+            "listen-e6bde3c1dbbcbfca"
+          ],
+          "transcriptCount": 15,
+          "recordingCount": 11,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/driving"
+        },
+        {
+          "word": "breathing",
+          "base": "breathe",
+          "wordIds": [
+            "listen-de814f91c61980b1"
+          ],
+          "transcriptCount": 6,
+          "recordingCount": 6,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/breathing"
+        },
+        {
+          "word": "sloping",
+          "base": "slope",
+          "wordIds": [
+            "listen-3bed9fc9b010c5a1"
+          ],
+          "transcriptCount": 1,
+          "recordingCount": 1,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/sloping"
+        },
+        {
+          "word": "advertising",
+          "base": "advertise",
+          "wordIds": [
+            "listen-166121d31c0b5c6f"
+          ],
+          "transcriptCount": 18,
+          "recordingCount": 9,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/advertising"
+        },
+        {
+          "word": "packaging",
+          "base": "package",
+          "wordIds": [
+            "listen-96e520f4ba3e9221"
+          ],
+          "transcriptCount": 10,
+          "recordingCount": 7,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/packaging"
+        },
+        {
+          "word": "clothing",
+          "base": "clothe",
+          "wordIds": [
+            "listen-2aa76d8943e7fd8a"
+          ],
+          "transcriptCount": 17,
+          "recordingCount": 14,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/clothing"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-3",
+      "label": "-ment",
+      "kind": "词缀",
+      "meaning": "行为、结果或状态",
+      "rule": "词基后加 ment；movement、excitement 保留 e；equipment 保留一个 p。",
+      "wordCount": 6,
+      "sourceEntryCount": 7,
+      "transcriptCount": 226,
+      "examples": [
+        {
+          "word": "movement",
+          "base": "move",
+          "wordIds": [
+            "listen-027fd2168bedbf98"
+          ],
+          "transcriptCount": 26,
+          "recordingCount": 17,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/movement"
+        },
+        {
+          "word": "equipment",
+          "base": "equip",
+          "wordIds": [
+            "listen-96ca97d40ae2ba40"
+          ],
+          "transcriptCount": 59,
+          "recordingCount": 41,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/equipment"
+        },
+        {
+          "word": "excitement",
+          "base": "excite",
+          "wordIds": [
+            "listen-4115f01f8355f053"
+          ],
+          "transcriptCount": 3,
+          "recordingCount": 3,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/excitement"
+        },
+        {
+          "word": "entertainment",
+          "base": "entertain",
+          "wordIds": [
+            "listen-d107b0a8eac8ff93"
+          ],
+          "transcriptCount": 16,
+          "recordingCount": 14,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/entertainment"
+        },
+        {
+          "word": "government",
+          "base": "govern",
+          "wordIds": [
+            "listen-c17ca2a9668a9260",
+            "listen-eab86b48d4f519e6"
+          ],
+          "transcriptCount": 44,
+          "recordingCount": 34,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/government"
+        },
+        {
+          "word": "environment",
+          "base": "environ",
+          "wordIds": [
+            "listen-958108adc86f4e78"
+          ],
+          "transcriptCount": 78,
+          "recordingCount": 60,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/environment"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-14",
+      "label": "-al",
+      "kind": "词缀",
+      "meaning": "与词基有关",
+      "rule": "person、tradition、emotion 后加 al；nature、culture 先去 e 再加 al。",
+      "wordCount": 5,
+      "sourceEntryCount": 5,
+      "transcriptCount": 233,
+      "examples": [
+        {
+          "word": "personal",
+          "base": "person",
+          "wordIds": [
+            "listen-8ac60d2607415b5a"
+          ],
+          "transcriptCount": 53,
+          "recordingCount": 41,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/personal"
+        },
+        {
+          "word": "natural",
+          "base": "nature",
+          "wordIds": [
+            "listen-3e9bfd7e73806e67"
+          ],
+          "transcriptCount": 90,
+          "recordingCount": 50,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/natural"
+        },
+        {
+          "word": "cultural",
+          "base": "culture",
+          "wordIds": [
+            "listen-995fc526c7f07177"
+          ],
+          "transcriptCount": 18,
+          "recordingCount": 15,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/cultural"
+        },
+        {
+          "word": "traditional",
+          "base": "tradition",
+          "wordIds": [
+            "listen-91a87e3e74b5c290"
+          ],
+          "transcriptCount": 59,
+          "recordingCount": 43,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/traditional"
+        },
+        {
+          "word": "emotional",
+          "base": "emotion",
+          "wordIds": [
+            "listen-86b4806952a6efa0"
+          ],
+          "transcriptCount": 13,
+          "recordingCount": 6,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/emotional"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-10",
+      "label": "-ity",
+      "kind": "词缀",
+      "meaning": "性质或状态",
+      "rule": "moral + ity；creative、fertile、secure 先去 e，再加 ity。",
+      "wordCount": 4,
+      "sourceEntryCount": 4,
+      "transcriptCount": 23,
+      "examples": [
+        {
+          "word": "morality",
+          "base": "moral",
+          "wordIds": [
+            "listen-576840535be15f4d"
+          ],
+          "transcriptCount": 1,
+          "recordingCount": 1,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/morality"
+        },
+        {
+          "word": "creativity",
+          "base": "creative",
+          "wordIds": [
+            "listen-64077664dc4d181a"
+          ],
+          "transcriptCount": 10,
+          "recordingCount": 6,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/creativity"
+        },
+        {
+          "word": "fertility",
+          "base": "fertile",
+          "wordIds": [
+            "listen-28e1480e3ff99792"
+          ],
+          "transcriptCount": 2,
+          "recordingCount": 2,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/fertility"
+        },
+        {
+          "word": "security",
+          "base": "secure",
+          "wordIds": [
+            "listen-2619bb57b189ed16"
+          ],
+          "transcriptCount": 10,
+          "recordingCount": 10,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/security"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-2",
+      "label": "-ing · 双写",
+      "kind": "拼写变化",
+      "meaning": "短元音后的末尾辅音",
+      "rule": "这组先双写最后一个辅音，再加 ing。",
+      "wordCount": 3,
+      "sourceEntryCount": 3,
+      "transcriptCount": 64,
+      "examples": [
+        {
+          "word": "swimming",
+          "base": "swim",
+          "wordIds": [
+            "listen-3a89472f2c83a8ce"
+          ],
+          "transcriptCount": 47,
+          "recordingCount": 27,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/swimming"
+        },
+        {
+          "word": "shipping",
+          "base": "ship",
+          "wordIds": [
+            "listen-23783d97d9a4ab57"
+          ],
+          "transcriptCount": 8,
+          "recordingCount": 6,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/shipping"
+        },
+        {
+          "word": "wedding",
+          "base": "wed",
+          "wordIds": [
+            "listen-e51f8507d4b6880c"
+          ],
+          "transcriptCount": 9,
+          "recordingCount": 6,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/wedding"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-13",
+      "label": "-able",
+      "kind": "词缀",
+      "meaning": "能够、可被",
+      "rule": "sustain + able；rely → reliable 先把 y 改为 i。",
+      "wordCount": 3,
+      "sourceEntryCount": 3,
+      "transcriptCount": 40,
+      "examples": [
+        {
+          "word": "sustainable",
+          "base": "sustain",
+          "wordIds": [
+            "listen-3f4c052701433c3b"
+          ],
+          "transcriptCount": 22,
+          "recordingCount": 14,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/sustainable"
+        },
+        {
+          "word": "reliable",
+          "base": "rely",
+          "wordIds": [
+            "listen-7d18a0da46c51f12"
+          ],
+          "transcriptCount": 18,
+          "recordingCount": 17,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/reliable"
+        },
+        {
+          "word": "accountable",
+          "base": "account",
+          "wordIds": [
+            "listen-0f1f18e248ef734d"
+          ],
+          "transcriptCount": 0,
+          "recordingCount": 0,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/accountable"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-15",
+      "label": "-y",
+      "kind": "词缀",
+      "meaning": "具有某种性质",
+      "rule": "health + y；hunger → hungry 去掉 e；shine → shiny 去掉 e。",
+      "wordCount": 3,
+      "sourceEntryCount": 3,
+      "transcriptCount": 25,
+      "examples": [
+        {
+          "word": "healthy",
+          "base": "health",
+          "wordIds": [
+            "listen-0fe34007f050db53"
+          ],
+          "transcriptCount": 19,
+          "recordingCount": 17,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/healthy"
+        },
+        {
+          "word": "hungry",
+          "base": "hunger",
+          "wordIds": [
+            "listen-5a35d859beb8013e"
+          ],
+          "transcriptCount": 5,
+          "recordingCount": 5,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/hungry"
+        },
+        {
+          "word": "shiny",
+          "base": "shine",
+          "wordIds": [
+            "listen-d4f4882cb23571b8"
+          ],
+          "transcriptCount": 1,
+          "recordingCount": 1,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/shiny"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-11",
+      "label": "-ty",
+      "kind": "词缀",
+      "meaning": "性质或状态",
+      "rule": "safe + ty；royal + ty。",
+      "wordCount": 2,
+      "sourceEntryCount": 2,
+      "transcriptCount": 50,
+      "examples": [
+        {
+          "word": "safety",
+          "base": "safe",
+          "wordIds": [
+            "listen-4ac3ee5f8f0f1b8f"
+          ],
+          "transcriptCount": 49,
+          "recordingCount": 38,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/safety"
+        },
+        {
+          "word": "royalty",
+          "base": "royal",
+          "wordIds": [
+            "listen-5fed054900a818ce"
+          ],
+          "transcriptCount": 1,
+          "recordingCount": 1,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/royalty"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-18",
+      "label": "-ism",
+      "kind": "词缀",
+      "meaning": "体系、行为或现象",
+      "rule": "symbol + ism；tour + ism。",
+      "wordCount": 2,
+      "sourceEntryCount": 2,
+      "transcriptCount": 14,
+      "examples": [
+        {
+          "word": "symbolism",
+          "base": "symbol",
+          "wordIds": [
+            "listen-81aa8adba1e70f11"
+          ],
+          "transcriptCount": 0,
+          "recordingCount": 0,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/symbolism"
+        },
+        {
+          "word": "tourism",
+          "base": "tour",
+          "wordIds": [
+            "listen-980fb91fe147316e"
+          ],
+          "transcriptCount": 14,
+          "recordingCount": 12,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/tourism"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-6",
+      "label": "-ist",
+      "kind": "词缀",
+      "meaning": "从业者或相关人员",
+      "rule": "journal + ist；reception + ist。先记清词基。",
+      "wordCount": 2,
+      "sourceEntryCount": 2,
+      "transcriptCount": 8,
+      "examples": [
+        {
+          "word": "journalist",
+          "base": "journal",
+          "wordIds": [
+            "listen-294d782165156979"
+          ],
+          "transcriptCount": 1,
+          "recordingCount": 1,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/journalist"
+        },
+        {
+          "word": "receptionist",
+          "base": "reception",
+          "wordIds": [
+            "listen-04eb5a8187cb9a09"
+          ],
+          "transcriptCount": 7,
+          "recordingCount": 6,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/receptionist"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-24",
+      "label": "micro-",
+      "kind": "构词成分",
+      "meaning": "微小",
+      "rule": "microphone 与 microscope 共用 micro-；分别记 phone 和 scope。",
+      "wordCount": 2,
+      "sourceEntryCount": 2,
+      "transcriptCount": 1,
+      "examples": [
+        {
+          "word": "microphone",
+          "base": "micro+phone",
+          "wordIds": [
+            "listen-710e780fc3c0777b"
+          ],
+          "transcriptCount": 0,
+          "recordingCount": 0,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/microphone"
+        },
+        {
+          "word": "microscope",
+          "base": "micro+scope",
+          "wordIds": [
+            "listen-58377c661bcf2565"
+          ],
+          "transcriptCount": 1,
+          "recordingCount": 1,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/microscope"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-21",
+      "label": "un-",
+      "kind": "前缀",
+      "meaning": "否定或相反",
+      "rule": "un 与后面的词连写。",
+      "wordCount": 2,
+      "sourceEntryCount": 2,
+      "transcriptCount": 0,
+      "examples": [
+        {
+          "word": "unsocial",
+          "base": "social",
+          "wordIds": [
+            "listen-5fd6bc87067f1620"
+          ],
+          "transcriptCount": 0,
+          "recordingCount": 0,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/unsocial"
+        },
+        {
+          "word": "unexplained",
+          "base": "explained",
+          "wordIds": [
+            "listen-ffb3044660d94681"
+          ],
+          "transcriptCount": 0,
+          "recordingCount": 0,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/unexplained"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-16",
+      "label": "-ance",
+      "kind": "词缀",
+      "meaning": "状态或表现",
+      "rule": "perform + ance。",
+      "wordCount": 1,
+      "sourceEntryCount": 1,
+      "transcriptCount": 20,
+      "examples": [
+        {
+          "word": "performance",
+          "base": "perform",
+          "wordIds": [
+            "listen-4db400e432906c0e"
+          ],
+          "transcriptCount": 20,
+          "recordingCount": 15,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/performance"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-20",
+      "label": "-ship",
+      "kind": "词缀",
+      "meaning": "关系或身份",
+      "rule": "relation + ship。",
+      "wordCount": 1,
+      "sourceEntryCount": 1,
+      "transcriptCount": 19,
+      "examples": [
+        {
+          "word": "relationship",
+          "base": "relation",
+          "wordIds": [
+            "listen-50aef502df79d1ba"
+          ],
+          "transcriptCount": 19,
+          "recordingCount": 13,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/relationship"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-17",
+      "label": "-ence",
+      "kind": "拼写结尾组",
+      "meaning": "性质或状态",
+      "rule": "confident → confidence：末尾 ent 改为 ence。",
+      "wordCount": 1,
+      "sourceEntryCount": 1,
+      "transcriptCount": 12,
+      "examples": [
+        {
+          "word": "confidence",
+          "base": "confident",
+          "wordIds": [
+            "listen-e5cccfce491ef5cb"
+          ],
+          "transcriptCount": 12,
+          "recordingCount": 11,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/confidence"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-5",
+      "label": "-or",
+      "kind": "词缀",
+      "meaning": "执行动作的人",
+      "rule": "记住这组结尾是 or。",
+      "wordCount": 1,
+      "sourceEntryCount": 1,
+      "transcriptCount": 12,
+      "examples": [
+        {
+          "word": "director",
+          "base": "direct",
+          "wordIds": [
+            "listen-2561dce4e9470895"
+          ],
+          "transcriptCount": 12,
+          "recordingCount": 9,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/director"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-12",
+      "label": "-ness",
+      "kind": "词缀",
+      "meaning": "性质或状态",
+      "rule": "aware + ness，保留末尾 e。",
+      "wordCount": 1,
+      "sourceEntryCount": 1,
+      "transcriptCount": 8,
+      "examples": [
+        {
+          "word": "awareness",
+          "base": "aware",
+          "wordIds": [
+            "listen-ca0bfbfac52f9e1f"
+          ],
+          "transcriptCount": 8,
+          "recordingCount": 7,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/awareness"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-25",
+      "label": "photo-",
+      "kind": "构词成分",
+      "meaning": "光、摄影",
+      "rule": "photograph 按 photo + graph 记；ph 是需要保留的拼写组合。",
+      "wordCount": 1,
+      "sourceEntryCount": 1,
+      "transcriptCount": 7,
+      "examples": [
+        {
+          "word": "photograph",
+          "base": "photo+graph",
+          "wordIds": [
+            "listen-55458c6ddd1e172c"
+          ],
+          "transcriptCount": 7,
+          "recordingCount": 6,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/photograph"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-19",
+      "label": "-hood",
+      "kind": "词缀",
+      "meaning": "阶段或状态",
+      "rule": "child + hood。",
+      "wordCount": 1,
+      "sourceEntryCount": 1,
+      "transcriptCount": 2,
+      "examples": [
+        {
+          "word": "childhood",
+          "base": "child",
+          "wordIds": [
+            "listen-08380ea45d6176b7"
+          ],
+          "transcriptCount": 2,
+          "recordingCount": 2,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/childhood"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-8",
+      "label": "-sion",
+      "kind": "拼写结尾组",
+      "meaning": "动作或状态名词",
+      "rule": "confuse → confusion：末尾 use 改写为 usion，保留一个 s。",
+      "wordCount": 1,
+      "sourceEntryCount": 1,
+      "transcriptCount": 2,
+      "examples": [
+        {
+          "word": "confusion",
+          "base": "confuse",
+          "wordIds": [
+            "listen-5b9d6f920846053d"
+          ],
+          "transcriptCount": 2,
+          "recordingCount": 2,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/confusion"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-23",
+      "label": "re-",
+      "kind": "前缀",
+      "meaning": "再次",
+      "rule": "re + production，表示再次产生。",
+      "wordCount": 1,
+      "sourceEntryCount": 1,
+      "transcriptCount": 2,
+      "examples": [
+        {
+          "word": "reproduction",
+          "base": "production",
+          "wordIds": [
+            "listen-ab3bf4c238db1efe"
+          ],
+          "transcriptCount": 2,
+          "recordingCount": 2,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/reproduction"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-9",
+      "label": "-ssion",
+      "kind": "拼写结尾组",
+      "meaning": "动作或状态名词",
+      "rule": "depress + ion：原词的双 s 保留。",
+      "wordCount": 1,
+      "sourceEntryCount": 1,
+      "transcriptCount": 1,
+      "examples": [
+        {
+          "word": "depression",
+          "base": "depress",
+          "wordIds": [
+            "listen-88b8463bf8afc940"
+          ],
+          "transcriptCount": 1,
+          "recordingCount": 1,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/depression"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    },
+    {
+      "id": "affix-22",
+      "label": "in-",
+      "kind": "前缀",
+      "meaning": "否定",
+      "rule": "in + correct，保留 correct 中的双 r。",
+      "wordCount": 1,
+      "sourceEntryCount": 1,
+      "transcriptCount": 1,
+      "examples": [
+        {
+          "word": "incorrect",
+          "base": "correct",
+          "wordIds": [
+            "listen-f2a17103a0608631"
+          ],
+          "transcriptCount": 1,
+          "recordingCount": 1,
+          "dictionaryUrl": "https://dictionary.cambridge.org/dictionary/english/incorrect"
+        }
+      ],
+      "sources": [
+        "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+        "https://dictionary.cambridge.org/grammar/british-grammar/suffixes"
+      ]
+    }
+  ],
+  "annotations": {
+    "listen-afc8c3770572aeee": [
+      {
+        "label": "-ing",
+        "base": "park",
+        "word": "parking",
+        "rule": "先保留词基；遇到下面列出的词，留意去 e 或双写。"
+      }
+    ],
+    "listen-0213029a7df456d2": [
+      {
+        "label": "-ing",
+        "base": "paint",
+        "word": "painting",
+        "rule": "先保留词基；遇到下面列出的词，留意去 e 或双写。"
+      }
+    ],
+    "listen-872203682b50478c": [
+      {
+        "label": "-ing",
+        "base": "train",
+        "word": "training",
+        "rule": "先保留词基；遇到下面列出的词，留意去 e 或双写。"
+      }
+    ],
+    "listen-b49af9c02b4d6e4e": [
+      {
+        "label": "-ing",
+        "base": "farm",
+        "word": "farming",
+        "rule": "先保留词基；遇到下面列出的词，留意去 e 或双写。"
+      }
+    ],
+    "listen-88a733571c1a907b": [
+      {
+        "label": "-ing",
+        "base": "sail",
+        "word": "sailing",
+        "rule": "先保留词基；遇到下面列出的词，留意去 e 或双写。"
+      }
+    ],
+    "listen-e5d3acc10479806c": [
+      {
+        "label": "-ing",
+        "base": "light",
+        "word": "lighting",
+        "rule": "先保留词基；遇到下面列出的词，留意去 e 或双写。"
+      }
+    ],
+    "listen-fb41a158eb9471b6": [
+      {
+        "label": "-ing",
+        "base": "record",
+        "word": "recording",
+        "rule": "先保留词基；遇到下面列出的词，留意去 e 或双写。"
+      }
+    ],
+    "listen-e7db62e2543dce9e": [
+      {
+        "label": "-ing",
+        "base": "learn",
+        "word": "learning",
+        "rule": "先保留词基；遇到下面列出的词，留意去 e 或双写。"
+      }
+    ],
+    "listen-1c1060540250b7b2": [
+      {
+        "label": "-ing",
+        "base": "hear",
+        "word": "hearing",
+        "rule": "先保留词基；遇到下面列出的词，留意去 e 或双写。"
+      }
+    ],
+    "listen-ffb7b7eb614d0dee": [
+      {
+        "label": "-ing",
+        "base": "build",
+        "word": "building",
+        "rule": "先保留词基；遇到下面列出的词，留意去 e 或双写。"
+      }
+    ],
+    "listen-803798714b2805e5": [
+      {
+        "label": "-ing",
+        "base": "mean",
+        "word": "meaning",
+        "rule": "先保留词基；遇到下面列出的词，留意去 e 或双写。"
+      }
+    ],
+    "listen-e922f1f54a7937e5": [
+      {
+        "label": "-ing",
+        "base": "mean",
+        "word": "meaning",
+        "rule": "先保留词基；遇到下面列出的词，留意去 e 或双写。"
+      }
+    ],
+    "listen-bacc81b78af941b2": [
+      {
+        "label": "-ing",
+        "base": "warn",
+        "word": "warning",
+        "rule": "先保留词基；遇到下面列出的词，留意去 e 或双写。"
+      }
+    ],
+    "listen-b60dcd11d541cf26": [
+      {
+        "label": "-ing · 去 e",
+        "base": "dive",
+        "word": "diving",
+        "rule": "这组先去掉末尾 e，再加 ing。"
+      }
+    ],
+    "listen-e6bde3c1dbbcbfca": [
+      {
+        "label": "-ing · 去 e",
+        "base": "drive",
+        "word": "driving",
+        "rule": "这组先去掉末尾 e，再加 ing。"
+      }
+    ],
+    "listen-de814f91c61980b1": [
+      {
+        "label": "-ing · 去 e",
+        "base": "breathe",
+        "word": "breathing",
+        "rule": "这组先去掉末尾 e，再加 ing。"
+      }
+    ],
+    "listen-3bed9fc9b010c5a1": [
+      {
+        "label": "-ing · 去 e",
+        "base": "slope",
+        "word": "sloping",
+        "rule": "这组先去掉末尾 e，再加 ing。"
+      }
+    ],
+    "listen-166121d31c0b5c6f": [
+      {
+        "label": "-ing · 去 e",
+        "base": "advertise",
+        "word": "advertising",
+        "rule": "这组先去掉末尾 e，再加 ing。"
+      }
+    ],
+    "listen-96e520f4ba3e9221": [
+      {
+        "label": "-ing · 去 e",
+        "base": "package",
+        "word": "packaging",
+        "rule": "这组先去掉末尾 e，再加 ing。"
+      }
+    ],
+    "listen-2aa76d8943e7fd8a": [
+      {
+        "label": "-ing · 去 e",
+        "base": "clothe",
+        "word": "clothing",
+        "rule": "这组先去掉末尾 e，再加 ing。"
+      }
+    ],
+    "listen-3a89472f2c83a8ce": [
+      {
+        "label": "-ing · 双写",
+        "base": "swim",
+        "word": "swimming",
+        "rule": "这组先双写最后一个辅音，再加 ing。"
+      }
+    ],
+    "listen-23783d97d9a4ab57": [
+      {
+        "label": "-ing · 双写",
+        "base": "ship",
+        "word": "shipping",
+        "rule": "这组先双写最后一个辅音，再加 ing。"
+      }
+    ],
+    "listen-e51f8507d4b6880c": [
+      {
+        "label": "-ing · 双写",
+        "base": "wed",
+        "word": "wedding",
+        "rule": "这组先双写最后一个辅音，再加 ing。"
+      }
+    ],
+    "listen-027fd2168bedbf98": [
+      {
+        "label": "-ment",
+        "base": "move",
+        "word": "movement",
+        "rule": "词基后加 ment；movement、excitement 保留 e；equipment 保留一个 p。"
+      }
+    ],
+    "listen-96ca97d40ae2ba40": [
+      {
+        "label": "-ment",
+        "base": "equip",
+        "word": "equipment",
+        "rule": "词基后加 ment；movement、excitement 保留 e；equipment 保留一个 p。"
+      }
+    ],
+    "listen-4115f01f8355f053": [
+      {
+        "label": "-ment",
+        "base": "excite",
+        "word": "excitement",
+        "rule": "词基后加 ment；movement、excitement 保留 e；equipment 保留一个 p。"
+      }
+    ],
+    "listen-d107b0a8eac8ff93": [
+      {
+        "label": "-ment",
+        "base": "entertain",
+        "word": "entertainment",
+        "rule": "词基后加 ment；movement、excitement 保留 e；equipment 保留一个 p。"
+      }
+    ],
+    "listen-c17ca2a9668a9260": [
+      {
+        "label": "-ment",
+        "base": "govern",
+        "word": "government",
+        "rule": "词基后加 ment；movement、excitement 保留 e；equipment 保留一个 p。"
+      }
+    ],
+    "listen-eab86b48d4f519e6": [
+      {
+        "label": "-ment",
+        "base": "govern",
+        "word": "government",
+        "rule": "词基后加 ment；movement、excitement 保留 e；equipment 保留一个 p。"
+      }
+    ],
+    "listen-958108adc86f4e78": [
+      {
+        "label": "-ment",
+        "base": "environ",
+        "word": "environment",
+        "rule": "词基后加 ment；movement、excitement 保留 e；equipment 保留一个 p。"
+      }
+    ],
+    "listen-40e58bb740e9f043": [
+      {
+        "label": "-er",
+        "base": "lead",
+        "word": "leader",
+        "rule": "词基后加 er；词基末尾已有 e 时只加 r。"
+      }
+    ],
+    "listen-4044896f092adb5f": [
+      {
+        "label": "-er",
+        "base": "wait",
+        "word": "waiter",
+        "rule": "词基后加 er；词基末尾已有 e 时只加 r。"
+      }
+    ],
+    "listen-de29abf9ea1f503b": [
+      {
+        "label": "-er",
+        "base": "drive",
+        "word": "driver",
+        "rule": "词基后加 er；词基末尾已有 e 时只加 r。"
+      }
+    ],
+    "listen-bb1018e9c0d0b8a7": [
+      {
+        "label": "-er",
+        "base": "explore",
+        "word": "explorer",
+        "rule": "词基后加 er；词基末尾已有 e 时只加 r。"
+      }
+    ],
+    "listen-7d3f79349b951c03": [
+      {
+        "label": "-er",
+        "base": "manage",
+        "word": "manager",
+        "rule": "词基后加 er；词基末尾已有 e 时只加 r。"
+      }
+    ],
+    "listen-06329cdd1aab053f": [
+      {
+        "label": "-er",
+        "base": "contain",
+        "word": "container",
+        "rule": "词基后加 er；词基末尾已有 e 时只加 r。"
+      }
+    ],
+    "listen-47a4f1526a9680d3": [
+      {
+        "label": "-er",
+        "base": "lock",
+        "word": "locker",
+        "rule": "词基后加 er；词基末尾已有 e 时只加 r。"
+      }
+    ],
+    "listen-3039387fcaab5d3a": [
+      {
+        "label": "-er",
+        "base": "fertilize",
+        "word": "fertilizer",
+        "rule": "词基后加 er；词基末尾已有 e 时只加 r。"
+      }
+    ],
+    "listen-2561dce4e9470895": [
+      {
+        "label": "-or",
+        "base": "direct",
+        "word": "director",
+        "rule": "记住这组结尾是 or。"
+      }
+    ],
+    "listen-294d782165156979": [
+      {
+        "label": "-ist",
+        "base": "journal",
+        "word": "journalist",
+        "rule": "journal + ist；reception + ist。先记清词基。"
+      }
+    ],
+    "listen-04eb5a8187cb9a09": [
+      {
+        "label": "-ist",
+        "base": "reception",
+        "word": "receptionist",
+        "rule": "journal + ist；reception + ist。先记清词基。"
+      }
+    ],
+    "listen-121a2d986310a4da": [
+      {
+        "label": "-tion / -ation",
+        "base": "act",
+        "word": "action",
+        "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。"
+      }
+    ],
+    "listen-1671eb22f28dd924": [
+      {
+        "label": "-tion / -ation",
+        "base": "migrate",
+        "word": "migration",
+        "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。"
+      }
+    ],
+    "listen-ae8d4c13e5816b8d": [
+      {
+        "label": "-tion / -ation",
+        "base": "locate",
+        "word": "location",
+        "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。"
+      }
+    ],
+    "listen-5b8b63f1cc6b66c6": [
+      {
+        "label": "-tion / -ation",
+        "base": "communicate",
+        "word": "communication",
+        "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。"
+      }
+    ],
+    "listen-7903e967fb38308e": [
+      {
+        "label": "-tion / -ation",
+        "base": "inform",
+        "word": "information",
+        "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。"
+      }
+    ],
+    "listen-4b3708a03aaeea4e": [
+      {
+        "label": "-tion / -ation",
+        "base": "observe",
+        "word": "observation",
+        "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。"
+      }
+    ],
+    "listen-d66934223d349c3b": [
+      {
+        "label": "-tion / -ation",
+        "base": "cooperate",
+        "word": "cooperation",
+        "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。"
+      }
+    ],
+    "listen-f39240b2decdee43": [
+      {
+        "label": "-tion / -ation",
+        "base": "cooperate",
+        "word": "cooperation",
+        "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。"
+      }
+    ],
+    "listen-3010dc21d9a754f7": [
+      {
+        "label": "-tion / -ation",
+        "base": "transport",
+        "word": "transportation",
+        "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。"
+      }
+    ],
+    "listen-ba06ea2450df7415": [
+      {
+        "label": "-tion / -ation",
+        "base": "relax",
+        "word": "relaxation",
+        "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。"
+      }
+    ],
+    "listen-45a53c331873254c": [
+      {
+        "label": "-tion / -ation",
+        "base": "evaporate",
+        "word": "evaporation",
+        "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。"
+      }
+    ],
+    "listen-ee64c8dea424ccf1": [
+      {
+        "label": "-tion / -ation",
+        "base": "evaporate",
+        "word": "evaporation",
+        "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。"
+      }
+    ],
+    "listen-4527decaa7dce880": [
+      {
+        "label": "-tion / -ation",
+        "base": "regulate",
+        "word": "regulation",
+        "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。"
+      }
+    ],
+    "listen-803fcb7a2e980503": [
+      {
+        "label": "-tion / -ation",
+        "base": "educate",
+        "word": "education",
+        "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。"
+      }
+    ],
+    "listen-c14c51a19d7fbbbd": [
+      {
+        "label": "-tion / -ation",
+        "base": "protect",
+        "word": "protection",
+        "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。"
+      }
+    ],
+    "listen-a76d7649e3a0d765": [
+      {
+        "label": "-tion / -ation",
+        "base": "distribute",
+        "word": "distribution",
+        "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。"
+      }
+    ],
+    "listen-a6faeef10f02b703": [
+      {
+        "label": "-tion / -ation",
+        "base": "circulate",
+        "word": "circulation",
+        "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。"
+      }
+    ],
+    "listen-3f929a60bc1612cb": [
+      {
+        "label": "-tion / -ation",
+        "base": "vary",
+        "word": "variation",
+        "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。"
+      }
+    ],
+    "listen-e7aaf1572a6d820f": [
+      {
+        "label": "-tion / -ation",
+        "base": "irrigate",
+        "word": "irrigation",
+        "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。"
+      }
+    ],
+    "listen-f4affa50254c51fe": [
+      {
+        "label": "-tion / -ation",
+        "base": "medicate",
+        "word": "medication",
+        "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。"
+      }
+    ],
+    "listen-ab3bf4c238db1efe": [
+      {
+        "label": "-tion / -ation",
+        "base": "reproduce",
+        "word": "reproduction",
+        "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。"
+      },
+      {
+        "label": "re-",
+        "base": "production",
+        "word": "reproduction",
+        "rule": "re + production，表示再次产生。"
+      }
+    ],
+    "listen-55d2c0e6526154ba": [
+      {
+        "label": "-tion / -ation",
+        "base": "identify",
+        "word": "identification",
+        "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。"
+      }
+    ],
+    "listen-385a3d0db4197b96": [
+      {
+        "label": "-tion / -ation",
+        "base": "classify",
+        "word": "classification",
+        "rule": "逐词记住词基到名词的变化；保留每个完整词的实际拼写。"
+      }
+    ],
+    "listen-5b9d6f920846053d": [
+      {
+        "label": "-sion",
+        "base": "confuse",
+        "word": "confusion",
+        "rule": "confuse → confusion：末尾 use 改写为 usion，保留一个 s。"
+      }
+    ],
+    "listen-88b8463bf8afc940": [
+      {
+        "label": "-ssion",
+        "base": "depress",
+        "word": "depression",
+        "rule": "depress + ion：原词的双 s 保留。"
+      }
+    ],
+    "listen-576840535be15f4d": [
+      {
+        "label": "-ity",
+        "base": "moral",
+        "word": "morality",
+        "rule": "moral + ity；creative、fertile、secure 先去 e，再加 ity。"
+      }
+    ],
+    "listen-64077664dc4d181a": [
+      {
+        "label": "-ity",
+        "base": "creative",
+        "word": "creativity",
+        "rule": "moral + ity；creative、fertile、secure 先去 e，再加 ity。"
+      }
+    ],
+    "listen-28e1480e3ff99792": [
+      {
+        "label": "-ity",
+        "base": "fertile",
+        "word": "fertility",
+        "rule": "moral + ity；creative、fertile、secure 先去 e，再加 ity。"
+      }
+    ],
+    "listen-2619bb57b189ed16": [
+      {
+        "label": "-ity",
+        "base": "secure",
+        "word": "security",
+        "rule": "moral + ity；creative、fertile、secure 先去 e，再加 ity。"
+      }
+    ],
+    "listen-4ac3ee5f8f0f1b8f": [
+      {
+        "label": "-ty",
+        "base": "safe",
+        "word": "safety",
+        "rule": "safe + ty；royal + ty。"
+      }
+    ],
+    "listen-5fed054900a818ce": [
+      {
+        "label": "-ty",
+        "base": "royal",
+        "word": "royalty",
+        "rule": "safe + ty；royal + ty。"
+      }
+    ],
+    "listen-ca0bfbfac52f9e1f": [
+      {
+        "label": "-ness",
+        "base": "aware",
+        "word": "awareness",
+        "rule": "aware + ness，保留末尾 e。"
+      }
+    ],
+    "listen-3f4c052701433c3b": [
+      {
+        "label": "-able",
+        "base": "sustain",
+        "word": "sustainable",
+        "rule": "sustain + able；rely → reliable 先把 y 改为 i。"
+      }
+    ],
+    "listen-7d18a0da46c51f12": [
+      {
+        "label": "-able",
+        "base": "rely",
+        "word": "reliable",
+        "rule": "sustain + able；rely → reliable 先把 y 改为 i。"
+      }
+    ],
+    "listen-0f1f18e248ef734d": [
+      {
+        "label": "-able",
+        "base": "account",
+        "word": "accountable",
+        "rule": "sustain + able；rely → reliable 先把 y 改为 i。"
+      }
+    ],
+    "listen-8ac60d2607415b5a": [
+      {
+        "label": "-al",
+        "base": "person",
+        "word": "personal",
+        "rule": "person、tradition、emotion 后加 al；nature、culture 先去 e 再加 al。"
+      }
+    ],
+    "listen-3e9bfd7e73806e67": [
+      {
+        "label": "-al",
+        "base": "nature",
+        "word": "natural",
+        "rule": "person、tradition、emotion 后加 al；nature、culture 先去 e 再加 al。"
+      }
+    ],
+    "listen-995fc526c7f07177": [
+      {
+        "label": "-al",
+        "base": "culture",
+        "word": "cultural",
+        "rule": "person、tradition、emotion 后加 al；nature、culture 先去 e 再加 al。"
+      }
+    ],
+    "listen-91a87e3e74b5c290": [
+      {
+        "label": "-al",
+        "base": "tradition",
+        "word": "traditional",
+        "rule": "person、tradition、emotion 后加 al；nature、culture 先去 e 再加 al。"
+      }
+    ],
+    "listen-86b4806952a6efa0": [
+      {
+        "label": "-al",
+        "base": "emotion",
+        "word": "emotional",
+        "rule": "person、tradition、emotion 后加 al；nature、culture 先去 e 再加 al。"
+      }
+    ],
+    "listen-0fe34007f050db53": [
+      {
+        "label": "-y",
+        "base": "health",
+        "word": "healthy",
+        "rule": "health + y；hunger → hungry 去掉 e；shine → shiny 去掉 e。"
+      }
+    ],
+    "listen-5a35d859beb8013e": [
+      {
+        "label": "-y",
+        "base": "hunger",
+        "word": "hungry",
+        "rule": "health + y；hunger → hungry 去掉 e；shine → shiny 去掉 e。"
+      }
+    ],
+    "listen-d4f4882cb23571b8": [
+      {
+        "label": "-y",
+        "base": "shine",
+        "word": "shiny",
+        "rule": "health + y；hunger → hungry 去掉 e；shine → shiny 去掉 e。"
+      }
+    ],
+    "listen-4db400e432906c0e": [
+      {
+        "label": "-ance",
+        "base": "perform",
+        "word": "performance",
+        "rule": "perform + ance。"
+      }
+    ],
+    "listen-e5cccfce491ef5cb": [
+      {
+        "label": "-ence",
+        "base": "confident",
+        "word": "confidence",
+        "rule": "confident → confidence：末尾 ent 改为 ence。"
+      }
+    ],
+    "listen-81aa8adba1e70f11": [
+      {
+        "label": "-ism",
+        "base": "symbol",
+        "word": "symbolism",
+        "rule": "symbol + ism；tour + ism。"
+      }
+    ],
+    "listen-980fb91fe147316e": [
+      {
+        "label": "-ism",
+        "base": "tour",
+        "word": "tourism",
+        "rule": "symbol + ism；tour + ism。"
+      }
+    ],
+    "listen-08380ea45d6176b7": [
+      {
+        "label": "-hood",
+        "base": "child",
+        "word": "childhood",
+        "rule": "child + hood。"
+      }
+    ],
+    "listen-50aef502df79d1ba": [
+      {
+        "label": "-ship",
+        "base": "relation",
+        "word": "relationship",
+        "rule": "relation + ship。"
+      }
+    ],
+    "listen-5fd6bc87067f1620": [
+      {
+        "label": "un-",
+        "base": "social",
+        "word": "unsocial",
+        "rule": "un 与后面的词连写。"
+      }
+    ],
+    "listen-ffb3044660d94681": [
+      {
+        "label": "un-",
+        "base": "explained",
+        "word": "unexplained",
+        "rule": "un 与后面的词连写。"
+      }
+    ],
+    "listen-f2a17103a0608631": [
+      {
+        "label": "in-",
+        "base": "correct",
+        "word": "incorrect",
+        "rule": "in + correct，保留 correct 中的双 r。"
+      }
+    ],
+    "listen-710e780fc3c0777b": [
+      {
+        "label": "micro-",
+        "base": "micro+phone",
+        "word": "microphone",
+        "rule": "microphone 与 microscope 共用 micro-；分别记 phone 和 scope。"
+      }
+    ],
+    "listen-58377c661bcf2565": [
+      {
+        "label": "micro-",
+        "base": "micro+scope",
+        "word": "microscope",
+        "rule": "microphone 与 microscope 共用 micro-；分别记 phone 和 scope。"
+      }
+    ],
+    "listen-55458c6ddd1e172c": [
+      {
+        "label": "photo-",
+        "base": "photo+graph",
+        "word": "photograph",
+        "rule": "photograph 按 photo + graph 记；ph 是需要保留的拼写组合。"
+      }
+    ]
+  },
+  "countScope": "覆盖词数按本次入选的不同完整词头计数；同名来源条目合并一次。出现次数按348份本地录音转写的完整词形计数，每个来源句只计一次。不同拼写组可覆盖同一个词。",
+  "annotationScope": "明确列举的构词关系和拼写变化；其余词按完整词形学习。拼写结尾组用于记形。",
+  "sources": [
+    "https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms",
+    "https://dictionary.cambridge.org/grammar/british-grammar/suffixes",
+    "https://dictionary.cambridge.org/dictionary/english/micro"
+  ]
+}

@@ -21,8 +21,15 @@ def validate(site, manifest):
                 or name in expected):
             raise ValueError('Unsafe or duplicate asset path: ' + name)
         expected[name] = item
-    if 'index.html' not in expected:
-        raise ValueError('Missing homepage')
+    learning_paths = {
+        'index.html', 'word-context/index.html', 'word-context/synonyms/cards.json',
+        'word-context/data/listening-corpus.json', 'word-context/data/public-media.json',
+        'word-context/reading/data/catalog.json', 'writing/catalog.html',
+        'writing/transport.js', 'writing/data/writing-bank.json',
+    }
+    missing = sorted(learning_paths - expected.keys())
+    if missing:
+        raise ValueError('Release is missing published learning resources: ' + ', '.join(missing))
     actual = {}
     for path in site.rglob('*'):
         if path.is_symlink():

@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 1,
+  "title": "语料背诵",
+  "description": "按专题背诵可直接迁移到雅思写作、口语和阅读的英文语料。",
+  "collections": [
+    {
+      "id": "task1-trends",
+      "title": "Task 1 趋势走向",
+      "description": "上升、下降、峰值、稳定、差距和比较。",
+      "unitPath": "./units/task1-trends.json",
+      "version": 1,
+      "source": "ielts-coach/references/task1-language.md · T04–T18",
+      "updatedAt": "2026-10-17",
+      "sourceFiles": [
+        "source-2760a0c70b3bef81.md"
+      ],
+      "tags": [
+        "Writing",
+        "Task 1",
+        "趋势",
+        "图表"
+      ]
+    },
+    {
+      "id": "writing-task1",
+      "title": "写作 Task 1 完整句架",
+      "description": "图表引言、概述、趋势、比较、比例、流程和地图。",
+      "unitPath": "./units/writing-task1.json",
+      "version": 1,
+      "source": "ielts-coach/data/task1-language.json · T01–T52",
+      "updatedAt": "2026-10-17",
+      "sourceFiles": [
+        "source-f6fe227ce961ae9b.json",
+        "source-13cc83d1a907167e.txt"
+      ],
+      "tags": [
+        "Writing",
+        "Task 1"
+      ]
+    },
+    {
+      "id": "writing-grammar",
+      "title": "写作语法与翻译",
+      "description": "中文句意、英文句子、结构解释和可接受表达。",
+      "unitPath": "./units/writing-grammar.json",
+      "version": 1,
+      "source": "ielts-coach/data/grammar-items.json · 54 items",
+      "updatedAt": "2026-10-17",
+      "sourceFiles": [
+        "source-280344757f10efb0.json",
+        "source-222bc2da020720ae.txt",
+        "source-69adf3570ba81ea6.txt"
+      ],
+      "tags": [
+        "Writing",
+        "语法",
+        "翻译"
+      ]
+    },
+    {
+      "id": "speaking-core",
+      "title": "口语 Part 1 / Part 3 核心表达",
+      "description": "个人信息、偏好、原因、比较与观点展开。",
+      "unitPath": "./units/speaking-core.json",
+      "version": 1,
+      "source": "ielts-coach/references/part1-part3-language.md · C01–C44",
+      "updatedAt": "2026-10-17",
+      "sourceFiles": [
+        "source-707158ae1d966705.md",
+        "source-684ba55f0c9f6012.txt"
+      ],
+      "tags": [
+        "Speaking",
+        "Part 1",
+        "Part 3",
+        "核心词块"
+      ]
+    },
+    {
+      "id": "speaking-part2",
+      "title": "口语 Part 2 话题词块",
+      "description": "地点、人物、事件和媒体话题的句架与可替换表达。",
+      "unitPath": "./units/speaking-part2.json",
+      "version": 1,
+      "source": "ielts-coach/references/part2-language.md · L01–L68",
+      "updatedAt": "2026-10-17",
+      "sourceFiles": [
+        "source-f08ee3ffaee0030b.md",
+        "source-019671c24bbec872.txt",
+        "source-2f819385763a4ac9.txt",
+        "source-cb0320764910ee2f.txt",
+        "source-aa3a92ff7f6a0e54.txt"
+      ],
+      "tags": [
+        "Speaking",
+        "Part 2",
+        "地点",
+        "人物",
+        "事件",
+        "媒体"
+      ]
+    },
+    {
+      "id": "reading-core",
+      "title": "阅读核心词汇与语境",
+      "description": "阅读538核心词的词义、搭配、语境和易错边界。",
+      "unitPath": "./units/reading-core.json",
+      "version": 1,
+      "source": "ielts-coach/data/vocabulary-core.json · V01–V44",
+      "updatedAt": "2026-10-17",
+      "sourceFiles": [
+        "source-a06fcc7754c73bbb.json",
+        "source-4b61bcf939ec575c.txt"
+      ],
+      "tags": [
+        "Reading",
+        "词汇",
+        "语境"
+      ]
+    },
+    {
+      "id": "reading-303",
+      "title": "阅读 538 精筛 303 真实语境",
+      "description": "阅读 538 精筛 303 词，每词保留一条已核对的剑雅正文语境。",
+      "unitPath": "./units/reading-303.json",
+      "version": 1,
+      "source": "阅读538精筛303词 · reviewed words.json",
+      "updatedAt": "2026-10-17",
+      "sourceFiles": [
+        "source-2b053f24b739ff6e.json",
+        "source-ab03924d9dfb431f.json"
+      ],
+      "tags": [
+        "Reading",
+        "538",
+        "303词",
+        "真实语料"
+      ]
+    }
+  ]
+}

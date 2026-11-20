@@ -1,0 +1,580 @@
+{
+  "schemaVersion": 1,
+  "id": "reading-core",
+  "title": "阅读核心词汇与语境",
+  "description": "阅读538讲解版和自测版整理出的词义、搭配、语境和易错边界。",
+  "cards": [
+    {
+      "id": "reading-core-v01",
+      "order": 1,
+      "cue": "新图书馆就像一个玻璃立方体。",
+      "english": "The new library resembles a glass cube.",
+      "translation": "新图书馆就像一个玻璃立方体。",
+      "keyPhrases": [
+        "resemble",
+        "A resembles B in [aspect]"
+      ],
+      "note": "不用resemble to；look like需加like。 使用提示：像；与……相似（及物动词） 场景：人物外貌、两种设计比较",
+      "sourceRef": "ZZNing阅读词汇 · M16:p1"
+    },
+    {
+      "id": "reading-core-v02",
+      "order": 2,
+      "cue": "我立刻就认出了她的声音。",
+      "english": "I recognized her voice immediately.",
+      "translation": "我立刻就认出了她的声音。",
+      "keyPhrases": [
+        "recognize",
+        "recognize [person]; recognize that [clause]"
+      ],
+      "note": "认出≠理解；不能把recognize全部换成understand。 使用提示：认出；另有承认/认识到义，须按上下文区分 场景：辨认熟人、承认问题",
+      "sourceRef": "ZZNing阅读词汇 · M16:p1"
+    },
+    {
+      "id": "reading-core-v03",
+      "order": 3,
+      "cue": "换班后我不得不调整我的日程。",
+      "english": "I had to adjust my schedule after the class was moved.",
+      "translation": "换班后我不得不调整我的日程。",
+      "keyPhrases": [
+        "adjust",
+        "adjust [setting]; adjust to [change/doing]"
+      ],
+      "note": "adjust a plan与adjust to a new routine结构不同。 使用提示：调整；适应 场景：修改安排或适应变化",
+      "sourceRef": "ZZNing阅读词汇 · M16:p1"
+    },
+    {
+      "id": "reading-core-v04",
+      "order": 4,
+      "cue": "这是学习新单词的实用方法。",
+      "english": "This is a practical approach to learning new words.",
+      "translation": "这是学习新单词的实用方法。",
+      "keyPhrases": [
+        "an approach to",
+        "an approach to [noun/doing]"
+      ],
+      "note": "to是介词；不是an approach of learn。 使用提示：处理……的方法 场景：学习方法、解决问题",
+      "sourceRef": "ZZNing阅读词汇 · M16:p1"
+    },
+    {
+      "id": "reading-core-v05",
+      "order": 5,
+      "cue": "信任是良好友谊的基础。",
+      "english": "Trust is fundamental to a good friendship.",
+      "translation": "信任是良好友谊的基础。",
+      "keyPhrases": [
+        "fundamental to",
+        "[factor] is fundamental to [activity/system]"
+      ],
+      "note": "preliminary是初步的，不总能替换fundamental。 使用提示：对……至关重要/基础性的 场景：说明关键因素",
+      "sourceRef": "ZZNing阅读词汇 · M16:p1"
+    },
+    {
+      "id": "reading-core-v06",
+      "order": 6,
+      "cue": "我依靠公交车到达校园。",
+      "english": "I rely on the bus to get to campus.",
+      "translation": "我依靠公交车到达校园。",
+      "keyPhrases": [
+        "rely on",
+        "rely on [person/thing] to [verb]"
+      ],
+      "note": "不是rely to；依赖程度可用heavily，勿一律very。 使用提示：依赖；依靠 场景：日常工具、支持来源",
+      "sourceRef": "ZZNing阅读词汇 · M16:p1"
+    },
+    {
+      "id": "reading-core-v07",
+      "order": 7,
+      "cue": "如果提前预订，国内航班通常会更便宜。",
+      "english": "Domestic flights are often cheaper if you book early.",
+      "translation": "如果提前预订，国内航班通常会更便宜。",
+      "keyPhrases": [
+        "domestic",
+        "domestic [flights/market]; domestic [work/appliances]"
+      ],
+      "note": "local“本地”与national“全国”并非所有句子都等于domestic。 使用提示：国内的；家庭的 场景：交通/经济与家务场景",
+      "sourceRef": "ZZNing阅读词汇 · M16:p1"
+    },
+    {
+      "id": "reading-core-v08",
+      "order": 8,
+      "cue": "该研究以毫米为单位测量降雨量。",
+      "english": "The study measured rainfall in millimetres.",
+      "translation": "该研究以毫米为单位测量降雨量。",
+      "keyPhrases": [
+        "measure",
+        "measure [quantity] in [unit]"
+      ],
+      "note": "evaluate重在评价，calculate重在计算；不能机械替换。 使用提示：测量；衡量 场景：图表/研究方法",
+      "sourceRef": "ZZNing阅读词汇 · M16:p1"
+    },
+    {
+      "id": "reading-core-v09",
+      "order": 9,
+      "cue": "耐心对于老师来说是一种有用的人格特质。",
+      "english": "Patience is a useful personality trait for a teacher.",
+      "translation": "耐心对于老师来说是一种有用的人格特质。",
+      "keyPhrases": [
+        "a personality trait",
+        "a [positive/negative] personality trait; [trait] is shown by [action]"
+      ],
+      "note": "trait不能直接替换任何物体的property；品质后加行为证据。 使用提示：性格特征 场景：人物品质",
+      "sourceRef": "ZZNing阅读词汇 · M16:p1"
+    },
+    {
+      "id": "reading-core-v10",
+      "order": 10,
+      "cue": "研究人员为这种模式创造了一个术语。",
+      "english": "The researcher coined a term for this pattern.",
+      "translation": "研究人员为这种模式创造了一个术语。",
+      "keyPhrases": [
+        "coin a term",
+        "[person] coined the term [term]"
+      ],
+      "note": "coin此处为动词；不表示创造所有类型物品。 使用提示：创造一个术语/说法 场景：阅读识别词义，语言话题",
+      "sourceRef": "ZZNing阅读词汇 · M16:p1"
+    },
+    {
+      "id": "reading-core-v11",
+      "order": 11,
+      "cue": "植物在人造光下生长。",
+      "english": "The plants were grown under artificial light.",
+      "translation": "植物在人造光下生长。",
+      "keyPhrases": [
+        "artificial",
+        "artificial [light/intelligence/lake]"
+      ],
+      "note": "fertiliser不必是synthetic，也不必有毒；不要跨词推断。 使用提示：人工的；人造的 场景：环境、材料、照明",
+      "sourceRef": "ZZNing阅读词汇 · M16:p1"
+    },
+    {
+      "id": "reading-core-v12",
+      "order": 12,
+      "cue": "她的建议促使我改变了学习计划。",
+      "english": "Her advice prompted me to change my study plan.",
+      "translation": "她的建议促使我改变了学习计划。",
+      "keyPhrases": [
+        "prompt somebody to do",
+        "[event] prompted [person] to [action]"
+      ],
+      "note": "原右栏immediately是副词，不能替换prompt动词；prompt还另有及时的等义。 使用提示：促使某人做某事 场景：决定与触发因素",
+      "sourceRef": "ZZNing阅读词汇 · M16:p1"
+    },
+    {
+      "id": "reading-core-v13",
+      "order": 13,
+      "cue": "我把夹克换成了一件更大的。",
+      "english": "I exchanged the jacket for a larger one.",
+      "translation": "我把夹克换成了一件更大的。",
+      "keyPhrases": [
+        "exchange A for B",
+        "exchange [item] for [item]; exchange ideas with [person]"
+      ],
+      "note": "share与apply A to B不等于交换；exchange A with B与for分工不同。 使用提示：用A换B；exchange ideas交流想法 场景：购物、学习交流",
+      "sourceRef": "ZZNing阅读词汇 · M16:p1"
+    },
+    {
+      "id": "reading-core-v14",
+      "order": 14,
+      "cue": "缺乏信任是他们分歧的根源。",
+      "english": "A lack of trust underlies their disagreement.",
+      "translation": "缺乏信任是他们分歧的根源。",
+      "keyPhrases": [
+        "underlie",
+        "[factor] underlies [problem]; [problem] is based on [factor]（仅意义合适时）"
+      ],
+      "note": "A underlies B与B is based on A主宾方向相反。 使用提示：构成……的基础；是深层原因 场景：抽象解释、阅读识别",
+      "sourceRef": "ZZNing阅读词汇 · M16:p1"
+    },
+    {
+      "id": "reading-core-v15",
+      "order": 15,
+      "cue": "我忽略了说明书中的一个小细节。",
+      "english": "I overlooked a small detail in the instructions.",
+      "translation": "我忽略了说明书中的一个小细节。",
+      "keyPhrases": [
+        "ignore / overlook",
+        "ignore [warning]; overlook [detail]"
+      ],
+      "note": "underestimate是低估，不等于没有注意；overlook也有俯瞰义。 使用提示：ignore忽视/不理会；overlook漏看，也可故意不计较 场景：错误分析、阅读语义",
+      "sourceRef": "ZZNing阅读词汇 · M16:p1"
+    },
+    {
+      "id": "reading-core-v16",
+      "order": 16,
+      "cue": "短途旅行我更喜欢步行而不是开车。",
+      "english": "I prefer to walk rather than drive for short trips.",
+      "translation": "短途旅行我更喜欢步行而不是开车。",
+      "keyPhrases": [
+        "rather than",
+        "[A] rather than [B]，两端结构相配"
+      ],
+      "note": "不是所有but/although都能原位替换；不要自动变成因果。 使用提示：而不是（选择或对照） 场景：比较方案",
+      "sourceRef": "ZZNing阅读词汇 · M16:p2"
+    },
+    {
+      "id": "reading-core-v17",
+      "order": 17,
+      "cue": "道路因洪水而封闭。大雨导致洪水泛滥。",
+      "english": "The path was closed because of flooding. Heavy rain led to flooding.",
+      "translation": "道路因洪水而封闭。大雨导致洪水泛滥。",
+      "keyPhrases": [
+        "because of / lead to",
+        "[result] because of [cause]; [cause] leads to [result]"
+      ],
+      "note": "according to指信息来源/依据，不等于因为；because后接从句。 使用提示：because of后接原因；lead to后接结果 场景：解释原因、识别逻辑方向",
+      "sourceRef": "ZZNing阅读词汇 · M16:p2"
+    },
+    {
+      "id": "reading-core-v18",
+      "order": 18,
+      "cue": "测试检测到温度有微小变化。",
+      "english": "The test detected a small change in temperature.",
+      "translation": "测试检测到温度有微小变化。",
+      "keyPhrases": [
+        "detect",
+        "detect [signal/problem/change]"
+      ],
+      "note": "look for/search/seek表示寻找过程，不能保证发现。 使用提示：发现、检测到（结果） 场景：研究与听力实验",
+      "sourceRef": "ZZNing阅读词汇 · M16:p2"
+    },
+    {
+      "id": "reading-core-v19",
+      "order": 19,
+      "cue": "安静的位置弥补了长途旅行的不足。",
+      "english": "The quiet location compensates for the long journey.",
+      "translation": "安静的位置弥补了长途旅行的不足。",
+      "keyPhrases": [
+        "compensate for",
+        "[advantage] compensates for [disadvantage]"
+      ],
+      "note": "原标n.错误；compensate是动词，名词compensation。 使用提示：弥补；补偿 场景：利弊与短板",
+      "sourceRef": "ZZNing阅读词汇 · M16:p2"
+    },
+    {
+      "id": "reading-core-v20",
+      "order": 20,
+      "cue": "区分观点和事实很重要。",
+      "english": "It is important to distinguish an opinion from a fact.",
+      "translation": "区分观点和事实很重要。",
+      "keyPhrases": [
+        "distinguish A from B",
+        "distinguish [A] from [B]"
+      ],
+      "note": "不能写distinguish A with B；differentiate between A and B是另一结构。 使用提示：区分A与B 场景：比较、辨认观点",
+      "sourceRef": "ZZNing阅读词汇 · M16:p3"
+    },
+    {
+      "id": "reading-core-v21",
+      "order": 21,
+      "cue": "成本是选择公寓的主要标准之一。",
+      "english": "Cost is one of the main criteria for choosing a flat.",
+      "translation": "成本是选择公寓的主要标准之一。",
+      "keyPhrases": [
+        "criteria / criterion",
+        "one criterion; several criteria; meet the criteria"
+      ],
+      "note": "不是a criteria；复数主语criteria通常接are。 使用提示：criteria是标准的复数；criterion单数 场景：评价题、研究与作业",
+      "sourceRef": "ZZNing阅读词汇 · M16:p3"
+    },
+    {
+      "id": "reading-core-v22",
+      "order": 22,
+      "cue": "该物种多年前就灭绝了。",
+      "english": "The species became extinct many years ago.",
+      "translation": "该物种多年前就灭绝了。",
+      "keyPhrases": [
+        "become extinct",
+        "[species] became extinct; [species] died out"
+      ],
+      "note": "原标v.错误；extinct是形容词。不能说The species extincted。 使用提示：灭绝 场景：自然、物种阅读",
+      "sourceRef": "ZZNing阅读词汇 · M16:p3"
+    },
+    {
+      "id": "reading-core-v23",
+      "order": 23,
+      "cue": "研究结果与早期研究一致。",
+      "english": "The findings are consistent with the earlier study.",
+      "translation": "研究结果与早期研究一致。",
+      "keyPhrases": [
+        "be consistent with",
+        "[result] is consistent with [prediction]"
+      ],
+      "note": "consistent不是永不变化；consistent with不等于证明因果。 使用提示：与……一致 场景：证据、研究结果",
+      "sourceRef": "ZZNing阅读词汇 · M16:p6"
+    },
+    {
+      "id": "reading-core-v24",
+      "order": 24,
+      "cue": "她按月分期付款购买笔记本电脑。",
+      "english": "She paid for the laptop in monthly instalments.",
+      "translation": "她按月分期付款购买笔记本电脑。",
+      "keyPhrases": [
+        "pay in instalments",
+        "pay for [item] in [monthly] instalments"
+      ],
+      "note": "原译“安装”错误；安装是installation，instalment也可指连载的一期。 使用提示：分期付款 场景：购物场景",
+      "sourceRef": "ZZNing阅读词汇 · M16:p9"
+    },
+    {
+      "id": "reading-core-v25",
+      "order": 25,
+      "cue": "我们设法按时完成了演示。",
+      "english": "We managed to finish the presentation on time.",
+      "translation": "我们设法按时完成了演示。",
+      "keyPhrases": [
+        "manage to do",
+        "managed to [action] despite [difficulty]"
+      ],
+      "note": "原拼mange错误；manage to含成功，try to不保证成功。 使用提示：设法成功做到 场景：事件叙述",
+      "sourceRef": "ZZNing阅读词汇 · M16:p10"
+    },
+    {
+      "id": "reading-core-v26",
+      "order": 26,
+      "cue": "这个例子与公共交通问题相关。",
+      "english": "This example is relevant to the question about public transport.",
+      "translation": "这个例子与公共交通问题相关。",
+      "keyPhrases": [
+        "be relevant to",
+        "[detail] is relevant to [question/topic]"
+      ],
+      "note": "relative可表相对的/亲属；通常不能替换relevant。 使用提示：与……相关，切合当前问题 场景：审题与信息筛选",
+      "sourceRef": "ZZNing阅读词汇 · M16:p12"
+    },
+    {
+      "id": "reading-core-v27",
+      "order": 27,
+      "cue": "我需要在周五之前提交作业。",
+      "english": "I need to submit my assignment by Friday.",
+      "translation": "我需要在周五之前提交作业。",
+      "keyPhrases": [
+        "submit an assignment",
+        "submit [assignment/report] by [deadline]"
+      ],
+      "note": "submit不用再加in；assignment可数，homework通常不可数。 使用提示：交作业 场景：学校/学习",
+      "sourceRef": "ZZNing阅读词汇 · M17:b94"
+    },
+    {
+      "id": "reading-core-v28",
+      "order": 28,
+      "cue": "我要求将作业延期两天。",
+      "english": "I asked for a two-day extension on the assignment.",
+      "translation": "我要求将作业延期两天。",
+      "keyPhrases": [
+        "ask for an extension",
+        "ask for an extension on [assignment/deadline]"
+      ],
+      "note": "extension不是“分机号”的唯一含义；此处是延期。 使用提示：申请延期 场景：学校/工作",
+      "sourceRef": "ZZNing阅读词汇 · M17:b94"
+    },
+    {
+      "id": "reading-core-v29",
+      "order": 29,
+      "cue": "我们通过在线调查收集数据。",
+      "english": "We collected data through an online survey.",
+      "translation": "我们通过在线调查收集数据。",
+      "keyPhrases": [
+        "collect data",
+        "collect data through [method]"
+      ],
+      "note": "survey场景中多指调查，不只是“检查”；不能编造已做调查。 使用提示：收集数据 场景：研究过程",
+      "sourceRef": "ZZNing阅读词汇 · M17:b399"
+    },
+    {
+      "id": "reading-core-v30",
+      "order": 30,
+      "cue": "上学期我写了一篇关于公共交通的论文。",
+      "english": "I wrote a paper on public transport last term.",
+      "translation": "上学期我写了一篇关于公共交通的论文。",
+      "keyPhrases": [
+        "write a paper",
+        "write a paper on [topic]"
+      ],
+      "note": "原write paper→白纸错误；这里补冠词a。白纸是white/blank paper。 使用提示：写一篇论文/文章 场景：学校作业",
+      "sourceRef": "ZZNing阅读词汇 · M17:b399"
+    },
+    {
+      "id": "reading-core-v31",
+      "order": 31,
+      "cue": "我们小组做了关于回收的演讲。",
+      "english": "Our group gave a presentation on recycling.",
+      "translation": "我们小组做了关于回收的演讲。",
+      "keyPhrases": [
+        "give an oral presentation",
+        "give a presentation on [topic] to [audience]"
+      ],
+      "note": "原presentation译“描绘”不适合该场景；give优于机械make。 使用提示：做口头报告 场景：学校/工作",
+      "sourceRef": "ZZNing阅读词汇 · M17:b392;M17:image2"
+    },
+    {
+      "id": "reading-core-v32",
+      "order": 32,
+      "cue": "我们预订房间时支付了可退还的押金。",
+      "english": "We paid a refundable deposit when we booked the room.",
+      "translation": "我们预订房间时支付了可退还的押金。",
+      "keyPhrases": [
+        "pay a deposit",
+        "pay a [refundable] deposit of [amount]"
+      ],
+      "note": "deposit不总是存款；不要在无信息时承诺可退。 使用提示：交押金/定金（取决于安排） 场景：租房、预订",
+      "sourceRef": "ZZNing阅读词汇 · M17:b422;M17:b792"
+    },
+    {
+      "id": "reading-core-v33",
+      "order": 33,
+      "cue": "公寓距离车站仅几步之遥。",
+      "english": "The flat is within walking distance of the station.",
+      "translation": "公寓距离车站仅几步之遥。",
+      "keyPhrases": [
+        "within walking distance",
+        "[place] is within walking distance of [landmark]"
+      ],
+      "note": "补充搭配，源词location/accommodation；不要写by walking distance。 使用提示：步行可达 场景：住宿、地点题",
+      "sourceRef": "ZZNing阅读词汇 · M17:b415（词汇场景衍生）"
+    },
+    {
+      "id": "reading-core-v34",
+      "order": 34,
+      "cue": "您可以在到期前在线续订图书。",
+      "english": "You can renew the book online before it is due.",
+      "translation": "您可以在到期前在线续订图书。",
+      "keyPhrases": [
+        "renew a library book",
+        "renew [book/loan] before [date]"
+      ],
+      "note": "renew不是再次借出另一册；overdue是逾期，due是到期。 使用提示：续借图书 场景：图书馆服务",
+      "sourceRef": "ZZNing阅读词汇 · M17:b593"
+    },
+    {
+      "id": "reading-core-v35",
+      "order": 35,
+      "cue": "咖啡馆位于国王街和公园路的交界处。",
+      "english": "The café is at the junction of King Street and Park Road.",
+      "translation": "咖啡馆位于国王街和公园路的交界处。",
+      "keyPhrases": [
+        "at the junction of",
+        "at the junction of [Road A] and [Road B]"
+      ],
+      "note": "junction与intersection可有重叠但不等于任何corner。 使用提示：在……交会处 场景：地图、指路",
+      "sourceRef": "ZZNing阅读词汇 · M17:b620"
+    },
+    {
+      "id": "reading-core-v36",
+      "order": 36,
+      "cue": "我们提前两周预订了座位。",
+      "english": "We booked our seats two weeks in advance.",
+      "translation": "我们提前两周预订了座位。",
+      "keyPhrases": [
+        "book in advance",
+        "book [ticket/seat] [time] in advance"
+      ],
+      "note": "book这里是动词；不是in advanced。 使用提示：提前预订 场景：旅行、活动安排",
+      "sourceRef": "ZZNing阅读词汇 · M17:b792"
+    },
+    {
+      "id": "reading-core-v37",
+      "order": 37,
+      "cue": "原材料送到工厂。",
+      "english": "The raw materials are delivered to the factory.",
+      "translation": "原材料送到工厂。",
+      "keyPhrases": [
+        "raw materials",
+        "[product] is made from [raw materials]"
+      ],
+      "note": "material材料义可不可数，types of material可分种；别把raw误成未加工步骤外任意形容。 使用提示：原材料 场景：流程图、制造业",
+      "sourceRef": "ZZNing阅读词汇 · M17:b835"
+    },
+    {
+      "id": "reading-core-v38",
+      "order": 38,
+      "cue": "退潮时海滩更宽。",
+      "english": "The beach is much wider at low tide.",
+      "translation": "退潮时海滩更宽。",
+      "keyPhrases": [
+        "tides / ocean currents",
+        "high/low tide; ocean currents"
+      ],
+      "note": "原tides→趋向不合环境场景；trend才是数据趋势。 使用提示：tides潮汐；currents洋流 场景：环境听力、自然过程",
+      "sourceRef": "ZZNing阅读词汇 · M17:b964;M17:b848"
+    },
+    {
+      "id": "reading-core-v39",
+      "order": 39,
+      "cue": "这座城市气候温和，但那天天气很冷。",
+      "english": "The city has a mild climate, but the weather was cold that day.",
+      "translation": "这座城市气候温和，但那天天气很冷。",
+      "keyPhrases": [
+        "climate / weather",
+        "a mild climate; rainy weather"
+      ],
+      "note": "原两者都译“天气”会丢时间尺度；不能把一次下雨写成气候改变。 使用提示：climate长期气候；weather特定时间天气 场景：地点描述、环境",
+      "sourceRef": "ZZNing阅读词汇 · M17:b835;M17:b964"
+    },
+    {
+      "id": "reading-core-v40",
+      "order": 40,
+      "cue": "招聘办公室助理一名。",
+      "english": "There is a vacancy for an office assistant.",
+      "translation": "招聘办公室助理一名。",
+      "keyPhrases": [
+        "a job vacancy",
+        "apply for [job]; a vacancy for [role]"
+      ],
+      "note": "vacancy在职业场景是职位空缺，不只“空位”；hire人是雇用。 使用提示：职位空缺 场景：求职场景",
+      "sourceRef": "ZZNing阅读词汇 · M17:b997"
+    },
+    {
+      "id": "reading-core-v41",
+      "order": 41,
+      "cue": "学生们对当地的交通需求进行了研究。",
+      "english": "The students carried out research into local transport needs.",
+      "translation": "学生们对当地的交通需求进行了研究。",
+      "keyPhrases": [
+        "carry out research",
+        "carry out research into/on [topic]"
+      ],
+      "note": "补充research搭配；research通常不可数，不写a research。 使用提示：开展研究 场景：学习与Part3推理",
+      "sourceRef": "ZZNing阅读词汇 · M17:b94;M17:image2"
+    },
+    {
+      "id": "reading-core-v42",
+      "order": 42,
+      "cue": "我们每天晚上都在排练演出。",
+      "english": "We rehearsed for the performance every evening.",
+      "translation": "我们每天晚上都在排练演出。",
+      "keyPhrases": [
+        "rehearse for a performance",
+        "rehearse for [event]; rehearse [scene]"
+      ],
+      "note": "rehearsal是名词；不是所有preparation都等于rehearsal。 使用提示：为演出排练 场景：事件、节日活动",
+      "sourceRef": "ZZNing阅读词汇 · M17:b1025;M16:p12"
+    },
+    {
+      "id": "reading-core-v43",
+      "order": 43,
+      "cue": "第一次听时，专注于主要思想而不是每个单词。",
+      "english": "On the first listen, focus on the main idea rather than every word.",
+      "translation": "第一次听时，专注于主要思想而不是每个单词。",
+      "keyPhrases": [
+        "global listening skills",
+        "listen for [gist/main idea]"
+      ],
+      "note": "原图“全球聆听技术”逐词误译；此处global指整体。 使用提示：听懂整体意思的能力 场景：学习方法、材料图片词义辨析",
+      "sourceRef": "ZZNing阅读词汇 · M17:image2"
+    },
+    {
+      "id": "reading-core-v44",
+      "order": 44,
+      "cue": "根据时刻表，末班车十点发车。",
+      "english": "According to the timetable, the last bus leaves at ten.",
+      "translation": "根据时刻表，末班车十点发车。",
+      "keyPhrases": [
+        "according to",
+        "According to [source], [reported information]."
+      ],
+      "note": "原词表将其混入因果替换；信息来源不等于事件原因。表达自己的意见通常用in my opinion，不说according to me。 使用提示：根据某人所说或某资料所示；另可表示依……而定 场景：引用信息来源，或按标准分类",
+      "sourceRef": "ZZNing阅读词汇 · M16:p2"
+    }
+  ]
+}

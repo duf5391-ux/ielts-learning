@@ -1,0 +1,656 @@
+{
+  "schemaVersion": 1,
+  "id": "writing-grammar",
+  "title": "写作语法与翻译",
+  "description": "中文句意、英文句子、结构解释和可接受表达。",
+  "cards": [
+    {
+      "id": "writing-grammar-g43-01",
+      "order": 1,
+      "cue": "单性别学校的学生可以更专心学习，因为他们不会花太多时间在自己的衣服或者发型上。",
+      "english": "Students at single-sex schools can concentrate better on their studies because they do not spend too much time on their clothes or hairstyles.",
+      "translation": "单性别学校的学生可以更专心学习，因为他们不会花太多时间在自己的衣服或者发型上。",
+      "keyPhrases": [
+        "主句+原因从句"
+      ],
+      "note": "can后原形；concentrate/focus on；because后完整主谓；spend time on名词。",
+      "sourceRef": "ZZNing写作语法 · 强化4+3句子翻译练习.docx B3"
+    },
+    {
+      "id": "writing-grammar-g43-02",
+      "order": 2,
+      "cue": "将会有一个大的增长在失业人数上，如果大量机器人被使用来代替人类工人的话。",
+      "english": "There will be a large increase in the number of unemployed people if large numbers of robots are used to replace human workers.",
+      "translation": "将会有一个大的增长在失业人数上，如果大量机器人被使用来代替人类工人的话。",
+      "keyPhrases": [
+        "there be+数量主语+条件被动"
+      ],
+      "note": "there will be引出现象；increase in数量主语；if条件从句按将来真实条件用现在时被动are used。",
+      "sourceRef": "ZZNing写作语法 · 强化4+3句子翻译练习.docx B5"
+    },
+    {
+      "id": "writing-grammar-g43-03",
+      "order": 3,
+      "cue": "患有相同疾病的人们可以创建一个虚拟社区，在社区里他们可以分享关于抗击疾病的故事。",
+      "english": "People with the same illness can create a virtual community where they can share stories about fighting the disease.",
+      "translation": "患有相同疾病的人们可以创建一个虚拟社区，在社区里他们可以分享关于抗击疾病的故事。",
+      "keyPhrases": [
+        "名词后置修饰+地点定语从句"
+      ],
+      "note": "with/定语从句修饰people；where或in which指community这一分享场所；it明确指疾病。",
+      "sourceRef": "ZZNing写作语法 · 强化4+3句子翻译练习.docx B7"
+    },
+    {
+      "id": "writing-grammar-g43-04",
+      "order": 4,
+      "cue": "英国和美国的牛肉消费量有极大的差距。",
+      "english": "There is a considerable difference in beef consumption between the UK and the US.",
+      "translation": "英国和美国的牛肉消费量有极大的差距。",
+      "keyPhrases": [
+        "差异+不可数名词"
+      ],
+      "note": "difference in某指标、between A and B；beef不可数，不能number of beef。",
+      "sourceRef": "ZZNing写作语法 · 强化4+3句子翻译练习.docx B9"
+    },
+    {
+      "id": "writing-grammar-g43-05",
+      "order": 5,
+      "cue": "60岁以上的人口的比率经历了明显的增长在大部分发达国家。",
+      "english": "The proportion of people aged 60 and over has increased markedly in most developed countries.",
+      "translation": "60岁以上的人口的比率经历了明显的增长在大部分发达国家。",
+      "keyPhrases": [
+        "比例主语+年龄修饰"
+      ],
+      "note": "主语核心proportion单数；aged后置修饰；has increased为无明确过去时间的可选时态。",
+      "sourceRef": "ZZNing写作语法 · 强化4+3句子翻译练习.docx B11"
+    },
+    {
+      "id": "writing-grammar-g43-06",
+      "order": 6,
+      "cue": "通过参加社区服务所获得的实用技能帮助年轻人为将来的生活和工作做好准备。",
+      "english": "Practical skills acquired through community service help young people prepare for their future lives and careers.",
+      "translation": "通过参加社区服务所获得的实用技能帮助年轻人为将来的生活和工作做好准备。",
+      "keyPhrases": [
+        "过去分词修饰+复数主语"
+      ],
+      "note": "skills被获得，用acquired或that...acquire；skills复数谓语help；help somebody (to) do。",
+      "sourceRef": "ZZNing写作语法 · 强化4+3句子翻译练习.docx B13"
+    },
+    {
+      "id": "writing-grammar-gmod-01",
+      "order": 7,
+      "cue": "1. 和父母住在一起的年轻人能节省很多钱。",
+      "english": "Young people who live with their parents can save a lot of money.",
+      "translation": "1. 和父母住在一起的年轻人能节省很多钱。",
+      "keyPhrases": [
+        "who从句与-ing"
+      ],
+      "note": "who live主动定语从句可缩为living；不是lived with。",
+      "sourceRef": "ZZNing写作语法 · 修饰名词翻译练习.docx B2"
+    },
+    {
+      "id": "writing-grammar-gmod-02",
+      "order": 8,
+      "cue": "2. 父母抽烟的孩子有很大可能培养相同的习惯。",
+      "english": "Children whose parents smoke are very likely to develop the same habit.",
+      "translation": "2. 父母抽烟的孩子有很大可能培养相同的习惯。",
+      "keyPhrases": [
+        "whose从句"
+      ],
+      "note": "whose表示所属，后接parents；children复数are；develop a habit。",
+      "sourceRef": "ZZNing写作语法 · 修饰名词翻译练习.docx B6"
+    },
+    {
+      "id": "writing-grammar-gmod-03",
+      "order": 9,
+      "cue": "3. 花在食物上的钱占到家庭支出的最大比例。(需要用从句和分词两种方式分别翻译)",
+      "english": "The money that is spent on food accounts for the largest proportion of household expenditure. / The money spent on food accounts for the largest proportion of household expenditure.",
+      "translation": "3. 花在食物上的钱占到家庭支出的最大比例。(需要用从句和分词两种方式分别翻译)",
+      "keyPhrases": [
+        "被动定从与过去分词"
+      ],
+      "note": "本题明确要求两种：that is spent与spent；money不可数核心单数，accounts。",
+      "sourceRef": "ZZNing写作语法 · 修饰名词翻译练习.docx B10"
+    },
+    {
+      "id": "writing-grammar-gmod-04",
+      "order": 10,
+      "cue": "4. 使用化石燃料的汽车数量远远大于使用新能源的汽车数量。",
+      "english": "The number of cars that run on fossil fuels is far greater than that of cars powered by alternative energy sources.",
+      "translation": "4. 使用化石燃料的汽车数量远远大于使用新能源的汽车数量。",
+      "keyPhrases": [
+        "可比主语+that of"
+      ],
+      "note": "比较number与number，所以that of；cars自身比较则more cars than cars；主语number单数is。",
+      "sourceRef": "ZZNing写作语法 · 修饰名词翻译练习.docx B15"
+    },
+    {
+      "id": "writing-grammar-gmod-05",
+      "order": 11,
+      "cue": "5. 国家之间的文化差异导致了游客对当地人产生偏见(prejudice/bias)。",
+      "english": "Cultural differences between countries lead tourists to develop prejudices against local people.",
+      "translation": "5. 国家之间的文化差异导致了游客对当地人产生偏见(prejudice/bias)。",
+      "keyPhrases": [
+        "介词短语修饰+lead to"
+      ],
+      "note": "between countries后置修饰differences；lead sb to do/lead to名词或-ing；prejudice/bias against。",
+      "sourceRef": "ZZNing写作语法 · 修饰名词翻译练习.docx B20"
+    },
+    {
+      "id": "writing-grammar-gmod-06",
+      "order": 12,
+      "cue": "6. 在意大利65岁以上的人口占到最大比例。",
+      "english": "People aged 65 and over make up the largest proportion of the population in Italy.",
+      "translation": "6. 在意大利65岁以上的人口占到最大比例。",
+      "keyPhrases": [
+        "年龄分词修饰+比例"
+      ],
+      "note": "第一句是意大利国内年龄组比较；第二句是跨国家比较。这两句并非同义，必须看图/问清含义。",
+      "sourceRef": "ZZNing写作语法 · 修饰名词翻译练习.docx B24"
+    },
+    {
+      "id": "writing-grammar-gmod-07",
+      "order": 13,
+      "cue": "7. 我们可以看到，在发达国家作为科学家和技术人员的人的数量经历了一个明显的增长。",
+      "english": "We can see that the number of people working as scientists and technicians has increased significantly in developed countries.",
+      "translation": "7. 我们可以看到，在发达国家作为科学家和技术人员的人的数量经历了一个明显的增长。",
+      "keyPhrases": [
+        "分词后置修饰+数量主语"
+      ],
+      "note": "working as=who work as；number核心单数has；scientists与technicians并列。",
+      "sourceRef": "ZZNing写作语法 · 修饰名词翻译练习.docx B28"
+    },
+    {
+      "id": "writing-grammar-gmod-08",
+      "order": 14,
+      "cue": "8. 积极参加社区服务的青少年能够获得更多的实用技能比那些把大部分时间花在打游戏上的孩子。",
+      "english": "Teenagers who actively participate in community service can gain more practical skills than those who spend most of their time playing video games.",
+      "translation": "8. 积极参加社区服务的青少年能够获得更多的实用技能比那些把大部分时间花在打游戏上的孩子。",
+      "keyPhrases": [
+        "两组定语修饰+those"
+      ],
+      "note": "those替代teenagers保持人比人；spend time doing/on；more...than完整比较。",
+      "sourceRef": "ZZNing写作语法 · 修饰名词翻译练习.docx B32"
+    },
+    {
+      "id": "writing-grammar-gmod-09",
+      "order": 15,
+      "cue": "9. 想要学习英语的人可以在互联网上免费学习通过浏览像YouTube一类的网站。",
+      "english": "People who want to learn English can study online for free by visiting websites such as YouTube.",
+      "translation": "9. 想要学习英语的人可以在互联网上免费学习通过浏览像YouTube一类的网站。",
+      "keyPhrases": [
+        "who/分词修饰+方式介词"
+      ],
+      "note": "by doing表达方式；such as给实例；for free/free of charge。",
+      "sourceRef": "ZZNing写作语法 · 修饰名词翻译练习.docx B33"
+    },
+    {
+      "id": "writing-grammar-gmod-10",
+      "order": 16,
+      "cue": "10. 不给孩子零花钱的父母们认为零花钱会带来很多负面影响。",
+      "english": "Parents who do not give their children pocket money believe that it can have many negative effects.",
+      "translation": "10. 不给孩子零花钱的父母们认为零花钱会带来很多负面影响。",
+      "keyPhrases": [
+        "定语从句+宾语从句"
+      ],
+      "note": "parents带who定语仍是主语；believe后宾语从句；it需明确指pocket money。",
+      "sourceRef": "ZZNing写作语法 · 修饰名词翻译练习.docx B35"
+    },
+    {
+      "id": "writing-grammar-gcla-01",
+      "order": 17,
+      "cue": "没有网络，我们就无法如此轻松地保持联系。",
+      "english": "Without the internet, we could not keep in contact with each other so easily.",
+      "translation": "没有网络，我们就无法如此轻松地保持联系。",
+      "keyPhrases": [
+        "介词短语与条件从句"
+      ],
+      "note": "without接名词；if引完整条件分句，不混成if without。",
+      "sourceRef": "ZZNing写作语法 · 从句改错练习.docx B3"
+    },
+    {
+      "id": "writing-grammar-gcla-02",
+      "order": 18,
+      "cue": "意味着我们可以解决能源短缺的问题。",
+      "english": "It means that we can solve the problem of energy shortages.",
+      "translation": "意味着我们可以解决能源短缺的问题。",
+      "keyPhrases": [
+        "宾语从句主语完整"
+      ],
+      "note": "means后宾语从句缺主语，补we只是一个可能；that可省。",
+      "sourceRef": "ZZNing写作语法 · 从句改错练习.docx B5"
+    },
+    {
+      "id": "writing-grammar-gcla-03",
+      "order": 19,
+      "cue": "政府应该做的是提高快餐税收。",
+      "english": "What the government should do is raise taxes on fast food.",
+      "translation": "政府应该做的是提高快餐税收。",
+      "keyPhrases": [
+        "what主语结构"
+      ],
+      "note": "what从句整体充当主语；不是把两个谓语直接接在一起；is后to可保留/省略。",
+      "sourceRef": "ZZNing写作语法 · 从句改错练习.docx B7"
+    },
+    {
+      "id": "writing-grammar-gcla-04",
+      "order": 20,
+      "cue": "如果年轻人想找到一份好工作，他们应该接受尽可能多的教育。",
+      "english": "If young people want to find a good job, they should get as much education as possible.",
+      "translation": "如果年轻人想找到一份好工作，他们应该接受尽可能多的教育。",
+      "keyPhrases": [
+        "条件从句完整"
+      ],
+      "note": "if want缺主语；as much education as possible语序。",
+      "sourceRef": "ZZNing写作语法 · 从句改错练习.docx B9"
+    },
+    {
+      "id": "writing-grammar-gcla-05",
+      "order": 21,
+      "cue": "如果贫穷国家在教育上投入更多资金，他们可以改善自己的状况。",
+      "english": "If poor countries invest more money in education, they can improve their situation.",
+      "translation": "如果贫穷国家在教育上投入更多资金，他们可以改善自己的状况。",
+      "keyPhrases": [
+        "主从边界"
+      ],
+      "note": "if...教育是从句，主句还需they；不能把can裸接在从句后。",
+      "sourceRef": "ZZNing写作语法 · 从句改错练习.docx B11"
+    },
+    {
+      "id": "writing-grammar-gcla-06",
+      "order": 22,
+      "cue": "和父母住在一起的年轻人可以节省很多钱。",
+      "english": "Young people who live with their parents can save a lot of money.",
+      "translation": "和父母住在一起的年轻人可以节省很多钱。",
+      "keyPhrases": [
+        "删除重复主语"
+      ],
+      "note": "who从句属于主语修饰，they重复主语要删。",
+      "sourceRef": "ZZNing写作语法 · 从句改错练习.docx B13"
+    },
+    {
+      "id": "writing-grammar-gcla-07",
+      "order": 23,
+      "cue": "政府应该分担高等教育的成本，因为整个社会从中受益匪浅。",
+      "english": "The government should share the cost of higher education because society as a whole benefits greatly from it.",
+      "translation": "政府应该分担高等教育的成本，因为整个社会从中受益匪浅。",
+      "keyPhrases": [
+        "原因从句不是句子碎片"
+      ],
+      "note": "because从句不能当此处独立完整句；society as a whole更自然。",
+      "sourceRef": "ZZNing写作语法 · 从句改错练习.docx B15"
+    },
+    {
+      "id": "writing-grammar-gcla-08",
+      "order": 24,
+      "cue": "教师工资低，这意味着年轻教师无法满足日益增长的收入需求。",
+      "english": "A teaching job pays a low salary, which means that young teachers cannot meet their growing needs on their incomes.",
+      "translation": "教师工资低，这意味着年轻教师无法满足日益增长的收入需求。",
+      "keyPhrases": [
+        "非限定which与逗号拼接"
+      ],
+      "note": "非限定性从句接整个前句用which，不用逗号that；也可分句加This。",
+      "sourceRef": "ZZNing写作语法 · 从句改错练习.docx B17"
+    },
+    {
+      "id": "writing-grammar-gcla-09",
+      "order": 25,
+      "cue": "来自富裕家庭的孩子很可能在物质上被宠坏。",
+      "english": "Children who come from rich families are likely to be spoiled materially.",
+      "translation": "来自富裕家庭的孩子很可能在物质上被宠坏。",
+      "keyPhrases": [
+        "定语从句谓语"
+      ],
+      "note": "who从句需要come/are谓语；不需要从句时可直接from。",
+      "sourceRef": "ZZNing写作语法 · 从句改错练习.docx B19"
+    },
+    {
+      "id": "writing-grammar-gcla-10",
+      "order": 26,
+      "cue": "大学毕业参加工作后，一些年轻人仍然与父母住在一起。",
+      "english": "After graduating from university and starting work, some young people still live with their parents.",
+      "translation": "大学毕业参加工作后，一些年轻人仍然与父母住在一起。",
+      "keyPhrases": [
+        "after与省略结构"
+      ],
+      "note": "after介词+-ing，两个动词并列同形；或after连词+完整主谓。",
+      "sourceRef": "ZZNing写作语法 · 从句改错练习.docx B21"
+    },
+    {
+      "id": "writing-grammar-gcla-11",
+      "order": 27,
+      "cue": "由于很多人严重依赖电脑和手机，人们的工作和社交方式发生了很大变化。",
+      "english": "Because many people rely heavily on their computers and mobile phones, the way people work and socialise has changed greatly.",
+      "translation": "由于很多人严重依赖电脑和手机，人们的工作和社交方式发生了很大变化。",
+      "keyPhrases": [
+        "because与due to"
+      ],
+      "note": "due to后名词/名词化结构；because后从句；the way作单数核心has。",
+      "sourceRef": "ZZNing写作语法 · 从句改错练习.docx B23"
+    },
+    {
+      "id": "writing-grammar-gcla-12",
+      "order": 28,
+      "cue": "关于孩子应该送去寄宿学校还是走读学校一直存在很多争论。",
+      "english": "There have been many debates about whether children should be sent to boarding schools or day schools.",
+      "translation": "关于孩子应该送去寄宿学校还是走读学校一直存在很多争论。",
+      "keyPhrases": [
+        "whether名词从句"
+      ],
+      "note": "介词后讨论两选项用whether；不是about直接加陈述式children should。",
+      "sourceRef": "ZZNing写作语法 · 从句改错练习.docx B25"
+    },
+    {
+      "id": "writing-grammar-gcla-13",
+      "order": 29,
+      "cue": "花在艺术教育上的钱所带来的好处远远超出我们的想象。",
+      "english": "The money which is spent on art education brings far more benefits than we can imagine.",
+      "translation": "花在艺术教育上的钱所带来的好处远远超出我们的想象。",
+      "keyPhrases": [
+        "被动定语从句"
+      ],
+      "note": "钱被花，用is spent；省which is可用过去分词；money核心单数brings。",
+      "sourceRef": "ZZNing写作语法 · 从句改错练习.docx B27"
+    },
+    {
+      "id": "writing-grammar-gcla-14",
+      "order": 30,
+      "cue": "随手准备的食物对人体健康有害。",
+      "english": "The food that is readily prepared is harmful to people’s health.",
+      "translation": "随手准备的食物对人体健康有害。",
+      "keyPhrases": [
+        "句子碎片与主句谓语"
+      ],
+      "note": "原文B30已经给出第一句的合并改正：定语从句只是主语的一部分，补主句谓语is；另一句为教练更自然但语义较弱的改写。",
+      "sourceRef": "ZZNing写作语法 · 从句改错练习.docx B29"
+    },
+    {
+      "id": "writing-grammar-gcla-15",
+      "order": 31,
+      "cue": "随着科技的发展，人们的出行变得非常方便。",
+      "english": "With the development of technology, it has become very convenient for people to travel.",
+      "translation": "随着科技的发展，人们的出行变得非常方便。",
+      "keyPhrases": [
+        "with/as区分"
+      ],
+      "note": "with介词+名词；as连词+主谓；原as the development缺谓语。",
+      "sourceRef": "ZZNing写作语法 · 从句改错练习.docx B32"
+    },
+    {
+      "id": "writing-grammar-gcla-16",
+      "order": 32,
+      "cue": "他们可以学习自己擅长的科目。",
+      "english": "They can study the subjects that they are good at.",
+      "translation": "他们可以学习自己擅长的科目。",
+      "keyPhrases": [
+        "先行词与what"
+      ],
+      "note": "已有先行词lessons/subjects，定语用that/which不再用what；subjects通常比lessons更符合学科含义。",
+      "sourceRef": "ZZNing写作语法 · 从句改错练习.docx B34"
+    },
+    {
+      "id": "writing-grammar-gpos-01",
+      "order": 33,
+      "cue": "很明显，男性花在观看新闻节目上的时间更多。",
+      "english": "It is obvious that men spent more time watching news programmes.",
+      "translation": "很明显，男性花在观看新闻节目上的时间更多。",
+      "keyPhrases": [
+        "形容词与副词"
+      ],
+      "note": "is后表语形容词obvious；句首评价副词Obviously；过去事实可保留spent。",
+      "sourceRef": "ZZNing写作语法 · 词性改错练习.docx B1"
+    },
+    {
+      "id": "writing-grammar-gpos-02",
+      "order": 34,
+      "cue": "汽车数量急剧增加。",
+      "english": "There was a dramatic increase in the number of cars.",
+      "translation": "汽车数量急剧增加。",
+      "keyPhrases": [
+        "名词修饰与动词修饰"
+      ],
+      "note": "名词increase前用dramatic；动词increased用dramatically。",
+      "sourceRef": "ZZNing写作语法 · 词性改错练习.docx B3"
+    },
+    {
+      "id": "writing-grammar-gpos-03",
+      "order": 35,
+      "cue": "越来越多的人选择住在市中心以外的地方。",
+      "english": "An increasing number of people choose to live outside the city centre.",
+      "translation": "越来越多的人选择住在市中心以外的地方。",
+      "keyPhrases": [
+        "分词形容词+数量主语"
+      ],
+      "note": "an increasing number of表示越来越多的人，谓语choose复数；the number核心单数is。",
+      "sourceRef": "ZZNing写作语法 · 词性改错练习.docx B5"
+    },
+    {
+      "id": "writing-grammar-gpos-04",
+      "order": 36,
+      "cue": "20年间食品成本显着增加。",
+      "english": "The cost of food increased significantly during the 20-year period.",
+      "translation": "20年间食品成本显着增加。",
+      "keyPhrases": [
+        "副词"
+      ],
+      "note": "动词用副词significantly；名词用形容词significant；20-year作定语year单数。",
+      "sourceRef": "ZZNing写作语法 · 词性改错练习.docx B7"
+    },
+    {
+      "id": "writing-grammar-gpos-05",
+      "order": 37,
+      "cue": "我非常同意这个观点。",
+      "english": "I truly agree with this opinion.",
+      "translation": "我非常同意这个观点。",
+      "keyPhrases": [
+        "副词与自然搭配"
+      ],
+      "note": "true形容词改truly副词；表达同意程度strongly/completely更自然。",
+      "sourceRef": "ZZNing写作语法 · 词性改错练习.docx B9"
+    },
+    {
+      "id": "writing-grammar-gpos-06",
+      "order": 38,
+      "cue": "人们应该保持健康的饮食习惯。",
+      "english": "People should maintain a healthy diet.",
+      "translation": "人们应该保持健康的饮食习惯。",
+      "keyPhrases": [
+        "名词与形容词"
+      ],
+      "note": "diet名词前用healthy，不用health；maintain/have搭配比keep更稳。",
+      "sourceRef": "ZZNing写作语法 · 词性改错练习.docx B11"
+    },
+    {
+      "id": "writing-grammar-gpos-07",
+      "order": 39,
+      "cue": "幸福对于各个年龄段的人来说都非常重要。",
+      "english": "Happiness is very important to people of all ages.",
+      "translation": "幸福对于各个年龄段的人来说都非常重要。",
+      "keyPhrases": [
+        "名词/动名词主语"
+      ],
+      "note": "名词happiness或动名词being happy作主语；happy不能直接这样作主语。",
+      "sourceRef": "ZZNing写作语法 · 词性改错练习.docx B13"
+    },
+    {
+      "id": "writing-grammar-gpos-08",
+      "order": 40,
+      "cue": "从雇主那里获得积极的反馈有助于幸福。",
+      "english": "Getting positive feedback from employers can contribute to happiness.",
+      "translation": "从雇主那里获得积极的反馈有助于幸福。",
+      "keyPhrases": [
+        "形容词+不可数名词"
+      ],
+      "note": "feedback前形容词positive；to后名词happiness；feedback不可数；后句是自然意译。",
+      "sourceRef": "ZZNing写作语法 · 词性改错练习.docx B15"
+    },
+    {
+      "id": "writing-grammar-gpos-09",
+      "order": 41,
+      "cue": "政府应该分担高等教育的费用，因为社会从大学教育中受益匪浅。",
+      "english": "The government should share the cost of higher education because society benefits greatly from university education.",
+      "translation": "政府应该分担高等教育的费用，因为社会从大学教育中受益匪浅。",
+      "keyPhrases": [
+        "连接词+词性"
+      ],
+      "note": "because+从句；because of+名词；society泛指不加the；benefits动词需greatly副词。",
+      "sourceRef": "ZZNing写作语法 · 词性改错练习.docx B17"
+    },
+    {
+      "id": "writing-grammar-gpos-10",
+      "order": 42,
+      "cue": "传统的教学方式将被科技所取代，包括互联网和电脑。",
+      "english": "Traditional ways of teaching will be replaced by technology, including the internet and computers.",
+      "translation": "传统的教学方式将被科技所取代，包括互联网和电脑。",
+      "keyPhrases": [
+        "词类与被动"
+      ],
+      "note": "instead of是介词短语，不是过去分词；被动be replaced by。",
+      "sourceRef": "ZZNing写作语法 · 词性改错练习.docx B19"
+    },
+    {
+      "id": "writing-grammar-gpos-11",
+      "order": 43,
+      "cue": "随着科技的发展，出行变得异常方便。",
+      "english": "With the development of technology, it has become incredibly convenient to travel.",
+      "translation": "随着科技的发展，出行变得异常方便。",
+      "keyPhrases": [
+        "三层词性"
+      ],
+      "note": "with+名词/as+主谓；become后形容词convenient；incredibly副词修饰形容词。",
+      "sourceRef": "ZZNing写作语法 · 词性改错练习.docx B21"
+    },
+    {
+      "id": "writing-grammar-gpos-12",
+      "order": 44,
+      "cue": "人们需要与邻居有更多的沟通。",
+      "english": "People need to communicate more with their neighbours.",
+      "translation": "人们需要与邻居有更多的沟通。",
+      "keyPhrases": [
+        "不定式与名词宾语"
+      ],
+      "note": "need to后动词communicate；need直接接名词communication也是完整结构。",
+      "sourceRef": "ZZNing写作语法 · 词性改错练习.docx B23"
+    },
+    {
+      "id": "writing-grammar-gsub-01",
+      "order": 45,
+      "cue": "把空闲时间花在电脑游戏上的孩子更容易患上肥胖症。---主语被修饰",
+      "english": "Children who spend their free time playing computer games are more likely to become obese.",
+      "translation": "把空闲时间花在电脑游戏上的孩子更容易患上肥胖症。---主语被修饰",
+      "keyPhrases": [
+        "带修饰主语"
+      ],
+      "note": "主语核心children复数are；who spend修饰；be likely to+原形，不是be easy to suffer。",
+      "sourceRef": "ZZNing写作语法 · 主语多样性练习.docx B4"
+    },
+    {
+      "id": "writing-grammar-gsub-02",
+      "order": 46,
+      "cue": "提供每个孩子接受教育的机会花费政府很多钱。---长动名词做主语",
+      "english": "Providing every child with access to education costs the government a great deal of money.",
+      "translation": "提供每个孩子接受教育的机会花费政府很多钱。---长动名词做主语",
+      "keyPhrases": [
+        "长动名词主语"
+      ],
+      "note": "动名词整个主语单数costs；provide sb with sth；cost sb money。",
+      "sourceRef": "ZZNing写作语法 · 主语多样性练习.docx B6"
+    },
+    {
+      "id": "writing-grammar-gsub-03",
+      "order": 47,
+      "cue": "是否一栋老建筑应该被拆掉取决于它的历史和艺术价值。---疑问句做主语从句",
+      "english": "Whether an old building should be demolished depends on its historical and artistic value.",
+      "translation": "是否一栋老建筑应该被拆掉取决于它的历史和艺术价值。---疑问句做主语从句",
+      "keyPhrases": [
+        "whether主语从句"
+      ],
+      "note": "whether从句用陈述语序an old building should；整个主语单数depends；its指建筑。",
+      "sourceRef": "ZZNing写作语法 · 主语多样性练习.docx B8"
+    },
+    {
+      "id": "writing-grammar-gsub-04",
+      "order": 48,
+      "cue": "政府应该做的是对不健康食物和饮料征收高税。---疑问句做主语从句",
+      "english": "What the government should do is impose high taxes on unhealthy food and drinks.",
+      "translation": "政府应该做的是对不健康食物和饮料征收高税。---疑问句做主语从句",
+      "keyPhrases": [
+        "what主语结构"
+      ],
+      "note": "what从句主语；is (to) do；impose/levy taxes on。",
+      "sourceRef": "ZZNing写作语法 · 主语多样性练习.docx B10"
+    },
+    {
+      "id": "writing-grammar-gsub-05",
+      "order": 49,
+      "cue": "政府不可能给每个年轻人提供免费的大学教育。---用It is结构来写",
+      "english": "It is impossible for the government to provide every young person with free university education.",
+      "translation": "政府不可能给每个年轻人提供免费的大学教育。---用It is结构来写",
+      "keyPhrases": [
+        "it形式主语"
+      ],
+      "note": "it形式主语；for sb to do；provide A with B或offer B to A。",
+      "sourceRef": "ZZNing写作语法 · 主语多样性练习.docx B12"
+    },
+    {
+      "id": "writing-grammar-gsub-06",
+      "order": 50,
+      "cue": "利用传统文化和风俗来挣游客的钱有助于本地人继承这些传统生活方式。---长动名词做主语",
+      "english": "Using traditional culture and customs to earn money from tourists helps local people preserve these traditional ways of life.",
+      "translation": "利用传统文化和风俗来挣游客的钱有助于本地人继承这些传统生活方式。---长动名词做主语",
+      "keyPhrases": [
+        "长动名词主语"
+      ],
+      "note": "动名词主语单数helps；earn money from；preserve/maintain对应传承保留，比inherit ways of life更自然。",
+      "sourceRef": "ZZNing写作语法 · 主语多样性练习.docx B14"
+    },
+    {
+      "id": "writing-grammar-gsub-07",
+      "order": 51,
+      "cue": "想要对环保做贡献的人必须牺牲自己的舒服和便利生活方式。---主语被修饰",
+      "english": "People who want to contribute to environmental protection must give up some of the comfort and convenience of their lifestyles.",
+      "translation": "想要对环保做贡献的人必须牺牲自己的舒服和便利生活方式。---主语被修饰",
+      "keyPhrases": [
+        "修饰主语+名词化"
+      ],
+      "note": "people主语带who/wishing修饰；contribute to名词；comfort/convenience不可数。",
+      "sourceRef": "ZZNing写作语法 · 主语多样性练习.docx B16"
+    },
+    {
+      "id": "writing-grammar-gsub-08",
+      "order": 52,
+      "cue": "快餐食物的过度消费(excessive consumption)是很多人遭受肥胖症的最主要原因。---抽象名词短语做主语",
+      "english": "Excessive consumption of fast food is the main reason why many people suffer from obesity.",
+      "translation": "快餐食物的过度消费(excessive consumption)是很多人遭受肥胖症的最主要原因。---抽象名词短语做主语",
+      "keyPhrases": [
+        "抽象名词主语"
+      ],
+      "note": "抽象名词consumption单数is；reason why；suffer from。",
+      "sourceRef": "ZZNing写作语法 · 主语多样性练习.docx B18"
+    },
+    {
+      "id": "writing-grammar-gsub-09",
+      "order": 53,
+      "cue": "邻居之间交流的缺乏是因为人们太忙而没有时间参加社区活动。---抽象名词短语做主语",
+      "english": "The lack of communication between neighbours is due to people being too busy to take part in community activities.",
+      "translation": "邻居之间交流的缺乏是因为人们太忙而没有时间参加社区活动。---抽象名词短语做主语",
+      "keyPhrases": [
+        "抽象名词主语+原因结构"
+      ],
+      "note": "lack of+名词主语；due to后名词化people being；because后从句；too...to。",
+      "sourceRef": "ZZNing写作语法 · 主语多样性练习.docx B20"
+    },
+    {
+      "id": "writing-grammar-gsub-10",
+      "order": 54,
+      "cue": "高中毕业之后就直接工作的年轻人能够早点经济独立并且积累更多工作经验。---主语被修饰",
+      "english": "Young people who start work immediately after leaving high school can become financially independent earlier and gain more work experience.",
+      "translation": "高中毕业之后就直接工作的年轻人能够早点经济独立并且积累更多工作经验。---主语被修饰",
+      "keyPhrases": [
+        "修饰主语+平行谓语"
+      ],
+      "note": "young people带who修饰；can管两个并列原形become/gain；experience工作经验不可数。",
+      "sourceRef": "ZZNing写作语法 · 主语多样性练习.docx B22"
+    }
+  ]
+}
