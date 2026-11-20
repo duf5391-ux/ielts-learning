@@ -162,7 +162,7 @@ $('#prompt-top').textContent=unit.supplementPrompt1;$('#prompt-bottom').textCont
 if (unit.part === 1) { $('#prompt-top').hidden = true; $('#prompt-bottom').hidden = true; }
 const timerDescription = $('#timer-dialog').querySelector('.pack-modal-desc');
 if (timerDescription) timerDescription.textContent = `写作 · Task ${unit.part} · 选择本次的计时方式。`;
-$('#answer').value=draft.answer;$('#answer').addEventListener('input',changed);renderMaterial();renderNotes();changed();layoutSplit();updateTimer();if(!started)openTimer();else closeTimer();
+$('#answer').value=draft.answer;$('#answer').addEventListener('input',changed);renderMaterial();renderNotes();changed();layoutSplit();updateTimer();document.querySelectorAll('[data-wait-for-unit]').forEach(button=>{button.disabled=false;button.removeAttribute('data-wait-for-unit');});$('#etm-title').textContent='设定时间';if(!started)openTimer();else closeTimer();
 window.addEventListener('pagehide',persist);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')persist();});document.addEventListener('keydown',event=>{if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='s'){event.preventDefault();persist();}});
 $('#nav-back').onclick=exitToDirectory;$('#nav-reload').onclick=()=>{persist();location.reload();};$('#window-menu').onclick=()=>{$('#window-menu-panel').hidden=!$('#window-menu-panel').hidden;$('#window-menu').setAttribute('aria-expanded',String(!$('#window-menu-panel').hidden));};
 $('#window-menu-exit').onclick=()=>$('#exit-button').click();$('#window-close').onclick=()=>$('#exit-button').click();

@@ -3,7 +3,7 @@
   "published_html_sha256": "2bfbef8408977655f75b8fa25cc3ae27f02a324cf95f4ffd3a98a6c2263bb83b",
   "save_fields": 4893,
   "published_files": 4862,
-  "total_bytes": 1067663122,
+  "total_bytes": 1067663493,
   "html_pages_checked": 17,
   "scripts_syntax_checked": 29,
   "dictionary": {
@@ -22165,8 +22165,8 @@
     },
     {
       "path": "writing/app.js",
-      "bytes": 21759,
-      "sha256": "4d2f950017b4ba4a5347ff87ce11b314e4648e137fb8b22250336fdae100f9b1"
+      "bytes": 21939,
+      "sha256": "fd0a912a49f8782375e9cf17d280e764136b7b8931d4eac7a81186dad8fc66a8"
     },
     {
       "path": "writing/assets/jiufen-writing/00a9d68a43cc82df63717adb.png",
@@ -22945,8 +22945,8 @@
     },
     {
       "path": "writing/index.html",
-      "bytes": 23940,
-      "sha256": "0ff9636083f9758e457b5a4bc537b2893519e7fe2e5a71aeafaecc909ac7a1d8"
+      "bytes": 24131,
+      "sha256": "aa23534f38a0daf00aa7db4ca2f0e6b1e0efab1a4cb841f352d8ee423fbfe66e"
     },
     {
       "path": "writing/modules/drafts.js",
