@@ -6,18 +6,18 @@ import {withJiufenListening,withJiufenHotlist,hotlistBatch,jiufenBatch,setJiufen
 import {initializeMotion} from './motion.js?v=33cd379debda';
 import {installHostBridge} from './host-bridge.js?v=33cd379debda';
 import {currentMixedQuestion} from './mixed-practice.js?v=33cd379debda';
-import {importMarkedBank} from './engine.js?v=synonyms-r6-20261116';
+import {importMarkedBank} from './engine.js?v=hotlist-submit-20261122';
 import {loadEnglishDictionary,englishMeaning} from './english-dictionary.js?v=33cd379debda';
 import {appearanceControl,initializeAppearance,refreshAppearance} from './appearance.js?v=33cd379debda';
 import {createTranslations,createTranslationView} from './translations.js?v=33cd379debda';
-import {ensureDailyPlan,createState,startSession,startGroupedSession,newWords,dueWords,unfinishedWords,getBankPending,prioritizeBankWords,compareBankWords,mergeStudyWords,importWordBank,act,getStats,getCurrentView,getSessionStatus} from './engine.js?v=synonyms-r6-20261116';
+import {ensureDailyPlan,createState,startSession,startGroupedSession,newWords,dueWords,unfinishedWords,getBankPending,prioritizeBankWords,compareBankWords,mergeStudyWords,importWordBank,act,getStats,getCurrentView,getSessionStatus} from './engine.js?v=hotlist-submit-20261122';
 import {createStore} from './storage.js?v=synonyms-r6-20261116';
 import {createAccount} from './account.js?v=33cd379debda';
 import {config} from './config.js?v=33cd379debda';
 import {createCorpus,corpusWithBank,rotateMemoryPassages,memorySnippet} from './corpus.js?v=33cd379debda';
 import {createLookup,wordTokens,normalizeLookupTerm} from './lookup.js?v=33cd379debda';
 import {importListening,listeningSelection,dictationQueue,createPronunciation,withListeningAudio,withAuthenticListening,authenticQuestion,authenticPracticeWords} from './listening.js?v=33cd379debda';
-import {listeningEntry,listeningPage,listeningLearning,listeningResults} from './listening-view.js?v=33cd379debda';
+import {listeningEntry,listeningPage,listeningLearning,listeningResults} from './listening-view.js?v=hotlist-submit-20261122';
 
 import {loadSynonymBook,isSynonymSession,categoryFromRoute,synonymWordsFor,synonymRound,isLegacySynonymSession,synonymCatalogue,synonymLearningContent} from './synonym-learning.js?v=synonyms-r6-20261116';
 
@@ -537,7 +537,32 @@ async function handle(action,el){const actionEpoch=identityEpoch;if(action==='di
  case'mixed-spell-skip':await update({type:'MIXED_REVEAL',wordId:id});if(actionEpoch===identityEpoch)await update({type:'MIXED_ANSWER',questionId:el.dataset.question,wordId:id});break;
  case'mixed-submit':{const input=document.querySelector('#mixed-input');if(!input?.value.trim()){toast('输入拼写后检查，或查看答案再练一次。');break;}await update({type:'MIXED_INPUT',value:input.value},true);if(actionEpoch===identityEpoch)await update({type:'MIXED_ANSWER',questionId:el.dataset.question,wordId:id});break;}
  case'mixed-next':await update({type:'MIXED_NEXT',questionId:el.dataset.question,wordId:id});break;
- case'spell-submit':{const input=document.querySelector('#spelling-input');if(state().session?.phase==='spelling'&&!state().session.spellingRevealed&&!(input?.value??state().session.spellingInput).trim()){const message='先输入你听到的词；不会拼可以点「不会拼，查看答案」。';const hint=document.querySelector('#listen-input-feedback');if(hint){hint.textContent=message;input?.setAttribute('aria-invalid','true');}else toast(isSynonymSession(state().session)?'输入这个表达后核对，也可以点击「看答案」。':'先输入拼写；也可以点击「不会拼」。');input?.focus();break;}if(input)await update({type:'SPELL_INPUT',value:input.value},true);if(actionEpoch!==identityEpoch)break;await update({type:'SPELL_SUBMIT',wordId:id});break;}case'spell-skip':await update({type:'SPELL_SKIP',wordId:id});break;
+ case'spell-submit':
+ case'spell-skip': {
+  const session=state().session;
+  const submitting=action==='spell-submit';
+  if(submitting){
+   const input=document.querySelector('#spelling-input');
+   if(session?.phase==='spelling'&&!session.spellingRevealed&&!(input?.value??session.spellingInput).trim()){
+    const hint=document.querySelector('#listen-input-feedback');
+    if(hint){
+     const original=authenticQuestion(view().word,session)?.promptType==='original-question';
+     hint.textContent=original?'填写答案后提交，也可以点「查看答案」。':'先输入你听到的词；不会拼可以点「不会拼，查看答案」。';
+     input?.setAttribute('aria-invalid','true');
+    }else toast(isSynonymSession(session)?'输入这个表达后核对，也可以点击「看答案」。':'先输入拼写；也可以点击「不会拼」。');
+    input?.focus();break;
+   }
+   if(input)await update({type:'SPELL_INPUT',value:input.value,sessionId:session?.id,wordId:id},true);
+  }
+  if(actionEpoch!==identityEpoch)break;
+  await update({type:submitting?'SPELL_SUBMIT':'SPELL_SKIP',sessionId:session?.id,wordId:id});
+  const current=state().session;
+  if(session?.mode==='dictation'&&!session.spellingRevealed&&current?.id===session.id&&
+     current.spellingIndex===session.spellingIndex&&current.spellingRevealed&&(listeningAudio.busy||listeningAudio.error)){
+   stopListeningAudio();render();
+  }
+  break;
+ }
  case'spell-next':stopListeningAudio();await update({type:'SPELL_NEXT',wordId:id});if(state().session?.mode==='dictation'&&state().session?.phase==='spelling')void playListening();break;case'retry-wrong':await update({type:'RETRY_WRONG'});break;case'continue':await update({type:'CONTINUE'});break;
  case'filter':filter=el.dataset.filter;render();break;
  case'spelling-word':closeDialog();await begin('spelling',[wordById(id)]);break;

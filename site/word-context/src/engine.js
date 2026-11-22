@@ -830,7 +830,12 @@ export function act(state, action, words, now = Date.now()) {
         case 'SPELL_SKIP':
           if (s.phase !== 'spelling' || s.spellingRevealed || !map.has(activeId)) return state;
           if (action.type === 'SPELL_SUBMIT' && !s.spellingInput.trim()) return state;
-          if(s.mode==='dictation'&&(!s.audioHeard||s.plan.listeningQuestions?.[activeId]&&!resolveAuthenticQuestion(map.get(activeId),s.plan.listeningQuestions[activeId])))return state;
+          if (s.mode === 'dictation') {
+            const pinnedId = s.plan.listeningQuestions?.[activeId];
+            const question = resolveAuthenticQuestion(map.get(activeId), pinnedId);
+            if (pinnedId && !question) return state;
+            if (!s.audioHeard && question?.promptType !== 'original-question') return state;
+          }
           submitSpelling(next, map.get(activeId), at, action.type === 'SPELL_SKIP'); break;
         case 'SPELL_NEXT':
           if (s.phase !== 'spelling' || !s.spellingRevealed) return state;

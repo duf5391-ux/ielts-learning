@@ -3,7 +3,7 @@
   "published_html_sha256": "2bfbef8408977655f75b8fa25cc3ae27f02a324cf95f4ffd3a98a6c2263bb83b",
   "save_fields": 4893,
   "published_files": 4862,
-  "total_bytes": 1067663493,
+  "total_bytes": 1067664309,
   "html_pages_checked": 17,
   "scripts_syntax_checked": 29,
   "dictionary": {
@@ -19825,8 +19825,8 @@
     },
     {
       "path": "word-context/index.html",
-      "bytes": 1197,
-      "sha256": "70bde3479bf88950a77c88c6df35989ef4a1743793c59a442926aa7964cea5b8"
+      "bytes": 1199,
+      "sha256": "210e72143f0c04ec5051edae0340f80e89c8a525ee29edad903ce59a4dcd45e3"
     },
     {
       "path": "word-context/reading/aids.js",
@@ -21905,8 +21905,8 @@
     },
     {
       "path": "word-context/src/app.js",
-      "bytes": 102024,
-      "sha256": "128bd1b023f173e3cd663aca86cb1259ecdfcb135564186093fc993c5c11ad26"
+      "bytes": 102622,
+      "sha256": "e0d525750d5f9e17a612ef4eb757dfefd074ff5133e14f92a47fe0f2ea5d4a3b"
     },
     {
       "path": "word-context/src/appearance.css",
@@ -21940,8 +21940,8 @@
     },
     {
       "path": "word-context/src/engine.js",
-      "bytes": 67812,
-      "sha256": "ebb556936ef8c6e52a082974d57ef1ed066a3a8b834170666755bb85618c8fa0"
+      "bytes": 67976,
+      "sha256": "4dbb03aac65983ecd59162876839de0c78bec2387513147a0cbec633555e4464"
     },
     {
       "path": "word-context/src/english-dictionary.js",
@@ -22005,8 +22005,8 @@
     },
     {
       "path": "word-context/src/listening-view.js",
-      "bytes": 18672,
-      "sha256": "6b64d2e73a7f5ba81ec491985465dd9bcf832fb491caf1ad12ecdff1f4d48661"
+      "bytes": 18724,
+      "sha256": "aa9a0822baa98e421035b210a5af1a0444e4db3bef2244cd1455eb1228ab6da0"
     },
     {
       "path": "word-context/src/listening-word-status.js",
