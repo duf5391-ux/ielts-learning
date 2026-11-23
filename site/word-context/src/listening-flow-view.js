@@ -49,12 +49,12 @@ function recall(flow, heard) {
     ${button('检查拼写', 'flow-submit', !heard)}<p>Enter · 检查拼写</p>`;
 }
 
-export function listeningFlowView(state, catalog, audio) {
+export function listeningFlowView(state, catalog, audio, syncStatus = '') {
   const s = state.session, flow = s.newWordFlow;
   const word = catalog.find(w => w.id === flow.wordIds[flow.index]);
   const header = `<header class="learning-top">${button('← 听力必会单词', 'listen-back')}
     <span>已初测 ${flow.tested} 项 · 已学 ${flow.learned} / ${flow.quota} 项</span>
-    ${button(s.paused ? '继续这一轮' : '暂停', s.paused ? 'resume' : 'pause')}</header>`;
+    ${syncStatus}${button(s.paused ? '继续这一轮' : '暂停', s.paused ? 'resume' : 'pause')}</header>`;
   let body;
   if (s.paused) body = '<h1>已暂停</h1><p>继续后回到刚才的位置。</p>';
   else if (flow.phase === 'complete') {

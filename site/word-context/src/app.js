@@ -11,13 +11,13 @@ import {loadEnglishDictionary,englishMeaning} from './english-dictionary.js?v=33
 import {appearanceControl,initializeAppearance,refreshAppearance} from './appearance.js?v=33cd379debda';
 import {createTranslations,createTranslationView} from './translations.js?v=33cd379debda';
 import {ensureDailyPlan,createState,startSession,startGroupedSession,newWords,dueWords,unfinishedWords,getBankPending,prioritizeBankWords,compareBankWords,mergeStudyWords,importWordBank,act,getStats,getCurrentView,getSessionStatus} from './engine.js?v=hotlist-submit-20261122';
-import {createStore} from './storage.js?v=synonyms-r6-20261116';
+import {createStore} from './storage.js?v=sync-20261123';
 import {createAccount} from './account.js?v=33cd379debda';
 import {config} from './config.js?v=33cd379debda';
 import {createCorpus,corpusWithBank,rotateMemoryPassages,memorySnippet} from './corpus.js?v=33cd379debda';
 import {createLookup,wordTokens,normalizeLookupTerm} from './lookup.js?v=33cd379debda';
 import {importListening,listeningSelection,dictationQueue,createPronunciation,withListeningAudio,withAuthenticListening,authenticQuestion,authenticPracticeWords} from './listening.js?v=33cd379debda';
-import {listeningEntry,listeningPage,listeningLearning,listeningResults} from './listening-view.js?v=hotlist-submit-20261122';
+import {listeningEntry,listeningPage,listeningLearning,listeningResults} from './listening-view.js?v=sync-20261123';
 
 import {loadSynonymBook,isSynonymSession,categoryFromRoute,synonymWordsFor,synonymRound,isLegacySynonymSession,synonymCatalogue,synonymLearningContent} from './synonym-learning.js?v=synonyms-r6-20261116';
 
@@ -159,7 +159,7 @@ function openDialog(title,body,actions=''){dialog.innerHTML=`<div class="dialog-
 function closeDialog(){dialog.close();modalWordId=null;encounter=null;encounterRequest++;}
 function syncLabel(){return ({synced:'已自动同步',syncing:'正在自动同步',pending:'正在保存',offline:'已存本机 · 自动重试中','download-available':'云端已更新 · 结束编辑后接续',conflict:'记录有冲突'})[store?.syncStatus?.phase]||'同步记录';}
 function syncButton(){return accountSession.status==='signed-in'?`<button class="text-btn sync-status" data-action="sync">${esc(syncLabel())}</button>`:'';}
-function syncDialog(){openDialog('两台设备都有新记录','<p>本机和云端都有修改，已暂停覆盖。选择继续使用哪一份；另一份会作为副本保留在当前账号的导出记录中。</p>',button('导出全部记录','export')+button('继续用本机这份','sync-local')+button('使用云端这份','sync-cloud','primary'));}
+function syncDialog(){const revision=store.syncStatus.revision;openDialog('两台设备都有新记录','<p>本机和云端都有修改，已暂停覆盖。选择继续使用哪一份；另一份会作为副本保留在当前账号的导出记录中。</p>',button('导出全部记录','export')+button('继续用本机这份','sync-local','',`data-revision="${revision}"`)+button('使用云端这份','sync-cloud','primary',`data-revision="${revision}"`));}
 function accountLabel(){return accountSession.status==='signed-in'?'我的账号':accountSession.status==='checking'?'正在恢复账号…':accountSession.status==='unavailable'?'账号连接中…':'登录保存';}
 const navIcons={home:'<path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/>',book:'<path d="M12 5v16M3 4c4-1 7 0 9 2 2-2 5-3 9-2v15c-4-1-7 0-9 2-2-2-5-3-9-2Z"/>',listening:'<path d="M4 14v-3a8 8 0 0 1 16 0v3M4 12h3v8H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2Zm16 0h-3v8h3a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2Z"/>',bank:'<path d="M5 3h14v18l-7-4-7 4Z"/><path d="M9 9h6m-3-3v6"/>',stats:'<path d="M4 4v16h17M8 15v-4m5 4V7m5 8v-6"/>',settings:'<circle cx="12" cy="12" r="3"/><path d="M9 3h6l1 3 3 1 2 5-2 5-3 1-1 3H9l-1-3-3-1-2-5 2-5 3-1Z"/>'};
 const navSvg=name=>`<svg viewBox="0 0 24 24" aria-hidden="true">${navIcons[name]}</svg>`;
@@ -211,7 +211,7 @@ function passageCard(p,v,s,index){
  return `<article class="corpus-card ${hasFocus?'has-focus':''}" data-pid="${esc(p.id)}"><div class="corpus-card-heading"><span>${String(index+1).padStart(2,'0')} · ${esc(p.topics?.join(' / ')||'文章正文')}</span><span>${hasFocus?(p.isFragment?'原文片段':'原文例句'):'本组交叉语料'}</span></div><p class="passage" lang="en" data-pid="${esc(p.id)}">${paragraphMarkup(p,v.wordId,selected)}</p><div class="source-line"><button class="source-button" data-action="source" data-pid="${esc(p.memoryParentId||p.id)}">查看上下文 · ${esc(p.sourceLabel)} ↗</button><button class="icon-button" aria-label="朗读这段语料" data-action="speak-passage" data-pid="${esc(p.id)}"><svg viewBox="0 0 24 24">${icons.sound}</svg></button></div>${translationMarkup(p)}<p class="shared-terms">${hits.map(m=>`<span class="${m.wordId===v.wordId?'current':''}">${esc(wordById(m.wordId).term)}${v.revealed?' · '+esc(wordById(m.wordId).meaning):''}</span>`).join('')}</p></article>`;
 }
 function learning(){
- const s=state().session;if(!s)return home();if(s.mode==='dictation')return listeningLearning(state(),listeningWords,listeningAudio);const v=view();if(isSynonymSession(s))return `<div class="learning syn-learning">${learningTop(s,v)}${synonymLearningContent(synonymBook,state(),v)}</div>`;let content='';
+ const s=state().session;if(!s)return home();if(s.mode==='dictation')return listeningLearning(state(),listeningWords,listeningAudio,syncButton());const v=view();if(isSynonymSession(s))return `<div class="learning syn-learning">${learningTop(s,v)}${synonymLearningContent(synonymBook,state(),v)}</div>`;let content='';
  if(!lookupEngine&&s.queue.some(id=>state().wordBank?.[id]))content='<main class="loading">正在恢复个人词库的原文句子…</main>';
  else if(s.paused)content=`<main class="paused"><span class="eyebrow">TAKE A BREATH</span><h1>休息一下</h1><p>继续时，回到刚才的语料。</p>${button('继续学习','resume','primary')}</main>`;
  else if(s.phase==='complete')content=complete(s);
@@ -291,8 +291,30 @@ const flowController = createListeningFlowController({
 });
 document.addEventListener('keydown', guardComposition, true);
 document.addEventListener('keydown', flowController.keyboard, true);
+let composingEditor=null;
+document.addEventListener('compositionstart',event=>{composingEditor=event.target;});
+document.addEventListener('compositionend',()=>{composingEditor=null;});
+function canRestoreProgress(){
+ if(quietPending || composingEditor?.isConnected)return false;
+ const note=document.querySelector('#note-text');
+ if(note && dialog.open && note.value!==note.defaultValue)return false;
+ const input=document.querySelector('#spelling-input, #mixed-input');
+ if(!input || input.readOnly || input.disabled)return true;
+ const session=state().session;
+ const saved=input.id==='mixed-input'?session?.mixedInput:session?.newWordFlow?.input??session?.spellingInput;
+ return input.value===(saved??'');
+}
+function inputPrompt(s){
+ return s && JSON.stringify([s.id,s.phase,s.index,s.spellingIndex,s.spellingRound,s.spellingRevealed,
+   s.phase==='mixed'?currentMixedQuestion(s.mixedRound)?.id:null,s.newWordFlow?.index,s.newWordFlow?.phase]);
+}
 function render(){
  if(!store||quietPending>0&&!identityRenderPending)return;
+ if(route==='learn' && store.identity && store.ready===false){
+  const offline=store.syncStatus.phase==='offline';
+  app.innerHTML=shell('<main class="loading" role="status">'+(offline?'正在重连，连接恢复后会自动打开上次的题目。':'正在取回上次的题目…')+'</main>');
+  return;
+ }
  const canPreserveInput=!identityRenderPending,previousInput=document.querySelector('#spelling-input, #mixed-input');
  identityRenderPending=false;
  const focused=document.activeElement,choiceId=focused?.dataset?.listenChoice,selectionOpen=document.querySelector('.listen-selection')?.open;
@@ -323,14 +345,14 @@ function render(){
  const nextInput=document.querySelector('#spelling-input, #mixed-input');
  // A sync acknowledgement may replace the state object without changing the prompt.
  // Retain the live editor (including selection) only when its saved value agrees.
- if(canPreserveInput&&(scene||state().session?.phase==='mixed')&&sameScene&&previousInput&&nextInput&&previousInput.id===nextInput.id&&(previousInput.value===nextInput.value||focused===previousInput)&&previousInput.readOnly===nextInput.readOnly)nextInput.replaceWith(previousInput);
+ if(canPreserveInput&&(scene||state().session?.phase==='mixed')&&sameScene&&previousInput&&nextInput&&previousInput.id===nextInput.id&&previousInput.value===nextInput.value&&previousInput.readOnly===nextInput.readOnly)nextInput.replaceWith(previousInput);
  if(menuOpen&&sameScene){const menu=document.querySelector('.appearance');if(menu)menu.open=true;}
  const restoreFocus=choiceId?document.querySelector(`[data-listen-choice="${choiceId}"]`):menuOpen&&sameScene&&themeFocus?document.querySelector(themeFocus):null;
  if(restoreFocus)restoreFocus.focus({preventScroll:true});
  else if(active&&state().session?.phase==='mixed'&&!state().session?.paused)requestAnimationFrame(()=>{if(!dialog.open)document.querySelector('#mixed-input')?.focus();});
  else if(active&&state().session?.phase==='spelling'&&!state().session?.paused&&!menuOpen)requestAnimationFrame(()=>{if(!dialog.open&&!document.querySelector('.appearance[open]'))document.querySelector('#spelling-input')?.focus();});
 }
-async function update(action,quiet=false){if(action.type==='GRADE'){const list=activeParagraphs();action={...action,passageId:list[passagePage(list)]?.memoryParentId||list[passagePage(list)]?.id};}const beforeId=view().wordId,beforeIndex=state().session?.passageIndex;if(quiet)quietPending++;try{await store.update(s=>act(s,action,['MARK_UNKNOWN','MARK_KNOWN'].includes(action.type)?words:allStudyWords()));if(quiet)return;render();const current=view();if(state().session?.mode!=='dictation'&&state().settings.autoSpeak&&route==='learn'&&state().session?.phase==='memory'&&(beforeId!==current.wordId||beforeIndex!==state().session.passageIndex))speakCurrent(false);if(action.type==='REVEAL')requestAnimationFrame(()=>{const reader=document.querySelector('.reader');if(reader)reader.scrollTop=0;});}catch(error){toast(error.message);}finally{if(quiet)quietPending--;}}
+async function update(action,quiet=false){if(action.type==='GRADE'){const list=activeParagraphs();action={...action,passageId:list[passagePage(list)]?.memoryParentId||list[passagePage(list)]?.id};}const beforeId=view().wordId,beforeIndex=state().session?.passageIndex;const prompt=quiet?inputPrompt(state().session):null;if(quiet)quietPending++;try{await store.update(s=>quiet&&prompt!==inputPrompt(s.session)?s:act(s,action,['MARK_UNKNOWN','MARK_KNOWN'].includes(action.type)?words:allStudyWords()));if(quiet)return;render();const current=view();if(state().session?.mode!=='dictation'&&state().settings.autoSpeak&&route==='learn'&&state().session?.phase==='memory'&&(beforeId!==current.wordId||beforeIndex!==state().session.passageIndex))speakCurrent(false);if(action.type==='REVEAL')requestAnimationFrame(()=>{const reader=document.querySelector('.reader');if(reader)reader.scrollTop=0;});}catch(error){toast(error.message);}finally{if(quiet && --quietPending===0 && prompt!==inputPrompt(state().session))render();}}
 async function beginSynonyms(mode='learn',categoryId=categoryFromRoute(route),ids=null){
  const category=synonymBook.categories.find(c=>c.id===categoryId);
  if(!category){goto('synonyms');return;}
@@ -573,7 +595,7 @@ async function handle(action,el){const actionEpoch=identityEpoch;if(action==='di
  case'session-settings':closeDialog();await saveAnchor();if(actionEpoch!==identityEpoch)break;await update({type:'PAUSE'});if(actionEpoch===identityEpoch)goto('settings');break;
  case'end-session':{const back=state().session?.mode==='dictation'?'listening':'home';stopListeningAudio();closeDialog();await update({type:'CLOSE_SESSION'});goto(back);break;}
  case'history-detail':{const r=recordRuns().find(e=>e.id===el.dataset.id);if(!r)break;openDialog(names[r.mode],`<p class="subtle">${new Date(r.at).toLocaleString('zh-CN')} · ${recordStatus(r)}</p>${recordWordIds(r).map(wid=>`<p><strong>${esc(wordById(wid)?.term||wid)}</strong>　${esc(wordById(wid)?.meaning||'')}</p>`).join('')}`);break;}
- case'sync':if(store.syncStatus?.phase==='conflict'){syncDialog();break;}await store.sync();if(store.syncStatus?.phase==='conflict')syncDialog();else toast(syncLabel());break;case'sync-local':case'sync-cloud':{const expectedRevision=store.syncStatus?.revision;closeDialog();await store.sync({choice:action==='sync-local'?'local':'cloud',expectedRevision});if(store.syncStatus?.phase==='conflict')syncDialog();else toast(syncLabel());break;}case'export':exportRecords();break;case'print':printWords();break;case'account':accountDialog();break;
+ case'sync':if(store.syncStatus?.phase==='conflict'){syncDialog();break;}await store.sync();if(store.syncStatus?.phase==='conflict')syncDialog();else toast(syncLabel());break;case'sync-local':case'sync-cloud':{const expectedRevision=Number(el.dataset.revision);closeDialog();await store.sync({choice:action==='sync-local'?'local':'cloud',expectedRevision});if(store.syncStatus?.phase==='conflict')syncDialog();else toast(syncLabel());break;}case'export':exportRecords();break;case'print':printWords();break;case'account':accountDialog();break;
  case'send-code':{const msg=document.querySelector('#auth-message');el.disabled=true;try{const r=await account.sendCode(document.querySelector('#phone').value);openDialog('输入验证码',`<p class="subtle">验证码已发送至 ${esc(r.maskedPhone||r.phone)}</p><label class="field-label" for="code">短信验证码</label><input id="code" class="input" inputmode="numeric" autocomplete="one-time-code" placeholder="请输入验证码"><p id="auth-message" class="subtle"></p>`,button('返回','account')+button('登录','verify-code','primary'));}catch(e){msg.textContent=e.message;el.disabled=false;}break;}
  case'verify-code':el.disabled=true;try{await account.verifyCode(document.querySelector('#code').value);closeDialog();goto('home');toast('已登录，已切换到此账号的独立进度');}catch(e){document.querySelector('#auth-message').textContent=e.message;el.disabled=false;}break;
  case'refresh-account':await account.refresh();accountDialog();break;
@@ -633,8 +655,8 @@ try{
  try{const response=await fetch(new URL('../data/listening-affix.json',import.meta.url));if(!response.ok)throw Error('拼写规律表暂未加载');setJiufenAffixes(await response.json());}catch(error){listeningLoadError=[listeningLoadError,error.message].filter(Boolean).join(' ');}
  synonymBook=await loadSynonymBook();synonymWords=synonymBook.words;synonymLegacyWords=synonymBook.groups;
  await loadEnglishDictionary();
- let renderedState=null;
- store=createStore(allStudyWords(),(next,error)=>{if(error)toast(error.message);if(next!==renderedState){renderedState=next;render();}else{const label=document.querySelector('.sync-status');if(label)label.textContent=syncLabel();}},uid=>account.assertIdentity(uid),globalThis,(uid,action,operation)=>account.wordCloud(uid,action,operation),{canUseGuest:()=>accountSession.status==='guest',canRestore:()=>!dialog.open&&!['spelling-input','mixed-input'].includes(document.activeElement?.id)});
+ let renderedState=null,renderedReady=null,waitingPhase=null;
+ store=createStore(allStudyWords(),(next,error)=>{if(error)toast(error.message);const ready=store.ready,phase=ready?null:store.syncStatus.phase;if(next!==renderedState||ready!==renderedReady||phase!==waitingPhase){renderedState=next;renderedReady=ready;waitingPhase=phase;render();}else{const label=document.querySelector('.sync-status');if(label)label.textContent=syncLabel();}},uid=>account.assertIdentity(uid),globalThis,(uid,action,operation)=>account.wordCloud(uid,action,operation),{canUseGuest:()=>accountSession.status==='guest',canRestore:canRestoreProgress});
  account=createAccount();account.subscribe(snapshot=>{accountSession=snapshot;bridge?.ready();if(['signed-in','guest'].includes(snapshot.status)){const newUid=snapshot.status==='signed-in'?snapshot.user.uid:null;if((store.identity?.uid||null)!==newUid){identityEpoch++;bankSeedCount=0;stopListeningAudio();identityRenderPending=true;closeDialog();selectedScope=null;bankSearch='';store.setIdentity(newUid?{verified:true,uid:newUid}:null);}if(newUid){store.sync();if(listeningSeed)queueMicrotask(()=>applyListeningSeed().catch(e=>toast(e.message)));}if(bankSeed)queueMicrotask(()=>applyBankSeed());}if(store.identity&&['checking','unavailable','signed-in'].includes(snapshot.status)){const entry=document.querySelector('.account');if(entry)entry.textContent=accountLabel();}else render();if(dialog.open&&document.querySelector('#dialog-title')?.textContent==='恢复设备登录'&&snapshot.status==='signed-in')accountDialog();});
  render();await account.ready;if(bankSeed)await applyBankSeed();if(listeningSeed&&accountSession.status==='signed-in')await applyListeningSeed();if(Object.keys(state().wordBank||{}).length)ensureLookup().then(()=>render()).catch(e=>toast(e.message));
 }catch(error){app.innerHTML=`<div class="loading"><h1>暂时无法打开词本</h1><p>${esc(error.message)}</p><p>请通过本地启动器打开，或刷新重试。</p></div>`;}

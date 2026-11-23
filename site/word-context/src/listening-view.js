@@ -4,7 +4,7 @@ import {NEW_WORD_CONFIG} from './listening-config.js';
 import {listeningEntrySummary, refreshListeningCopy} from './listening-overview.js';
 import {hasListeningStudy} from './listening-word-status.js';
 import {listeningPacingMetric} from './listening-pacing.js';
-import {listeningFlowView, concealListeningSpellings} from './listening-flow-view.js';
+import {listeningFlowView, concealListeningSpellings} from './listening-flow-view.js?v=sync-20261123';
 import {jiufenBatch,jiufenAffixTable,jiufenSpellingNote,hotlistEntry} from './jiufen.js';
 import {appearanceControl} from './appearance.js';
 import {englishMeaning} from './english-dictionary.js';
@@ -69,15 +69,15 @@ export function listeningResults(attempts,catalog){
  const map=new Map(catalog.map(w=>[w.id,w]));
  return `<div class="listen-table-wrap"><table class="listen-results"><thead><tr><th>词语</th><th>你的拼写</th><th>结果</th></tr></thead><tbody>${attempts.map(r=>{const w=map.get(r.wordId);return `<tr><td><strong lang="en">${esc(w?.term)}</strong><small>${esc(w?.meaning)}</small></td><td lang="en">${esc(r.skipped?'未作答':r.input)}</td><td class="${r.correct?'listen-correct':'listen-wrong'}">${r.correct?'✓ 拼对':'待复习'}</td></tr>`;}).join('')}</tbody></table></div>`;
 }
-export function listeningLearning(state,catalog,audio={}){
+export function listeningLearning(state,catalog,audio={},syncStatus=''){
  if (state.session.newWordFlow && state.session.plan.listeningKind !== 'hotlist') {
-  return listeningFlowView(state, catalog, audio);
+  return listeningFlowView(state, catalog, audio, syncStatus);
  }
  const s=state.session,hot=s.plan.listeningKind==='hotlist',w=catalog.find(w=>w.id===(s.phase==='memory'?s.queue[s.index]:s.spellingQueue[s.spellingIndex]));
  const complete=s.phase==='complete',n=s.phase==='memory'?s.index+1:s.spellingIndex+1;
  const stage=s.phase==='memory'?0:s.phase==='spelling'?1:2;
  const remembered=Math.min(s.index,s.queue.length),written=new Set((s.spellingAttempts||[]).map(a=>a.wordId)).size;
- const top=`<header class="learning-top">${button('← 听力必会单词','listen-back')}<div class="listen-step">${hot?'七天热榜 · 原题填空':s.plan.listeningKind==='review'?'复习听写':'听力必会单词'}<small data-listening-progress>${complete?'本轮完成 · ':s.paused?'已暂停 · ':''}${hot?'':`已记忆 ${remembered} / ${s.queue.length} · `}已${hot?'作答':'听写'} ${written} / ${s.spellingQueue.length}</small></div><div class="listen-top-tools">${appearanceControl()}${complete||s.paused?'':button('暂停','pause')}</div></header><ol class="listen-stages" aria-label="本轮进度">${(hot?['填写答案','看结果']:['记一遍','听写','看结果']).map((label,j)=>{const i=hot?j+1:j;return `<li class="${i===stage?'current':i<stage?'done':''}" ${i===stage?'aria-current="step"':''}><b>${i<stage?'✓':j+1}</b>${label}</li>`;}).join('')}</ol>`;
+ const top=`<header class="learning-top">${button('← 听力必会单词','listen-back')}<div class="listen-step">${hot?'七天热榜 · 原题填空':s.plan.listeningKind==='review'?'复习听写':'听力必会单词'}<small data-listening-progress>${complete?'本轮完成 · ':s.paused?'已暂停 · ':''}${hot?'':`已记忆 ${remembered} / ${s.queue.length} · `}已${hot?'作答':'听写'} ${written} / ${s.spellingQueue.length}</small></div><div class="listen-top-tools">${syncStatus}${appearanceControl()}${complete||s.paused?'':button('暂停','pause')}</div></header><ol class="listen-stages" aria-label="本轮进度">${(hot?['填写答案','看结果']:['记一遍','听写','看结果']).map((label,j)=>{const i=hot?j+1:j;return `<li class="${i===stage?'current':i<stage?'done':''}" ${i===stage?'aria-current="step"':''}><b>${i<stage?'✓':j+1}</b>${label}</li>`;}).join('')}</ol>`;
  if(s.paused)return `<div class="learning listening-learning">${top}<main class="listen-card"><h1>已暂停</h1><p>继续后回到刚才的位置。</p>${button('继续这一轮','resume',true)}</main></div>`;
  if (complete) return renderCompletion(s, top, listeningResults(s.spellingAttempts, catalog));
  if(!w)return `<div class="learning listening-learning">${top}<main class="listen-card"><p>当前词条加载失败，请返回后重试。</p></main></div>`;

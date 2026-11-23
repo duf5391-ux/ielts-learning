@@ -1,11 +1,7 @@
 import {createState, validateState, reconcileCollection, mergeStudyWords} from './engine.js?v=synonyms-r6-20261116';
 import {config} from './config.js';
 
-// PostgreSQL jsonb reorders object keys; that is not a competing edit.
-const canonical = value => value && typeof value === 'object'
-  ? Array.isArray(value) ? '['+value.map(canonical).join(',')+']'
-    : '{'+Object.keys(value).sort().map(k=>JSON.stringify(k)+':'+canonical(value[k])).join(',')+'}'
-  : JSON.stringify(value);
+import {canonical, encodeBase, restoreBase, mergeStudyState} from './sync-merge.js?v=sync-20261123';
 
 // Only the account adapter may authorize an authenticated UID. A caller's
 // {verified:true} flag alone never grants access. Reducers are synchronous
@@ -42,9 +38,13 @@ export function createStore(words, onChange = () => {}, authorize = null, host =
     if (!value || !Number.isSafeInteger(parsed?.revision) || parsed.revision < 1) throw new Error(protectedMessage);
     const reconciled = reconcileCollection(value, mergeStudyWords(words, value));
     if (!validateState(reconciled, words)) throw new Error(protectedMessage);
+    const upload = parsed.cloudUpload;
     if (parsed.cloudRevision !== undefined && (!Number.isSafeInteger(parsed.cloudRevision) || parsed.cloudRevision < 0) ||
         parsed.cloudPending !== undefined && typeof parsed.cloudPending !== 'boolean' ||
-        parsed.conflicts !== undefined && !Array.isArray(parsed.conflicts)) throw new Error(protectedMessage);
+        parsed.conflicts !== undefined && !Array.isArray(parsed.conflicts) ||
+        parsed.cloudUndo !== undefined && !Array.isArray(parsed.cloudUndo) ||
+        upload !== undefined && (!Number.isSafeInteger(upload?.expectedRevision) || upload.expectedRevision < 0 ||
+          typeof upload.operationId !== 'string' || !upload.operationId)) throw new Error(protectedMessage);
     return {...parsed, revision: parsed.revision, state: reconciled,
       cloudRevision:parsed.cloudRevision || 0, cloudPending:parsed.cloudPending ?? true, conflicts:parsed.conflicts || []};
   }
@@ -83,8 +83,10 @@ export function createStore(words, onChange = () => {}, authorize = null, host =
         assertCurrent(owner, expectedGeneration);
         if (next !== latest.state) {
           if (latest.revision >= Number.MAX_SAFE_INTEGER) throw new Error('记录版本已达到上限，请先导出备份。');
+          const base = remote && (!latest.cloudPending ? latest.state :
+            latest.cloudUndo && restoreBase(latest.state, latest.cloudUndo));
           const envelope = {...latest, revision: latest.revision + 1, savedAt: Date.now(), state: next,
-            ...(remote?{cloudPending:true}:{} )};
+            ...(remote ? {cloudPending:true, cloudUndo:base ? encodeBase(next, base) : undefined} : {})};
           assertCurrent(owner, expectedGeneration);
           try { host.localStorage.setItem(storageKey, JSON.stringify(envelope)); }
           catch { throw new Error('本次记录未能保存到本机，请保留此页面后重试。'); }
@@ -145,6 +147,10 @@ export function createStore(words, onChange = () => {}, authorize = null, host =
     if (!validateState(next, words)) throw new Error('云端记录词本不匹配，本机记录已保留');
     return {...row,state:next};
   }
+  function confirmsUpload(local, cloud) {
+    const attempt = local.cloudUpload;
+    return attempt && cloud?.operationId === attempt.operationId && cloud.revision === attempt.expectedRevision + 1;
+  }
   function sync(resolution = null) {
     if (!remote || !identity || disposed) return Promise.resolve();
     if (cloudRun) return cloudRun;
@@ -162,21 +168,43 @@ export function createStore(words, onChange = () => {}, authorize = null, host =
           current();
           const cloud=checkedCloud((await request(uid,'read')).current);current();
           const cloudRevision=cloud?.revision||0;
-          const persist=(local,next,pending,cloudRev,conflicts=local.conflicts)=>{
+          const persist=(local,next,pending,cloudRev,conflicts=local.conflicts,base=null)=>{
             current();
             const envelope={...local,revision:local.revision+1,savedAt:Date.now(),state:next,
-              cloudRevision:cloudRev,cloudPending:pending,conflicts};
+              cloudRevision:cloudRev,cloudPending:pending,cloudUpload:undefined,
+              cloudUndo:pending && base ? encodeBase(next,base) : undefined,conflicts};
             host.localStorage.setItem(storageKey,JSON.stringify(envelope));
             // A receipt updates sync metadata; unchanged learning content keeps
             // its identity so the current card and progress stay still.
             if(canonical(state)!==canonical(next))state=next;
             revision=envelope.revision;
+            return envelope;
           };
+          // A lost receipt can leave a newer edit queued on top of a write that
+          // the cloud already committed. The operation identifies that write.
+          const acknowledge=(local,confirmed)=>persist(local,local.state,
+            canonical(local.state)!==canonical(confirmed.state),confirmed.revision,local.conflicts,confirmed.state);
           let upload=null;
           await host.navigator.locks.request(storageKey+':write',()=>{
-            current();const local=read(storageKey);
-            const different=canonical(local.state)!==canonical(cloud?.state);
-            const conflict=local.cloudPending && cloudRevision!==local.cloudRevision && different;
+            current();let local=read(storageKey);
+            if (confirmsUpload(local,cloud)) local=acknowledge(local,cloud);
+            let different=canonical(local.state)!==canonical(cloud?.state);
+            let conflict=local.cloudPending && cloudRevision!==local.cloudRevision && different;
+            if (conflict && cloud && local.cloudUndo) {
+              if (options.canRestore?.() === false) {status('download-available');return;}
+              const base=restoreBase(local.state,local.cloudUndo);
+              const preference=resolution?.expectedRevision===cloudRevision && ['local','cloud'].includes(resolution.choice) ? resolution.choice : null;
+              const merge=mergeStudyState(base,local.state,cloud.state,preference);
+              const next=merge && validateState(merge.state,words);
+              if (next) {
+                const backup=preference ? (preference==='local'?'cloud':'local') : merge.backup;
+                const backups=backup ? [...local.conflicts,{at:Date.now(),source:backup,
+                  cloudRevision,state:backup==='local'?local.state:cloud.state}] : local.conflicts;
+                different=canonical(next)!==canonical(cloud.state);
+                local=persist(local,next,different,cloudRevision,backups,cloud.state);
+                conflict=false;
+              }
+            }
             const choice=conflict && resolution?.expectedRevision===cloudRevision ? resolution.choice : null;
             if (conflict && !['local','cloud'].includes(choice)) {status('conflict',{revision:cloudRevision});return;}
             let backups=local.conflicts;
@@ -190,22 +218,40 @@ export function createStore(words, onChange = () => {}, authorize = null, host =
               if (local.cloudPending || local.cloudRevision!==cloudRevision) persist(local,local.state,false,cloudRevision,backups);
               status('synced');return;
             }
-            if (local.cloudPending) {upload={local,backups};return;}
+            if (local.cloudPending) {
+              const retry=local.cloudUpload?.expectedRevision===cloudRevision;
+              const operationId=retry?local.cloudUpload.operationId:(host.crypto||globalThis.crypto).randomUUID();
+              // Record the operation before the request so another tab or reload
+              // can reconcile a receipt that never reaches this page.
+              const cloudUpload={expectedRevision:cloudRevision,operationId};
+              host.localStorage.setItem(storageKey,JSON.stringify({...local,cloudUpload,conflicts:backups}));
+              upload={state:local.state,operationId,retry};return;
+            }
             if (!cloud && local.cloudRevision>0) throw new Error('暂未读到已有云端记录，请重试');
             status('synced');
           });
           if(!upload)return;
-          const operationId=(host.crypto||globalThis.crypto).randomUUID();
-          const reply=await request(uid,'commit',{expectedRevision:cloudRevision,state:upload.local.state,operationId});current();
+          const reply=await request(uid,'commit',{expectedRevision:cloudRevision,state:upload.state,operationId:upload.operationId});current();
+          let confirmed;
+          if (reply.ok!==true) confirmed=checkedCloud(reply.current);
+          else {
+            if (!Number.isSafeInteger(reply.revision) || reply.revision!==cloudRevision+1) throw new Error('云端保存回执异常，本机记录已保留');
+            confirmed={revision:reply.revision,state:upload.state,operationId:upload.operationId};
+            if (upload.retry) {
+              // Both the earlier request and this retry can reach the database.
+              // Read the winning snapshot before acknowledging newer local edits.
+              confirmed=checkedCloud((await request(uid,'read')).current);current();
+              if (!confirmed || confirmed.revision<reply.revision) throw new Error('云端保存回执异常，本机记录已保留');
+            }
+          }
           await host.navigator.locks.request(storageKey+':write',()=>{
             current();const latest=read(storageKey);
-            if (reply.ok!==true) {const winner=checkedCloud(reply.current);status('conflict',{revision:winner?.revision||0});return;}
-            if (!Number.isSafeInteger(reply.revision) || reply.revision!==cloudRevision+1) throw new Error('云端保存回执异常，本机记录已保留');
-            const edited=canonical(latest.state)!==canonical(upload.local.state);
-            const backups=[...latest.conflicts,...upload.backups.slice(upload.local.conflicts.length)];
-            // Acknowledging an older snapshot advances the cloud base while
-            // keeping newer local answers queued for the next upload.
-            persist(latest,latest.state,edited,reply.revision,backups);
+            if (!confirmsUpload(latest,confirmed)) {
+              if (confirmed && latest.cloudUndo) {queuedSync=true;status('pending');}
+              else status('conflict',{revision:confirmed?.revision||0});
+              return;
+            }
+            const edited=acknowledge(latest,confirmed).cloudPending;
             if(edited){queuedSync=true;status('pending');}else status('synced');
           });
         });
@@ -231,6 +277,7 @@ export function createStore(words, onChange = () => {}, authorize = null, host =
   },options.pollMs??10000);poll?.unref?.();
   return Object.freeze({
     get state() {return state;}, get identity() {return identity;},
+    get ready() {return !remote || !identity || hydrated;},
     get syncStatus() {return {...syncStatus};}, sync,
     get writable() {
       if (disposed || !healthy) return false;

@@ -2,8 +2,8 @@
   "source_html_sha256": "99ef871a37bcb7a3a7528d71c3835aec0a985d8bac5831cfbf9358b16ed757ed",
   "published_html_sha256": "2bfbef8408977655f75b8fa25cc3ae27f02a324cf95f4ffd3a98a6c2263bb83b",
   "save_fields": 4893,
-  "published_files": 4862,
-  "total_bytes": 1067664309,
+  "published_files": 4863,
+  "total_bytes": 1067677941,
   "html_pages_checked": 17,
   "scripts_syntax_checked": 29,
   "dictionary": {
@@ -19825,8 +19825,8 @@
     },
     {
       "path": "word-context/index.html",
-      "bytes": 1199,
-      "sha256": "210e72143f0c04ec5051edae0340f80e89c8a525ee29edad903ce59a4dcd45e3"
+      "bytes": 1189,
+      "sha256": "30c45a1526413cefd148b001eaa294ed1bde696896a837f8a4ebe50926d5942f"
     },
     {
       "path": "word-context/reading/aids.js",
@@ -21905,8 +21905,8 @@
     },
     {
       "path": "word-context/src/app.js",
-      "bytes": 102622,
-      "sha256": "e0d525750d5f9e17a612ef4eb757dfefd074ff5133e14f92a47fe0f2ea5d4a3b"
+      "bytes": 104222,
+      "sha256": "aeb132559b0ad2f5a7486f93dbb436d785f76911ad80556bb54b80ca19a5c427"
     },
     {
       "path": "word-context/src/appearance.css",
@@ -21985,8 +21985,8 @@
     },
     {
       "path": "word-context/src/listening-flow-view.js",
-      "bytes": 4578,
-      "sha256": "e3efb0140fbbd938b4f42511058d482020a72a5135537f20b4e6cf4226cb5c2b"
+      "bytes": 4608,
+      "sha256": "cf2791450b01ea9f82f4c611aabec8479b46b2f79e7900af11d9f33c741caf6a"
     },
     {
       "path": "word-context/src/listening-mini-question.js",
@@ -22005,8 +22005,8 @@
     },
     {
       "path": "word-context/src/listening-view.js",
-      "bytes": 18724,
-      "sha256": "aa9a0822baa98e421035b210a5af1a0444e4db3bef2244cd1455eb1228ab6da0"
+      "bytes": 18779,
+      "sha256": "55c9e44f994d90bd8aecdb21d61f3302cd0814eabb194d467281564cf80e8967"
     },
     {
       "path": "word-context/src/listening-word-status.js",
@@ -22070,13 +22070,18 @@
     },
     {
       "path": "word-context/src/storage.js",
-      "bytes": 15248,
-      "sha256": "1b148fa80d25540346c2b052f98b606545383300bd6d631bdaf196c6e650a98f"
+      "bytes": 18360,
+      "sha256": "377ca495751fb4812c56fa8f45feaa3800c291aba71060869709a0825167bafe"
     },
     {
       "path": "word-context/src/style.css",
       "bytes": 38343,
       "sha256": "ec993e8bd22c8affe0504713d4614f604ae7220a88c46ea26c4d8a495cd2a5cd"
+    },
+    {
+      "path": "word-context/src/sync-merge.js",
+      "bytes": 8845,
+      "sha256": "cc5990a3fede80eb48731b7e750710d819591a8cbb99f136f341137f82dd8365"
     },
     {
       "path": "word-context/src/synonym-learning.js",
