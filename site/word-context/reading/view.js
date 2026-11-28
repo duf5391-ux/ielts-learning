@@ -5,22 +5,22 @@ import {FONT_SIZES, storageKey, selectionSegments, restoreAids, annotationSlices
   translationURL, bingURL, parseTranslation} from './aids.js';
 
 const mounted = new WeakSet();
-let catalogPromise, currentTopic;
+let catalogPromise, currentTopic, currentFrequency;
 const translationCache = new Map();
 
-async function readJSON(file) {
-  const response = await fetch(new URL('../' + file, import.meta.url));
+async function readJSON(file, revalidate = false) {
+  const response = await fetch(new URL('../' + file, import.meta.url), {cache: revalidate ? 'no-cache' : 'default'});
   if (!response.ok) throw new Error('阅读材料暂时加载失败，请刷新重试。');
   return response.json();
 }
 
-function loadReading() {
-  catalogPromise ||= readJSON('reading/data/catalog.json').then(articles => {
-    return {articles, groups: groupByTopic(articles)};
-  }).catch(error => {
-    catalogPromise = null;
-    throw error;
-  });
+function loadReading(revalidate = false) {
+  if (revalidate || !catalogPromise) {
+    const request = readJSON('reading/data/catalog.json', revalidate)
+      .then(articles => ({articles, groups: groupByTopic(articles)}));
+    catalogPromise = request;
+    request.catch(() => { if (catalogPromise === request) catalogPromise = null; });
+  }
   return catalogPromise;
 }
 
@@ -33,13 +33,19 @@ function element(tag, className, text) {
 
 function catalogBack() {
   const back = element('a', 'reading-back', '← 阅读话题');
-  back.href = '#reading';
+  back.href = '#reading/topics';
   return back;
 }
 
 function topicLink(topic, className = '') {
   const link = element('a', className, topic);
   link.href = '#reading/topic/' + encodeURIComponent(topic);
+  return link;
+}
+
+function highFrequencyLink(part, text, className) {
+  const link = element('a', className, text);
+  link.href = '#reading/high-frequency' + (part === 1 ? '' : '/' + part);
   return link;
 }
 
@@ -52,20 +58,80 @@ function catalogPage(root, groups) {
     link.replaceChildren(element('span', '', topic), element('small', '', `${articles.length} 篇`));
     navigation.append(link);
   }
-  root.replaceChildren(element('h1', '', '阅读'), navigation);
+  const hotlist = highFrequencyLink(1, '← DDDD 阅读热榜', 'reading-back');
+  root.replaceChildren(hotlist, element('h1', '', '阅读话题'), navigation);
 }
 
-function topicPage(root, group) {
+function articleList(articles) {
   const list = element('div', 'reading-catalog');
-  for (const article of group.articles) {
+  for (const article of articles) {
     const link = element('a', 'reading-catalog-row');
     link.href = '#reading/' + encodeURIComponent(article.id);
     link.append(element('h2', '', article.title), element('p', 'reading-subtitle', article.titleZh),
       element('small', 'reading-source', article.sourceLabel));
     list.append(link);
   }
+  return list;
+}
+
+function topicPage(root, group) {
   root.replaceChildren(catalogBack(), element('h1', '', group.topic),
-    element('p', 'reading-message', `${group.articles.length} 篇`), list);
+    element('p', 'reading-message', group.articles.length + ' 篇'), articleList(group.articles));
+}
+
+function highFrequencyPage(root, catalog, data, part) {
+  const nav = element('nav', 'reading-high-frequency-tabs');
+  nav.setAttribute('aria-label', '阅读热榜 Part');
+  data.parts.forEach((ids, index) => {
+    const link = highFrequencyLink(index + 1, 'Part ' + (index + 1), 'reading-part-link');
+    link.append(element('small', '', ids.length + ' 篇'));
+    if (index === part - 1) link.setAttribute('aria-current', 'page');
+    nav.append(link);
+  });
+  const header = element('header', 'reading-rank-header');
+  const heading = element('div');
+  const observed = new Intl.DateTimeFormat('zh-CN', {
+    timeZone: 'Asia/Shanghai', year: 'numeric', month: 'long', day: 'numeric',
+  }).format(new Date(data.observedAt));
+  heading.append(element('h1', '', 'DDDD 阅读热榜'), element('p', 'reading-rank-date', '九分学长 · ' + observed + '更新'));
+  const topics = element('a', 'reading-all-topics', '阅读话题');
+  topics.href = '#reading/topics';
+  header.append(heading, topics);
+
+  const list = element('ol', 'reading-ranking');
+  list.setAttribute('aria-label', 'Part ' + part + ' 阅读排名');
+  const labels = element('div', 'reading-rank-labels');
+  labels.setAttribute('aria-hidden', 'true');
+  labels.append(element('span', '', '排名'), element('span', '', '阅读篇目'), element('span', '', '七天上报'));
+  for (const [index, id] of data.parts[part - 1].entries()) {
+    const article = catalog.get(id);
+    const entry = data.entries?.[id] || article;
+    if (!entry) throw new Error('阅读热榜暂时加载失败，请刷新重试。');
+    const available = Boolean(article) && entry.available !== false;
+    const row = element(available ? 'a' : 'div', 'reading-rank-row');
+    if (available) row.href = '#reading/' + encodeURIComponent(id);
+    const position = element('span', 'reading-rank-number', String(entry.rank ?? index + 1));
+    if (Number.isInteger(entry.rankDelta) && entry.rankDelta !== 0) {
+      const up = entry.rankDelta > 0;
+      const change = element('small', 'reading-rank-change', (up ? '↑' : '↓') + Math.abs(entry.rankDelta));
+      change.setAttribute('aria-label', (up ? '上升' : '下降') + Math.abs(entry.rankDelta) + '名');
+      position.append(change);
+    }
+    const titles = element('span', 'reading-rank-titles');
+    const title = element('strong', '', entry.title || article?.title);
+    title.lang = 'en';
+    titles.append(title, element('span', '', entry.titleZh || article?.titleZh));
+    if (!available) titles.append(element('small', 'reading-rank-date', '原文暂不可用'));
+    const hasReports = Number.isInteger(entry.sevenDayReportTotal);
+    const reports = element('span', 'reading-report-count', hasReports ? String(entry.sevenDayReportTotal) : '—');
+    reports.setAttribute('aria-label', hasReports ? '七天上报 ' + entry.sevenDayReportTotal + ' 次' : '暂无上报数');
+    row.append(position, titles, reports);
+    const item = element('li');
+    item.append(row);
+    list.append(item);
+  }
+  root.replaceChildren(header, nav, labels, list);
+  if (!list.children.length) root.append(element('p', 'reading-message', '本期这个 Part 暂无上榜篇目。'));
 }
 
 function wrapTextNode(node) {
@@ -397,6 +463,63 @@ function installAids(root, body, article, deps) {
   renderNotes();
 }
 
+function questionOptions(options) {
+  const list = element('ul', 'reading-options');
+  for (const option of options) {
+    const item = element('li');
+    if (option.label) item.append(element('b', '', option.label), ' ');
+    if (option.text) item.append(option.text);
+    list.append(item);
+  }
+  return list;
+}
+
+function questionPanel(groups) {
+  const panel = element('details', 'reading-questions');
+  const count = groups.reduce((total, group) => total + group.questions.length, 0);
+  const summary = element('summary', '', '阅读原题');
+  summary.append(element('small', '', count + ' 题'));
+  panel.append(summary);
+  for (const group of groups) {
+    const section = element('section', 'reading-question-group');
+    if (group.range) section.append(element('h3', '', group.range));
+    for (const html of [group.descriptionHtml, group.contentHtml]) {
+      if (!html) continue;
+      const material = element('div', 'reading-question-material');
+      // The public content builder sanitizes markup and resolves artwork at build time.
+      material.innerHTML = html;
+      section.append(material);
+    }
+    if (group.image) {
+      const image = element('img');
+      image.src = new URL('../' + group.image, import.meta.url).href;
+      image.alt = '本组原题配图';
+      image.loading = 'lazy';
+      section.append(image);
+    }
+    if (group.options?.length) section.append(questionOptions(group.options));
+    for (const question of group.questions) {
+      if (!question.text && !question.options?.length && !question.analysis?.length) continue;
+      const item = element('div', 'reading-question');
+      if (question.text || question.options?.length) {
+        const stem = element('p');
+        stem.append(element('b', '', question.number + '.'), ' ', question.text || '');
+        item.append(stem);
+      }
+      if (question.options?.length) item.append(questionOptions(question.options));
+      if (question.analysis?.length) {
+        const explanation = element('details', 'reading-explanation');
+        explanation.append(element('summary', '', '第 ' + question.number + ' 题解析'));
+        for (const paragraph of question.analysis) explanation.append(element('p', '', paragraph));
+        item.append(explanation);
+      }
+      section.append(item);
+    }
+    panel.append(section);
+  }
+  return panel;
+}
+
 function articlePage(root, article, deps) {
   const page = element('article', 'reading-article');
   page.dataset.articleId = article.id;
@@ -420,9 +543,18 @@ function articlePage(root, article, deps) {
   heading.append(element('p', 'reading-subtitle', article.titleZh),
     element('small', 'reading-source', article.sourceLabel), topics);
   page.append(heading, body);
-  const topic = article.topics.includes(currentTopic) ? currentTopic : article.topics[0];
-  const back = topicLink(topic, 'reading-back');
-  back.textContent = '← ' + topic;
+  if (article.questionGroups?.length) page.append(questionPanel(article.questionGroups));
+  const stored = history.state?.readingArticleOrigin;
+  const prior = stored?.id === article.id ? stored : null;
+  const topic = [prior?.topic, currentTopic].find(t => article.topics.includes(t)) || article.topics[0];
+  const frequencyPart = prior ? prior.part : currentFrequency?.ids.includes(article.id) ? currentFrequency.part : null;
+  if (!prior && (frequencyPart || currentTopic)) {
+    history.replaceState({...history.state, readingArticleOrigin:{id:article.id,part:frequencyPart,topic}}, '');
+  }
+  const back = frequencyPart || !topic
+    ? highFrequencyLink(frequencyPart || 1, '← 阅读七天热榜', 'reading-back')
+    : topicLink(topic, 'reading-back');
+  if (!frequencyPart && topic) back.textContent = '← ' + topic;
   root.replaceChildren(back, page);
   installAids(root, body, article, deps);
   installWordPopup(root, article, deps);
@@ -432,9 +564,20 @@ export async function renderReading(root, route, deps) {
   if (mounted.has(root)) return;
   mounted.add(root);
   try {
+    const frequencyRoute = /^reading\/high-frequency(?:\/([123]))?$/.exec(route);
+    if (route === 'reading' || frequencyRoute) {
+      const [{articles}, data] = await Promise.all([loadReading(true), readJSON('reading/data/jiufen-high-frequency.json', true)]);
+      if (!root.isConnected) return;
+      const part = Number(frequencyRoute?.[1] || 1);
+      highFrequencyPage(root, new Map(articles.map(article => [article.id, article])), data, part);
+      currentTopic = null;
+      currentFrequency = {part, ids: data.parts[part - 1]};
+      return;
+    }
     const {articles, groups} = await loadReading();
     if (!root.isConnected) return;
-    if (route === 'reading') {
+    if (route === 'reading/topics') {
+      currentTopic = currentFrequency = null;
       catalogPage(root, groups);
       return;
     }
@@ -443,15 +586,22 @@ export async function renderReading(root, route, deps) {
       const group = groups.find(group => group.topic === topic);
       if (!group) throw new Error('这个话题暂未收录，请返回阅读话题选择。');
       currentTopic = topic;
+      currentFrequency = null;
       topicPage(root, group);
       return;
     }
     const id = decodeURIComponent(route.slice('reading/'.length));
     if (!articles.some(article => article.id === id)) throw new Error('这篇阅读材料暂未收录，请返回阅读话题选择。');
-    const article = await readJSON('reading/data/articles/' + encodeURIComponent(id) + '.json');
+    const article = await readJSON('reading/data/articles/' + encodeURIComponent(id) + '.json', true);
     if (!root.isConnected) return;
     articlePage(root, article, deps);
   } catch (error) {
     if (root.isConnected) root.replaceChildren(catalogBack(), element('p', 'reading-message', error.message));
+  } finally {
+    if (root.isConnected && deps.fromLearning) {
+      const back = element('a', 'reading-learn-back', '← 返回学习卡');
+      back.href = '#learn';
+      root.prepend(back);
+    }
   }
 }

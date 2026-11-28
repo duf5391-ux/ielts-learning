@@ -1,4 +1,4 @@
-import {sentenceSpans, wordTokens} from './lookup.js';
+import {normalizeLookupTerm, personalWordId, sentenceSpans, wordTokens} from './lookup.js';
 
 // Exact source slices only. Long sentences use an explicitly labelled fragment;
 // paragraph identity remains available for rotation, provenance and saved grades.
@@ -40,6 +40,81 @@ export function rotateMemoryPassages(passages, history, wordId, beforeEventId = 
   return [...passages.slice(offset), ...passages.slice(0, offset)];
 }
 
+export function withReadingHotlist(base, supplement) {
+  if (!supplement) return base;
+  const fail = () => { throw new Error('DDDD 阅读例句的数据格式有误'); };
+  if (supplement.schemaVersion !== 1 || !Number.isFinite(Date.parse(supplement.observedAt)) ||
+      !Array.isArray(supplement.articles) || !Array.isArray(supplement.paragraphs) ||
+      (supplement.words !== undefined && !Array.isArray(supplement.words)) ||
+      !supplement.matches || typeof supplement.matches !== 'object' || Array.isArray(supplement.matches)) fail();
+  const wordMap = new Map(base.words.map(word => [word.id,word]));
+  const originalForms = new Set(base.words.flatMap(word =>
+    [word.term,...(word.forms || []),...(word.spellingVariants || [])].map(normalizeLookupTerm)));
+  let originalOrder = Math.max(0,...base.words.map(word => word.originalOrder || 0));
+  for (const definition of supplement.words || []) {
+    const term = normalizeLookupTerm(definition?.term);
+    const id = personalWordId(term);
+    const forms = definition?.forms ?? [];
+    const spellingVariants = definition?.spellingVariants ?? [];
+    if (!id || id !== definition.id || term !== definition.term || wordMap.has(id) ||
+        originalForms.has(term) || typeof definition.meaning !== 'string' || !definition.meaning.trim() ||
+        typeof definition.pos !== 'string' || !definition.pos.trim() ||
+        !Array.isArray(forms) || !Array.isArray(spellingVariants) ||
+        [...forms,...spellingVariants].some(form => typeof form !== 'string' ||
+          !personalWordId(form) || normalizeLookupTerm(form) !== form || originalForms.has(form)) ||
+        !Object.hasOwn(supplement.matches,id)) fail();
+    wordMap.set(id,{id,term,meaning:definition.meaning,pos:definition.pos,forms,spellingVariants,
+      acceptedSpellings:spellingVariants,readingHotlistWord:true,originalOrder:++originalOrder,
+      topics:[],matches:[]});
+  }
+  const articleIds = new Set(base.articles.map(article => article.id));
+  const paragraphIds = new Set(base.paragraphs.map(paragraph => paragraph.id));
+  const articles = new Map(), paragraphs = new Map();
+  for (const article of supplement.articles) {
+    const source = article?.source;
+    if (!source || source.kind !== 'dddd-reading' || articleIds.has(article.id) || articles.has(article.id) ||
+        article.id !== `dddd-reading-${source.materialId}` || !/^\d+$/.test(source.materialId) ||
+        source.route !== `#reading/jf-${source.materialId}` || ![1,2,3].includes(source.part) ||
+        !Number.isInteger(source.rank) || source.rank < 1 || source.rank > 20 || !article.title ||
+        !article.topics?.length || !article.topics.every(topic => base.topicTaxonomy.includes(topic))) fail();
+    articles.set(article.id,article);
+  }
+  for (const paragraph of supplement.paragraphs) {
+    if (!articles.has(paragraph?.articleId) || paragraphIds.has(paragraph.id) || paragraphs.has(paragraph.id) ||
+        !paragraph.isBodyEligible || typeof paragraph.text !== 'string' || !paragraph.text.trim() ||
+        !Number.isInteger(paragraph.index) || paragraph.index < 1) fail();
+    paragraphs.set(paragraph.id,paragraph);
+  }
+  for (const [wordId,matches] of Object.entries(supplement.matches)) {
+    const word = wordMap.get(wordId);
+    if (!word || !Array.isArray(matches) || !matches.length) fail();
+    const seen = new Set();
+    const forms = new Set([word.term,...(word.forms || []),...(word.spellingVariants || [])].map(normalizeLookupTerm));
+    for (const match of matches) {
+      const paragraph = paragraphs.get(match?.paragraphId);
+      if (!paragraph || match.articleId !== paragraph.articleId || seen.has(paragraph.id) ||
+          match.semanticStatus !== 'accepted' || !Array.isArray(match.highlight) ||
+          !match.highlight.length || match.occurrences !== match.highlight.length) fail();
+      const tokens = new Map(wordTokens(paragraph.text).map(token => [token.start,token]));
+      for (const span of match.highlight) {
+        const token = tokens.get(span.start);
+        if (!token || token.end !== span.end || token.text !== span.form || !forms.has(token.form)) fail();
+      }
+      seen.add(paragraph.id);
+    }
+  }
+  return {...base, articles:[...base.articles,...articles.values()],
+    paragraphs:[...base.paragraphs,...paragraphs.values()], words:[...wordMap.values()].map(word => {
+      const matches = supplement.matches[word.id];
+      if (!matches) return word;
+      const topics = new Set(word.topics || []);
+      for (const match of matches) for (const topic of articles.get(match.articleId).topics) topics.add(topic);
+      return {...word,topics:base.topicTaxonomy.filter(topic => topics.has(topic)),matches:[...word.matches,...matches]};
+    })};
+}
+
+export const isReadingHotlistPassage = passage => passage.source.kind === 'dddd-reading';
+
 // Shared original paragraphs are indexed once, then retrieved for any matching word.
 export function createCorpus(data) {
   const articles=new Map((data.articles||[]).map(a=>[a.id,a]));
@@ -62,11 +137,22 @@ export function createCorpus(data) {
   function ranked(topic='',scope=words,sort='topic'){
     // Topic concentration, not global frequency: generic words should not head every topic.
     const relevance=w=>w.passages.length?w.passages.filter(p=>p.topics.includes(topic)).length/w.passages.length:0;
-    return scope.filter(w=>!topic||w.passages.some(p=>p.topics.includes(topic))).slice().sort((a,b)=>
+    const ordered = scope.filter(w=>!topic||w.passages.some(p=>p.topics.includes(topic))).sort((a,b)=>
       sort==='topic'?(topic?relevance(b)-relevance(a):0)||(a.originalOrder-b.originalOrder):
       sort==='original'?(a.originalOrder-b.originalOrder):
       (b.semanticFrequency?.acceptedArticleCount||0)-(a.semanticFrequency?.acceptedArticleCount||0)||
       (b.semanticFrequency?.acceptedOccurrenceCount||0)-(a.semanticFrequency?.acceptedOccurrenceCount||0)||a.originalOrder-b.originalOrder);
+    if (sort !== 'topic') return ordered;
+    const additions = ordered.filter(word => word.readingHotlistWord);
+    if (!additions.length) return ordered;
+    const original = ordered.filter(word => !word.readingHotlistWord);
+    const mixed = [];
+    let added = 0;
+    for (const [index,word] of original.entries()) {
+      mixed.push(word);
+      if ((index + 1) % 3 === 0 && added < additions.length) mixed.push(additions[added++]);
+    }
+    return [...mixed,...additions.slice(added)];
   }
   function retrieve(ids,topic='',limit=10){
     const wanted=new Set(ids),count=new Map(ids.map(id=>[id,0]));
@@ -87,9 +173,10 @@ export function createCorpus(data) {
     }
     return selected;
   }
-  function forWord(id,topic='',limit=12){
+  function forWord(id,topic='',limit=12,hotlist='include'){
     const w=wordMap.get(id);if(!w)return[];
-    return w.passages.filter(p=>!topic||p.topics.includes(topic)).slice().sort((a,b)=>
+    return w.passages.filter(p=>(!topic||p.topics.includes(topic)) &&
+      (hotlist==='include'||isReadingHotlistPassage(p)===(hotlist==='only'))).slice().sort((a,b)=>
       Number(b.source.sourceQuality==='cambridge_original_book_local_transcription')-Number(a.source.sourceQuality==='cambridge_original_book_local_transcription')||
       Math.abs(a.wordCount-85)-Math.abs(b.wordCount-85)).slice(0,limit);
   }
@@ -98,6 +185,7 @@ export function createCorpus(data) {
 export function sourceLabel(article){
   const s=article.source;
   if(s.kind==='user-selection')return s.label||'阅读与写作标记';
+  if(s.kind==='dddd-reading')return `九分 DDDD · 阅读 Part ${s.part} · 第 ${s.rank} 名`;
   if(s.book&&(s.section==='listening'||String(s.sourceQuality).includes('listening')))return `剑桥雅思 ${s.book} · Test ${s.test} · 听力 Part ${s.part||s.passage||3}`;
   return s.book?`剑桥雅思 ${s.book} · Test ${s.test} · Passage ${s.passage}`:'补充雅思阅读资料';
 }
@@ -128,9 +216,11 @@ export function corpusWithBank(baseData,bank,lookup){
       if(!paragraphs.has(sentence.id))paragraphs.set(sentence.id,{...sentence,isSentence:true,matches:undefined});
       matches.push({paragraphId:sentence.id,articleId:sentence.articleId,highlight:sentence.highlight,occurrences:sentence.occurrences,semanticStatus:'lexical'});
     }
-    words.set(entry.id,{...(original||entry),originalOrder:original?.originalOrder||++order,
-      // The original 303-word definitions and frequencies remain authoritative.
-      meaning:original?.meaning||entry.meaning||'',personal:true,bankEntry:entry,
+    // Keep a learner's own definition when the shared deck gains an existing personal word.
+    const ownMeaning = original?.readingHotlistWord && entry.dictionarySource === 'user' && entry.meaning.trim();
+    words.set(entry.id,{...(original||entry),originalOrder:original?.originalOrder??++order,
+      meaning:ownMeaning||original?.meaning||entry.meaning||'',personal:true,bankEntry:entry,
+      ...(ownMeaning ? {pos:entry.pos,phonetic:entry.phonetic} : {}),
       lexicalFrequency:found,matches:[...(original?.matches||[]),...matches]});
   }
   return createCorpus({...baseData,articles:[...articles.values()],paragraphs:[...paragraphs.values()],words:[...words.values()]});

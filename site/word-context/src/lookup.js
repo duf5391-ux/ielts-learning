@@ -55,7 +55,7 @@ export function createLookup(baseData,lookupData,searchCorpusData=baseData){
       if(!list.some(x=>x.id===w.id))list.push(w);baseForms.set(key,list);
     }
   }
-  function baseEntry(w){return {id:w.id,baseWordId:w.id,term:w.term,meaning:w.meaning,pos:w.pos||'',phonetic:w.phonetic||'',forms:[...(w.forms||[])],acceptedSpellings:[...(w.acceptedSpellings||[])],dictionarySource:'target303',unresolved:false};}
+  function baseEntry(w){return {id:w.id,baseWordId:w.readingHotlistWord?null:w.id,term:w.term,meaning:w.meaning,pos:w.pos||'',phonetic:w.phonetic||'',forms:[...(w.forms||[])],acceptedSpellings:[...(w.acceptedSpellings||[])],dictionarySource:w.readingHotlistWord?'local-dictionary':'target303',unresolved:false};}
   function headEntry(head){
     const canonical=baseExact.get(head)||(baseForms.get(head)?.length===1?baseForms.get(head)[0]:null);
     if(canonical)return baseEntry(canonical);

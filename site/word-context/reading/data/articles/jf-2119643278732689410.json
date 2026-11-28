@@ -1,0 +1,227 @@
+{
+  "id": "jf-2119643278732689410",
+  "title": "The Brassica Family V2",
+  "titleZh": "卷心菜家族（版本二）",
+  "sourceLabel": "机经",
+  "group": "jijing",
+  "topics": [
+    "农业与食物",
+    "自然与生态"
+  ],
+  "html": "<h3>Brassica</h3><p>(A) The group of plants known as Brassicas comprises a wide range of common vegetables including cabbages, kale, broccoli, cauliflower, kohlrabi, Brussels sprouts, horseradish, rocket and mustard. Some are so familiar that they have come to be seen as rather boring vegetables. But the Brassicas provide much more than the greens on our plates, and have played their part in plant-breeding, medicine and warfare.</p><p>(B) The diversity of Brassicas we see today is the result of selective breeding at different times by different cultures, but they are all ultimately descended from one type of wild cabbage. The ease with which wild cabbage can be adapted by selective breeding was demonstrated in 1860, when researchers at Cirencester Agricultural College in the UK used simple selection experiments to produce broccoli and other cabbage-like species from wild cabbages found on the English coast. Variations in leaf form produced the tightly packed heads of today's cabbages and also other species with loose heads, while the development through selective breeding of various flower formations resulted in cauliflowers and broccolis.</p><p>(C) When the British naturalist Charles Darwin came to investigate crop origins in the mid-nineteenth century, he complained that botanists had generally neglected cultivated varieties. The leafy parts of plants tend to be poorly preserved in archaeological remains, but in the course of the past hundred years or so, developments in areas as diverse as physics, genetics and computing have all contributed data to the search for the origins of Brassicas.</p><p>(D) Kales, with their dark green, loose leaves, are the most ancient Brassica species. They were among the first to have been cultivated in the eastern Mediterranean and Asia Minor, where they are thought to have originated. However, early Brassica domestication also appears to have extended into the southern parts of China, to provide the origin of Chinese kale and the multitude of oriental variations.</p><p>(E) However, kales are not well suited to the continental climates of northern Europe, where headed cabbages, in which the leaves are tightly packed together in the form of a ball, were found to be better at tolerating cold conditions. Headed cabbages were apparently unknown in the ancient world, and since no accurate descriptions have survived, it is difficult to be sure whether or not they were known in the fourteenth and fifteenth centuries. But in 1536, the Frenchman Jean Ruel wrote about a species that was clearly a headed cabbage, and its western migration started soon after, when the French navigator Jacques Cartier introduced it to Canada in 1541. By the mid-seventeenth century, headed cabbage was being cultivated in the English colonies of North America.</p><p>(F) Kohlrabi and Brussels sprouts are much more recent cultivated forms. Kohlrabi, which is distinguished from other forms of Brassica by the greater width of its stem, was known in late-fifteenth-century northern Europe, and was first described by the Italian botanist Pierandrea Mattioli. By the end of the sixteenth century, it was being cultivated from the Iberian Peninsula in the west, Libya in the south and across the eastern Mediterranean, but it was not found extensively in England until the late nineteenth century. Broccoli has become extremely popular in recent years; today the Calabrese type, with its large green head, is the type of broccoli most frequently consumed by westerners. Brussels sprouts, of which the part of the plant consumed are the large lateral buds on the plant stems, only became widely known during the twentieth century.</p><p>(G) Many people are surprised to find that the diverse Brassica genus includes such uncabbage-like members as turnip, horseradish, rocket and mustard. This last is a clue to their common ancestry: it is the chemicals in mustard oils, which were evolved to protect the Brassicas from attack by insects, that give them their distinctive smell and taste.</p><p>(H) One last member of this varied genus remains: oilseed rape. A crop in Europe since medieval times, oilseed rape emerged as a twentieth-century global industrial commodity for oil and fodder, and fields of rape, with its bright yellow flowers, are now common in Europe. In the early 1960s, global oilseed rape production was just under 4 million tonnes; by 2012 this had risen to approximately 65 million tonnes. Furthermore, oilseed rape has become important in research being carried out in the area of plant breeding.</p><p>(I) Through generations of selection, we have changed almost every part of wild cabbages to meet our varying needs. The fact that cabbage can be developed in this way means that it is likely to remain an important food source as climates change and new means of producing food must be found.</p>",
+  "questionGroups": [
+    {
+      "range": "Questions 1–5",
+      "descriptionHtml": "Choose <strong>TRUE</strong> if the statement agrees with the information given in the text, choose <strong>FALSE</strong> if the statement contradicts the information, or choose <strong>NOT GIVEN</strong> if there is no information on this.",
+      "contentHtml": "",
+      "image": "",
+      "options": [],
+      "questions": [
+        {
+          "number": "1",
+          "text": "Every kind of Brassica now available has been developed from the same wild cabbage species.",
+          "options": [
+            {
+              "label": "A",
+              "text": "TRUE"
+            },
+            {
+              "label": "B",
+              "text": "FALSE"
+            },
+            {
+              "label": "C",
+              "text": "NOT GIVEN"
+            }
+          ],
+          "analysis": [
+            "原文明确指出，今天我们看到的多样化芸苔属植物，最终都是从同一种野生卷心菜繁衍而来的。",
+            "你可能会被前半句中“不同文化在不同时间的培育”所干扰，但这只是过程，题干问的是起源，重点在后半句的“ultimately descended from one type”。",
+            "The diversity of Brassicas we see today is the result of selective breeding at different times by different cultures, but they are all ultimately descended from one type of wild cabbage."
+          ]
+        },
+        {
+          "number": "2",
+          "text": "Today's cabbages have larger leaves than those grown in the past.",
+          "options": [
+            {
+              "label": "A",
+              "text": "TRUE"
+            },
+            {
+              "label": "B",
+              "text": "FALSE"
+            },
+            {
+              "label": "C",
+              "text": "NOT GIVEN"
+            }
+          ],
+          "analysis": [
+            "原文只提到了叶子形态的变化产生了如今包得更紧的卷心菜，压根没有对“现在”和“过去”卷心菜叶子的大小（larger leaves）进行比较。",
+            "你做题时绝对不能凭空猜测，不要把原文中的“形态变化（Variations in leaf form）”脑补等同于“叶子变大”。",
+            "Variations in leaf form produced the tightly packed heads of today's cabbages and also other species with loose heads, while the development through selective breeding of various flower formations resulted in cauliflowers and broccolis."
+          ]
+        },
+        {
+          "number": "3",
+          "text": "The flower formations of cauliflowers and broccolis were originally produced by selective breeding.",
+          "options": [
+            {
+              "label": "A",
+              "text": "TRUE"
+            },
+            {
+              "label": "B",
+              "text": "FALSE"
+            },
+            {
+              "label": "C",
+              "text": "NOT GIVEN"
+            }
+          ],
+          "analysis": [
+            "原文直接点明了，花椰菜和西兰花正是通过“选择性培育（selective breeding）”不同的花朵形态而产生的。",
+            "你可能不认识“flower formations”，但只要把题干的“selective breeding”和这两种蔬菜的名字与原文精准对应上就能选对。",
+            "Variations in leaf form produced the tightly packed heads of today's cabbages and also other species with loose heads, while the development through selective breeding of various flower formations resulted in cauliflowers and broccolis."
+          ]
+        },
+        {
+          "number": "4",
+          "text": "Charles Darwin felt that botanists should pay less attention to cultivated plants and more to wild plants.",
+          "options": [
+            {
+              "label": "A",
+              "text": "TRUE"
+            },
+            {
+              "label": "B",
+              "text": "FALSE"
+            },
+            {
+              "label": "C",
+              "text": "NOT GIVEN"
+            }
+          ],
+          "analysis": [
+            "达尔文抱怨的是植物学家忽视了“人工栽培品种（cultivated varieties）”，说明他认为大家应该多关注栽培植物，这与题干表述完全相反。",
+            "你可能会把原文的“neglected cultivated varieties”错看成达尔文自己的主张，实际上这是他在批评其他植物学家的错误做法。",
+            "When the British naturalist Charles Darwin came to investigate crop origins in the mid-nineteenth century, he complained that botanists had generally neglected cultivated varieties."
+          ]
+        },
+        {
+          "number": "5",
+          "text": "Over the last century, knowledge about the history of Brassicas has come from a number of different sources.",
+          "options": [
+            {
+              "label": "A",
+              "text": "TRUE"
+            },
+            {
+              "label": "B",
+              "text": "FALSE"
+            },
+            {
+              "label": "C",
+              "text": "NOT GIVEN"
+            }
+          ],
+          "analysis": [
+            "原文清楚说明，在过去百年里，物理、遗传学、计算机等多个不同领域的数据都为研究芸苔属历史做出了贡献。",
+            "你可能没意识到原文列举的“physics, genetics and computing”就是题干中“different sources（不同来源）”的具体同义替换。",
+            "The leafy parts of plants tend to be poorly preserved in archaeological remains, but in the course of the past hundred years or so, developments in areas as diverse as physics, genetics and computing have all contributed data to the search for the origins of Brassicas."
+          ]
+        }
+      ]
+    },
+    {
+      "range": "Questions 6–13",
+      "descriptionHtml": "Complete the table. Write <strong>ONE WORD ONLY</strong> from the text for each answer.",
+      "contentHtml": "<table>\n  <thead>\n    <tr>\n      <th>Species of Brassica</th>\n      <th>Description and features</th>\n      <th>History and use</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>Kales</td>\n      <td>have dark green loose leaves</td>\n      <td>\n        • one of the earliest species of Brassica to be 〔6〕____<br>\n        • originated in the Mediterranean and Asia Minor\n      </td>\n    </tr>\n    <tr>\n      <td>Headed cabbages</td>\n      <td>have tightly packed leaves which are not harmed by cold weather</td>\n      <td>\n        • there are no correct 〔7〕____ of the cabbage from before 1536<br>\n        • they were introduced to North America from France in 1541\n      </td>\n    </tr>\n    <tr>\n      <td>Kohlrabi</td>\n      <td>has a thick 〔8〕____</td>\n      <td>originated in northern Europe and spread around the Mediterranean</td>\n    </tr>\n    <tr>\n      <td>Calabrese broccoli</td>\n      <td>has a large green head</td>\n      <td>has become the most popular variety among 〔9〕____</td>\n    </tr>\n    <tr>\n      <td>Brussels sprouts</td>\n      <td>consist of the 〔10〕____ of the plant</td>\n      <td>only became widely known in the 20th century</td>\n    </tr>\n    <tr>\n      <td>Mustard</td>\n      <td>contains oils which defend it against 〔11〕____</td>\n      <td></td>\n    </tr>\n    <tr>\n      <td>Oilseed rape</td>\n      <td>has bright yellow flowers</td>\n      <td>\n        • 〔12〕____ has recently increased<br>\n        • used as a source of oil and to feed animals<br>\n        • also used for 〔13〕____ on plant breeding\n      </td>\n    </tr>\n  </tbody>\n</table>",
+      "image": "",
+      "options": [],
+      "questions": [
+        {
+          "number": "6",
+          "text": "",
+          "options": [],
+          "analysis": [
+            "题目问羽衣甘蓝是最早被怎样的物种之一，原文对应的表达是“among the first to have been cultivated”，直接填入 cultivated 即可。",
+            "你可能会顺着读到句末去找“originated”，但题目空格前是“to be”，语法上需要填入一个被动语态的过去分词。",
+            "Kales, with their dark green, loose leaves, are the most ancient Brassica species. They were among the first to have been cultivated in the eastern Mediterranean and Asia Minor, where they are thought to have originated."
+          ]
+        },
+        {
+          "number": "7",
+          "text": "",
+          "options": [],
+          "analysis": [
+            "题目把原文的“accurate”替换成了“correct”，后面紧跟的核心名词“descriptions”就是正确答案。",
+            "填空题一定要严格注意单复数形式，这里原文是复数形式，你千万不要漏掉末尾的“s”。",
+            "Headed cabbages were apparently unknown in the ancient world, and since no accurate descriptions have survived, it is difficult to be sure whether or not they were known in the fourteenth and fifteenth centuries. But in 1536, the Frenchman Jean Ruel wrote about a species that was clearly a headed cabbage, and its western migration started soon after, when the French navigator Jacques Cartier introduced it to Canada in 1541."
+          ]
+        },
+        {
+          "number": "8",
+          "text": "",
+          "options": [],
+          "analysis": [
+            "题目中的“thick（粗厚的）”对应了原文的“greater width（更宽）”，因此它修饰的部位“stem（茎）”就是你要找的答案。",
+            "你可能会被从句绕晕，但只要锁定专有名词 Kohlrabi，并寻找描述粗细大小的词，就能精准定位到部位名词。",
+            "Kohlrabi, which is distinguished from other forms of Brassica by the greater width of its stem, was known in late-fifteenth-century northern Europe, and was first described by the Italian botanist Pierandrea Mattioli."
+          ]
+        },
+        {
+          "number": "9",
+          "text": "",
+          "options": [],
+          "analysis": [
+            "原文说这种大绿头西兰花是“westerners（西方人）”最常消费的，完美对应了题目中的“在...中最受欢迎”。",
+            "你可能会想填一个指代人的词，但容易因为不熟悉“consumed by（被...消费）”这种表达而错过答案。",
+            "Broccoli has become extremely popular in recent years; today the Calabrese type, with its large green head, is the type of broccoli most frequently consumed by westerners."
+          ]
+        },
+        {
+          "number": "10",
+          "text": "",
+          "options": [],
+          "analysis": [
+            "原文明确指出布鲁塞尔芽甘蓝被人类食用的那部分是植物茎上的“large lateral buds（大侧芽）”，对应题目问包含的部位。",
+            "题目规定只能填一个词（ONE WORD ONLY），所以你只需要挑出核心名词“buds”即可，不要把修饰词也一起抄上去。",
+            "Brussels sprouts, of which the part of the plant consumed are the large lateral buds on the plant stems, only became widely known during the twentieth century."
+          ]
+        },
+        {
+          "number": "11",
+          "text": "",
+          "options": [],
+          "analysis": [
+            "题目问芥末里的油能抵御什么，原文清晰地说芥末油里的化学物质进化出来是为了保护植物免受“insects（昆虫）”的攻击。",
+            "你可能会看错填成“chemicals”，但要注意题目已经说明是油里的成分能抵御谁（against 后面接的是防范的敌人）。",
+            "This last is a clue to their common ancestry: it is the chemicals in mustard oils, which were evolved to protect the Brassicas from attack by insects, that give them their distinctive smell and taste."
+          ]
+        },
+        {
+          "number": "12",
+          "text": "",
+          "options": [],
+          "analysis": [
+            "原文提到从20世纪60年代初到2012年，全球油菜籽的“production（产量）”从近400万吨暴涨到了约6500万吨，对应题目的“recently increased”。",
+            "你可能会在第23句里找答案，但真正表达“上升/增加”这个动态概念的核心句，是提到具体倍数增长的第24句。",
+            "In the early 1960s, global oilseed rape production was just under 4 million tonnes; by 2012 this had risen to approximately 65 million tonnes."
+          ]
+        },
+        {
+          "number": "13",
+          "text": "",
+          "options": [],
+          "analysis": [
+            "题目问油菜籽在植物繁育方面还被用于什么，原文直接用“has become important in research”给出了答案词。",
+            "题目的“used for”是对原文“important in”的替换，只要找准“plant breeding”这个专有名词定位点就能顺利锁定“research”。",
+            "Furthermore, oilseed rape has become important in research being carried out in the area of plant breeding."
+          ]
+        }
+      ]
+    }
+  ]
+}

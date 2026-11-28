@@ -2,8 +2,8 @@
   "source_html_sha256": "99ef871a37bcb7a3a7528d71c3835aec0a985d8bac5831cfbf9358b16ed757ed",
   "published_html_sha256": "2bfbef8408977655f75b8fa25cc3ae27f02a324cf95f4ffd3a98a6c2263bb83b",
   "save_fields": 4893,
-  "published_files": 4863,
-  "total_bytes": 1067677941,
+  "published_files": 4877,
+  "total_bytes": 1070848101,
   "html_pages_checked": 17,
   "scripts_syntax_checked": 29,
   "dictionary": {
@@ -177,6 +177,26 @@
       "path": "authentic-cases.json",
       "bytes": 512143,
       "sha256": "510d2560c4711bcd33e7402499d05ed686ac2cac879363a9838909a4a54e8336"
+    },
+    {
+      "path": "cambridge-bank-v1/c11-Test-1.m4a",
+      "bytes": 11936050,
+      "sha256": "9797ad980c9f113c31fe1176f116e521a40819cb811d6488330be026c149ad89"
+    },
+    {
+      "path": "cambridge-bank-v1/c11-Test-2.m4a",
+      "bytes": 11241439,
+      "sha256": "4d011866dd6294fc20274c518f948952a1a3a10db3a44fb5576594e7bac0739d"
+    },
+    {
+      "path": "cambridge-bank-v1/c11-Test-3.m4a",
+      "bytes": 10978144,
+      "sha256": "bd9739b5791216d51e05f05c10075888161b09e013a245cec0775931439de585"
+    },
+    {
+      "path": "cambridge-bank-v1/c11-Test-4.m4a",
+      "bytes": 10937080,
+      "sha256": "37f24f0f23cdd16377bff6471f7f3fb9b9bc7eee1127a4e355b2d8aea4b78ef3"
     },
     {
       "path": "cambridge-bank-v1/c11-p100.jpg",
@@ -784,24 +804,24 @@
       "sha256": "02b8253330c8e24f640c99a7d4f15ef9b43198f63a78396f85fd8f27fbd894ea"
     },
     {
-      "path": "cambridge-bank-v1/c11-Test-1.m4a",
-      "bytes": 11936050,
-      "sha256": "9797ad980c9f113c31fe1176f116e521a40819cb811d6488330be026c149ad89"
+      "path": "cambridge-bank-v1/c12-Test-5.m4a",
+      "bytes": 9146765,
+      "sha256": "a72f597aeb13f2c3e05fe1ffabee91e2d1051d9ae1c3dd5446db00acadfe2f75"
     },
     {
-      "path": "cambridge-bank-v1/c11-Test-2.m4a",
-      "bytes": 11241439,
-      "sha256": "4d011866dd6294fc20274c518f948952a1a3a10db3a44fb5576594e7bac0739d"
+      "path": "cambridge-bank-v1/c12-Test-6.m4a",
+      "bytes": 10171985,
+      "sha256": "3883933e49f46a2e0c138f483fcba2b8509d41d910a5805f0684ec07af783104"
     },
     {
-      "path": "cambridge-bank-v1/c11-Test-3.m4a",
-      "bytes": 10978144,
-      "sha256": "bd9739b5791216d51e05f05c10075888161b09e013a245cec0775931439de585"
+      "path": "cambridge-bank-v1/c12-Test-7.m4a",
+      "bytes": 10144660,
+      "sha256": "bb45b20c2112adb53910e1567cb9286de894e909e8ebe3db16372427445575cb"
     },
     {
-      "path": "cambridge-bank-v1/c11-Test-4.m4a",
-      "bytes": 10937080,
-      "sha256": "37f24f0f23cdd16377bff6471f7f3fb9b9bc7eee1127a4e355b2d8aea4b78ef3"
+      "path": "cambridge-bank-v1/c12-Test-8.m4a",
+      "bytes": 8958931,
+      "sha256": "4a5c253e488b32624a5067353cf50a4d7294a4e8d07ccc1f5c7d4ffea5f1fc94"
     },
     {
       "path": "cambridge-bank-v1/c12-p10.jpg",
@@ -1369,24 +1389,24 @@
       "sha256": "349beeefa5b3c969b314d755243582572efd4ba0e130ae2919c5bc6a9b743406"
     },
     {
-      "path": "cambridge-bank-v1/c12-Test-5.m4a",
-      "bytes": 9146765,
-      "sha256": "a72f597aeb13f2c3e05fe1ffabee91e2d1051d9ae1c3dd5446db00acadfe2f75"
+      "path": "cambridge-bank-v1/c13-Test-1.m4a",
+      "bytes": 7896721,
+      "sha256": "0aa47b4515b42a77432930780e2ace63bfc0bbed8da1f3c75f2e2fb9904bc3a0"
     },
     {
-      "path": "cambridge-bank-v1/c12-Test-6.m4a",
-      "bytes": 10171985,
-      "sha256": "3883933e49f46a2e0c138f483fcba2b8509d41d910a5805f0684ec07af783104"
+      "path": "cambridge-bank-v1/c13-Test-2.m4a",
+      "bytes": 9432029,
+      "sha256": "bbf874d6fcccde89d05602f3f979d4c310da2f1ffa5204f7f02d587cd00a87a8"
     },
     {
-      "path": "cambridge-bank-v1/c12-Test-7.m4a",
-      "bytes": 10144660,
-      "sha256": "bb45b20c2112adb53910e1567cb9286de894e909e8ebe3db16372427445575cb"
+      "path": "cambridge-bank-v1/c13-Test-3.m4a",
+      "bytes": 8116738,
+      "sha256": "5f47ffb9ed6688bb339cd669e4f6436b5767576e962811d8b1df7518f2e8760c"
     },
     {
-      "path": "cambridge-bank-v1/c12-Test-8.m4a",
-      "bytes": 8958931,
-      "sha256": "4a5c253e488b32624a5067353cf50a4d7294a4e8d07ccc1f5c7d4ffea5f1fc94"
+      "path": "cambridge-bank-v1/c13-Test-4.m4a",
+      "bytes": 8598629,
+      "sha256": "c692ac01cbf6807d91ae912090e7a507ff3eeeea35aa4b89a9396b6893746a4d"
     },
     {
       "path": "cambridge-bank-v1/c13-p10.jpg",
@@ -1974,24 +1994,24 @@
       "sha256": "84d1376a0f95a4da29026a80033c36f46ee7d179c1068ff99d2efd857e8f3a8e"
     },
     {
-      "path": "cambridge-bank-v1/c13-Test-1.m4a",
-      "bytes": 7896721,
-      "sha256": "0aa47b4515b42a77432930780e2ace63bfc0bbed8da1f3c75f2e2fb9904bc3a0"
+      "path": "cambridge-bank-v1/c14-Test-1.m4a",
+      "bytes": 11404066,
+      "sha256": "a3d3f4cb0970e1236d5d81fe069183d823cc7256764dc7c8c4bb805d0bcd7fc9"
     },
     {
-      "path": "cambridge-bank-v1/c13-Test-2.m4a",
-      "bytes": 9432029,
-      "sha256": "bbf874d6fcccde89d05602f3f979d4c310da2f1ffa5204f7f02d587cd00a87a8"
+      "path": "cambridge-bank-v1/c14-Test-2.m4a",
+      "bytes": 11681635,
+      "sha256": "49dbd3ed69b21821e29d17ffc2505eff23db37de860b2d8c53d517f32501a4b3"
     },
     {
-      "path": "cambridge-bank-v1/c13-Test-3.m4a",
-      "bytes": 8116738,
-      "sha256": "5f47ffb9ed6688bb339cd669e4f6436b5767576e962811d8b1df7518f2e8760c"
+      "path": "cambridge-bank-v1/c14-Test-3.m4a",
+      "bytes": 11229259,
+      "sha256": "637a1dfdbb981e10f96654b19f911bb13471280cb73d64fa3232a405adb035f9"
     },
     {
-      "path": "cambridge-bank-v1/c13-Test-4.m4a",
-      "bytes": 8598629,
-      "sha256": "c692ac01cbf6807d91ae912090e7a507ff3eeeea35aa4b89a9396b6893746a4d"
+      "path": "cambridge-bank-v1/c14-Test-4.m4a",
+      "bytes": 12155889,
+      "sha256": "3ffc80e3669cbde4f9fdb65e36ec536c877e71062ebfb3896b9f1ec46e89c0b8"
     },
     {
       "path": "cambridge-bank-v1/c14-p10.jpg",
@@ -2579,24 +2599,24 @@
       "sha256": "66cf9228a9ccbd6f30959db3810b1e3abae131dab1fb681bd7cab440e720d0ca"
     },
     {
-      "path": "cambridge-bank-v1/c14-Test-1.m4a",
-      "bytes": 11404066,
-      "sha256": "a3d3f4cb0970e1236d5d81fe069183d823cc7256764dc7c8c4bb805d0bcd7fc9"
+      "path": "cambridge-bank-v1/c15-Test-1.m4a",
+      "bytes": 11628534,
+      "sha256": "386c1eebf96aeb022f613063e2b71fd473160445d6c82e0baa218ad1edb2555f"
     },
     {
-      "path": "cambridge-bank-v1/c14-Test-2.m4a",
-      "bytes": 11681635,
-      "sha256": "49dbd3ed69b21821e29d17ffc2505eff23db37de860b2d8c53d517f32501a4b3"
+      "path": "cambridge-bank-v1/c15-Test-2.m4a",
+      "bytes": 11647725,
+      "sha256": "ecf4a6c4367d336da035aa835c210edf68ae571c9604a9cafeecdb84e72fccd8"
     },
     {
-      "path": "cambridge-bank-v1/c14-Test-3.m4a",
-      "bytes": 11229259,
-      "sha256": "637a1dfdbb981e10f96654b19f911bb13471280cb73d64fa3232a405adb035f9"
+      "path": "cambridge-bank-v1/c15-Test-3.m4a",
+      "bytes": 11070606,
+      "sha256": "ce91b244811585f6540ce4f07ce0c700c16a6c79f0d17010a73f0fe97ea3ba33"
     },
     {
-      "path": "cambridge-bank-v1/c14-Test-4.m4a",
-      "bytes": 12155889,
-      "sha256": "3ffc80e3669cbde4f9fdb65e36ec536c877e71062ebfb3896b9f1ec46e89c0b8"
+      "path": "cambridge-bank-v1/c15-Test-4.m4a",
+      "bytes": 10852172,
+      "sha256": "6b8822b6bf2a080eba526f776b055001b92bb51f5ea5b6ae81f58b61aadce1d8"
     },
     {
       "path": "cambridge-bank-v1/c15-p12.jpg",
@@ -3184,24 +3204,24 @@
       "sha256": "5d7e33c67ca1157d4e1420fbe2c5aadce1a029d01223a34e64b406abc76d5c82"
     },
     {
-      "path": "cambridge-bank-v1/c15-Test-1.m4a",
-      "bytes": 11628534,
-      "sha256": "386c1eebf96aeb022f613063e2b71fd473160445d6c82e0baa218ad1edb2555f"
+      "path": "cambridge-bank-v1/c16-Test-1.m4a",
+      "bytes": 10792898,
+      "sha256": "1347d960797f7905e6f40d234001b0b6ee6689e098697e8d1be6b349f55fef04"
     },
     {
-      "path": "cambridge-bank-v1/c15-Test-2.m4a",
-      "bytes": 11647725,
-      "sha256": "ecf4a6c4367d336da035aa835c210edf68ae571c9604a9cafeecdb84e72fccd8"
+      "path": "cambridge-bank-v1/c16-Test-2.m4a",
+      "bytes": 11174230,
+      "sha256": "2c33c217cb452781815c0dffce47b47fe9eeafa09c787082957a5561101bacc4"
     },
     {
-      "path": "cambridge-bank-v1/c15-Test-3.m4a",
-      "bytes": 11070606,
-      "sha256": "ce91b244811585f6540ce4f07ce0c700c16a6c79f0d17010a73f0fe97ea3ba33"
+      "path": "cambridge-bank-v1/c16-Test-3.m4a",
+      "bytes": 11266935,
+      "sha256": "8d2de43e514862e88ded8d1005b89f499775ca1ec07d4c301246e5c096470b62"
     },
     {
-      "path": "cambridge-bank-v1/c15-Test-4.m4a",
-      "bytes": 10852172,
-      "sha256": "6b8822b6bf2a080eba526f776b055001b92bb51f5ea5b6ae81f58b61aadce1d8"
+      "path": "cambridge-bank-v1/c16-Test-4.m4a",
+      "bytes": 10923759,
+      "sha256": "f2b085b419bccd9fabd41ad2ff0b6ad7cfa18ce704832870913b3df51ddfa92a"
     },
     {
       "path": "cambridge-bank-v1/c16-p11.jpg",
@@ -3794,24 +3814,24 @@
       "sha256": "1626c9ec754324baef2cee1975dcff0185ff19f601e393e4ee9f27630fe97247"
     },
     {
-      "path": "cambridge-bank-v1/c16-Test-1.m4a",
-      "bytes": 10792898,
-      "sha256": "1347d960797f7905e6f40d234001b0b6ee6689e098697e8d1be6b349f55fef04"
+      "path": "cambridge-bank-v1/c17-Test-1.m4a",
+      "bytes": 10803172,
+      "sha256": "ec67263b4e6e4846c0962ca5b7ab123450616a8bb9adaee659200ce63646b558"
     },
     {
-      "path": "cambridge-bank-v1/c16-Test-2.m4a",
-      "bytes": 11174230,
-      "sha256": "2c33c217cb452781815c0dffce47b47fe9eeafa09c787082957a5561101bacc4"
+      "path": "cambridge-bank-v1/c17-Test-2.m4a",
+      "bytes": 10908559,
+      "sha256": "9d3dda01138befa4b6bafdd41c55943c55565cb8e47829b6096b3b43156cc051"
     },
     {
-      "path": "cambridge-bank-v1/c16-Test-3.m4a",
-      "bytes": 11266935,
-      "sha256": "8d2de43e514862e88ded8d1005b89f499775ca1ec07d4c301246e5c096470b62"
+      "path": "cambridge-bank-v1/c17-Test-3.m4a",
+      "bytes": 11191382,
+      "sha256": "e637a77135eefef6fc594de06df0443a15f8ef8a6d5bf72d95548b2fa41d439e"
     },
     {
-      "path": "cambridge-bank-v1/c16-Test-4.m4a",
-      "bytes": 10923759,
-      "sha256": "f2b085b419bccd9fabd41ad2ff0b6ad7cfa18ce704832870913b3df51ddfa92a"
+      "path": "cambridge-bank-v1/c17-Test-4.m4a",
+      "bytes": 11071466,
+      "sha256": "a6caaeb537b389a5513ac98fbfc7f1cecf3219068d82a8a3489433b200afea51"
     },
     {
       "path": "cambridge-bank-v1/c17-p10.jpg",
@@ -4404,24 +4424,24 @@
       "sha256": "176850b2b98f2d4ccb4ec64a6b27abb2b675d0a85c7670b0aa38b8bd0d272213"
     },
     {
-      "path": "cambridge-bank-v1/c17-Test-1.m4a",
-      "bytes": 10803172,
-      "sha256": "ec67263b4e6e4846c0962ca5b7ab123450616a8bb9adaee659200ce63646b558"
+      "path": "cambridge-bank-v1/c18-Test-1.m4a",
+      "bytes": 10963469,
+      "sha256": "4f58b60839e4ff8bf1a470802e7878e7f28c2b3f4dae454518256bcd7429eba4"
     },
     {
-      "path": "cambridge-bank-v1/c17-Test-2.m4a",
-      "bytes": 10908559,
-      "sha256": "9d3dda01138befa4b6bafdd41c55943c55565cb8e47829b6096b3b43156cc051"
+      "path": "cambridge-bank-v1/c18-Test-2.m4a",
+      "bytes": 10943750,
+      "sha256": "848849f381603bf3450a11ef43df1c957a3e0ae4742dfac05d0ac575995e5e1b"
     },
     {
-      "path": "cambridge-bank-v1/c17-Test-3.m4a",
-      "bytes": 11191382,
-      "sha256": "e637a77135eefef6fc594de06df0443a15f8ef8a6d5bf72d95548b2fa41d439e"
+      "path": "cambridge-bank-v1/c18-Test-3.m4a",
+      "bytes": 10881747,
+      "sha256": "acd7ec54012d4a93c797d9502d22d44c54f550e0851b21710522b4c9f45668b5"
     },
     {
-      "path": "cambridge-bank-v1/c17-Test-4.m4a",
-      "bytes": 11071466,
-      "sha256": "a6caaeb537b389a5513ac98fbfc7f1cecf3219068d82a8a3489433b200afea51"
+      "path": "cambridge-bank-v1/c18-Test-4.m4a",
+      "bytes": 11147997,
+      "sha256": "04fe23eb92e94b91e4d4a56b5a7a149c9e5f46138a3d55543f34ec0bea87a63d"
     },
     {
       "path": "cambridge-bank-v1/c18-p12.jpg",
@@ -5024,24 +5044,84 @@
       "sha256": "8caa55210aed07c4197ba388ce17d6e76c234e48d8e880e1537d6693b8aa7a8a"
     },
     {
-      "path": "cambridge-bank-v1/c18-Test-1.m4a",
-      "bytes": 10963469,
-      "sha256": "4f58b60839e4ff8bf1a470802e7878e7f28c2b3f4dae454518256bcd7429eba4"
+      "path": "cambridge-bank-v1/c19-Test-1-Part-1.m4a",
+      "bytes": 2752279,
+      "sha256": "11e7201ff48bf98569f1091889919d080504f91c222e533f19c8ac76cb162198"
     },
     {
-      "path": "cambridge-bank-v1/c18-Test-2.m4a",
-      "bytes": 10943750,
-      "sha256": "848849f381603bf3450a11ef43df1c957a3e0ae4742dfac05d0ac575995e5e1b"
+      "path": "cambridge-bank-v1/c19-Test-1-Part-2.m4a",
+      "bytes": 2712838,
+      "sha256": "533c1ba364d1022711ca2b82abd50134221f495fec9cd2f085edf468a680929f"
     },
     {
-      "path": "cambridge-bank-v1/c18-Test-3.m4a",
-      "bytes": 10881747,
-      "sha256": "acd7ec54012d4a93c797d9502d22d44c54f550e0851b21710522b4c9f45668b5"
+      "path": "cambridge-bank-v1/c19-Test-1-Part-3.m4a",
+      "bytes": 2626667,
+      "sha256": "a6563a5f5cbda53d1dfa1b2c15598e1bec70708124a78c1a33ea48b83c0897b5"
     },
     {
-      "path": "cambridge-bank-v1/c18-Test-4.m4a",
-      "bytes": 11147997,
-      "sha256": "04fe23eb92e94b91e4d4a56b5a7a149c9e5f46138a3d55543f34ec0bea87a63d"
+      "path": "cambridge-bank-v1/c19-Test-1-Part-4.m4a",
+      "bytes": 2585671,
+      "sha256": "12d6fcaec882367411b1fe2753c3fe235ef1964919848d7002304ad8a1f1a26f"
+    },
+    {
+      "path": "cambridge-bank-v1/c19-Test-2-Part-1.m4a",
+      "bytes": 2999639,
+      "sha256": "4e53491aa44824ba128d3d7b9a7da37c0c40e01a13f7e1ed82dee15837af0662"
+    },
+    {
+      "path": "cambridge-bank-v1/c19-Test-2-Part-2.m4a",
+      "bytes": 2416705,
+      "sha256": "86c79299d7d73d833c52c1006423eb5136a95192d634f241d14063bf906c10a6"
+    },
+    {
+      "path": "cambridge-bank-v1/c19-Test-2-Part-3.m4a",
+      "bytes": 2553223,
+      "sha256": "2f5e095a14d59f66bd0e3ef8db87c5d4fd9b8a5734ef291457bf483d39baa5c2"
+    },
+    {
+      "path": "cambridge-bank-v1/c19-Test-2-Part-4.m4a",
+      "bytes": 2675160,
+      "sha256": "dfc343b4e34b56cf8da88af520cdc297e87613b28d79d8bde7666eebbc95067a"
+    },
+    {
+      "path": "cambridge-bank-v1/c19-Test-3-Part-1.m4a",
+      "bytes": 2183656,
+      "sha256": "81588992ea8d6d73581ebb184655d102c99d278a3b7c4bf643de7d471e23e91b"
+    },
+    {
+      "path": "cambridge-bank-v1/c19-Test-3-Part-2.m4a",
+      "bytes": 2315694,
+      "sha256": "b62fb9ea24f1bc9cd58d0852753f73b6821072784b7d0b7ab9683b16386f49c7"
+    },
+    {
+      "path": "cambridge-bank-v1/c19-Test-3-Part-3.m4a",
+      "bytes": 2636739,
+      "sha256": "5e4781dc1aae2e30a22174cf558555f71dc277231927ed202a001cff9dc8ad50"
+    },
+    {
+      "path": "cambridge-bank-v1/c19-Test-3-Part-4.m4a",
+      "bytes": 2557031,
+      "sha256": "cd98838e720f50113f56edf241719a1172279bd96612046faf75080eeb8bd4a3"
+    },
+    {
+      "path": "cambridge-bank-v1/c19-Test-4-Part-1.m4a",
+      "bytes": 2524485,
+      "sha256": "59d73590fd94d4d91a9e3034875d34f87692522efcc4a8b37043fb8b80a4e141"
+    },
+    {
+      "path": "cambridge-bank-v1/c19-Test-4-Part-2.m4a",
+      "bytes": 2431517,
+      "sha256": "9b1e713ff96a8bab3d28d2da25f147883be7bdb9c1b4953a682e64cc23394b0d"
+    },
+    {
+      "path": "cambridge-bank-v1/c19-Test-4-Part-3.m4a",
+      "bytes": 2676820,
+      "sha256": "de6abee8514853396055bdbd0d32d49c73712143639550b4409d8f8438c5c965"
+    },
+    {
+      "path": "cambridge-bank-v1/c19-Test-4-Part-4.m4a",
+      "bytes": 3235169,
+      "sha256": "1b5131cf5b41e160070504add386c6ca359d36a45de124b5f3f7c41250f49acf"
     },
     {
       "path": "cambridge-bank-v1/c19-p10.jpg",
@@ -5649,84 +5729,84 @@
       "sha256": "399c16073199b809f344fd6319d0f9832b3a10991fc950bcedf3a67715a7613c"
     },
     {
-      "path": "cambridge-bank-v1/c19-Test-1-Part-1.m4a",
-      "bytes": 2752279,
-      "sha256": "11e7201ff48bf98569f1091889919d080504f91c222e533f19c8ac76cb162198"
+      "path": "cambridge-bank-v1/c20-Test-1-Part-1.m4a",
+      "bytes": 2201556,
+      "sha256": "c84d531f02c4f497528370dacb5dfec24ab0d90cb50b9362638e9612cd688ccc"
     },
     {
-      "path": "cambridge-bank-v1/c19-Test-1-Part-2.m4a",
-      "bytes": 2712838,
-      "sha256": "533c1ba364d1022711ca2b82abd50134221f495fec9cd2f085edf468a680929f"
+      "path": "cambridge-bank-v1/c20-Test-1-Part-2.m4a",
+      "bytes": 2499324,
+      "sha256": "6305956419d8c5924ce2ef40794c38f127b29fa5ca28040a19b5dc65af13328c"
     },
     {
-      "path": "cambridge-bank-v1/c19-Test-1-Part-3.m4a",
-      "bytes": 2626667,
-      "sha256": "a6563a5f5cbda53d1dfa1b2c15598e1bec70708124a78c1a33ea48b83c0897b5"
+      "path": "cambridge-bank-v1/c20-Test-1-Part-3.m4a",
+      "bytes": 2373827,
+      "sha256": "c5300cf69b3c8d8de581c153501f1476feac0e039c4b1750de3045d73be77430"
     },
     {
-      "path": "cambridge-bank-v1/c19-Test-1-Part-4.m4a",
-      "bytes": 2585671,
-      "sha256": "12d6fcaec882367411b1fe2753c3fe235ef1964919848d7002304ad8a1f1a26f"
+      "path": "cambridge-bank-v1/c20-Test-1-Part-4.m4a",
+      "bytes": 2137906,
+      "sha256": "4c93d8c091e35c4e3afb7090228d0d7ebf4bac19905b7105fc3f4d291d60406c"
     },
     {
-      "path": "cambridge-bank-v1/c19-Test-2-Part-1.m4a",
-      "bytes": 2999639,
-      "sha256": "4e53491aa44824ba128d3d7b9a7da37c0c40e01a13f7e1ed82dee15837af0662"
+      "path": "cambridge-bank-v1/c20-Test-2-Part-1.m4a",
+      "bytes": 1643327,
+      "sha256": "591cb65276758282cfa38e93535d4b4cf82765c1c0d85e29a89e7aa5070d6699"
     },
     {
-      "path": "cambridge-bank-v1/c19-Test-2-Part-2.m4a",
-      "bytes": 2416705,
-      "sha256": "86c79299d7d73d833c52c1006423eb5136a95192d634f241d14063bf906c10a6"
+      "path": "cambridge-bank-v1/c20-Test-2-Part-2.m4a",
+      "bytes": 1992465,
+      "sha256": "c6860699a605c3d7eb75a58b81bec55ee20a89a42008246805259597345ee51a"
     },
     {
-      "path": "cambridge-bank-v1/c19-Test-2-Part-3.m4a",
-      "bytes": 2553223,
-      "sha256": "2f5e095a14d59f66bd0e3ef8db87c5d4fd9b8a5734ef291457bf483d39baa5c2"
+      "path": "cambridge-bank-v1/c20-Test-2-Part-3.m4a",
+      "bytes": 1847175,
+      "sha256": "21ae5da56e7cd82f24095b60f3269431e395e5973f6c59be6e33434dc7af7437"
     },
     {
-      "path": "cambridge-bank-v1/c19-Test-2-Part-4.m4a",
-      "bytes": 2675160,
-      "sha256": "dfc343b4e34b56cf8da88af520cdc297e87613b28d79d8bde7666eebbc95067a"
+      "path": "cambridge-bank-v1/c20-Test-2-Part-4.m4a",
+      "bytes": 3341895,
+      "sha256": "96f8e507d20a4739c271f1b8b4f9ffe6d38f6aa815268d70cbba6e7befc3b70d"
     },
     {
-      "path": "cambridge-bank-v1/c19-Test-3-Part-1.m4a",
-      "bytes": 2183656,
-      "sha256": "81588992ea8d6d73581ebb184655d102c99d278a3b7c4bf643de7d471e23e91b"
+      "path": "cambridge-bank-v1/c20-Test-3-Part-1.m4a",
+      "bytes": 1881929,
+      "sha256": "b487140825ddee0dce1a9b0b618ddf91bdb9c38ea77d37d4d68258896aab8e6b"
     },
     {
-      "path": "cambridge-bank-v1/c19-Test-3-Part-2.m4a",
-      "bytes": 2315694,
-      "sha256": "b62fb9ea24f1bc9cd58d0852753f73b6821072784b7d0b7ab9683b16386f49c7"
+      "path": "cambridge-bank-v1/c20-Test-3-Part-2.m4a",
+      "bytes": 2084607,
+      "sha256": "78d93c9054fa17d67e814e5ea1022782345b5c83081a5ebf2f3e9c4193584076"
     },
     {
-      "path": "cambridge-bank-v1/c19-Test-3-Part-3.m4a",
-      "bytes": 2636739,
-      "sha256": "5e4781dc1aae2e30a22174cf558555f71dc277231927ed202a001cff9dc8ad50"
+      "path": "cambridge-bank-v1/c20-Test-3-Part-3.m4a",
+      "bytes": 2163204,
+      "sha256": "2ece8070916ac96f4cbd628631414b86247df41e576767f44952134b6fc12cab"
     },
     {
-      "path": "cambridge-bank-v1/c19-Test-3-Part-4.m4a",
-      "bytes": 2557031,
-      "sha256": "cd98838e720f50113f56edf241719a1172279bd96612046faf75080eeb8bd4a3"
+      "path": "cambridge-bank-v1/c20-Test-3-Part-4.m4a",
+      "bytes": 3074458,
+      "sha256": "7c7d5b05348d4c57443bea94325f36237bad2d999958f122845365cd22b61442"
     },
     {
-      "path": "cambridge-bank-v1/c19-Test-4-Part-1.m4a",
-      "bytes": 2524485,
-      "sha256": "59d73590fd94d4d91a9e3034875d34f87692522efcc4a8b37043fb8b80a4e141"
+      "path": "cambridge-bank-v1/c20-Test-4-Part-1.m4a",
+      "bytes": 1964839,
+      "sha256": "59f12b5db358bea19357eebdaf168b8d9feccbbc2a14032689b03cd18e480735"
     },
     {
-      "path": "cambridge-bank-v1/c19-Test-4-Part-2.m4a",
-      "bytes": 2431517,
-      "sha256": "9b1e713ff96a8bab3d28d2da25f147883be7bdb9c1b4953a682e64cc23394b0d"
+      "path": "cambridge-bank-v1/c20-Test-4-Part-2.m4a",
+      "bytes": 2311132,
+      "sha256": "5650fc6541453773d1841bfd39231b569ea136c2e67c5ab5ff6b8123a550dbfc"
     },
     {
-      "path": "cambridge-bank-v1/c19-Test-4-Part-3.m4a",
-      "bytes": 2676820,
-      "sha256": "de6abee8514853396055bdbd0d32d49c73712143639550b4409d8f8438c5c965"
+      "path": "cambridge-bank-v1/c20-Test-4-Part-3.m4a",
+      "bytes": 2313706,
+      "sha256": "825dc71c38f3fa354bb721fae0be4fb5c9dc66e6e4825ea42cfe8afaa9991be0"
     },
     {
-      "path": "cambridge-bank-v1/c19-Test-4-Part-4.m4a",
-      "bytes": 3235169,
-      "sha256": "1b5131cf5b41e160070504add386c6ca359d36a45de124b5f3f7c41250f49acf"
+      "path": "cambridge-bank-v1/c20-Test-4-Part-4.m4a",
+      "bytes": 2118426,
+      "sha256": "2f3b84d9483911562843c993682f41b617bd82d8b2887e79809e1d0627aaaea3"
     },
     {
       "path": "cambridge-bank-v1/c20-p12.jpg",
@@ -6329,84 +6409,84 @@
       "sha256": "8d84fe5f05f29a7859315d615d660193aa37e5edeb154f29d6236a2c42212ddc"
     },
     {
-      "path": "cambridge-bank-v1/c20-Test-1-Part-1.m4a",
-      "bytes": 2201556,
-      "sha256": "c84d531f02c4f497528370dacb5dfec24ab0d90cb50b9362638e9612cd688ccc"
+      "path": "cambridge-bank-v1/c21-Test-1-Part-1.m4a",
+      "bytes": 2915893,
+      "sha256": "70ae69b92aaee4de39f8fc9b07d34fd7dba966b92a44e6d13a5ffafac2007503"
     },
     {
-      "path": "cambridge-bank-v1/c20-Test-1-Part-2.m4a",
-      "bytes": 2499324,
-      "sha256": "6305956419d8c5924ce2ef40794c38f127b29fa5ca28040a19b5dc65af13328c"
+      "path": "cambridge-bank-v1/c21-Test-1-Part-2.m4a",
+      "bytes": 2776962,
+      "sha256": "76704b7147f30b74aa930f877d2d1dc465cb311a2040c3dd5bc07faade9f4a33"
     },
     {
-      "path": "cambridge-bank-v1/c20-Test-1-Part-3.m4a",
-      "bytes": 2373827,
-      "sha256": "c5300cf69b3c8d8de581c153501f1476feac0e039c4b1750de3045d73be77430"
+      "path": "cambridge-bank-v1/c21-Test-1-Part-3.m4a",
+      "bytes": 2598447,
+      "sha256": "092cd9f87c0827b356b18089fe9161df65fe054dd198a59943b108ddc4302b48"
     },
     {
-      "path": "cambridge-bank-v1/c20-Test-1-Part-4.m4a",
-      "bytes": 2137906,
-      "sha256": "4c93d8c091e35c4e3afb7090228d0d7ebf4bac19905b7105fc3f4d291d60406c"
+      "path": "cambridge-bank-v1/c21-Test-1-Part-4.m4a",
+      "bytes": 3409033,
+      "sha256": "e9844abad82403b18df484f789bae678f47da8c417da1118924676744a647b73"
     },
     {
-      "path": "cambridge-bank-v1/c20-Test-2-Part-1.m4a",
-      "bytes": 1643327,
-      "sha256": "591cb65276758282cfa38e93535d4b4cf82765c1c0d85e29a89e7aa5070d6699"
+      "path": "cambridge-bank-v1/c21-Test-2-Part-1.m4a",
+      "bytes": 3131135,
+      "sha256": "e16c401ae2bc00052444e5b525aa89c623b7be70708d23d559c1bd63a17975b5"
     },
     {
-      "path": "cambridge-bank-v1/c20-Test-2-Part-2.m4a",
-      "bytes": 1992465,
-      "sha256": "c6860699a605c3d7eb75a58b81bec55ee20a89a42008246805259597345ee51a"
+      "path": "cambridge-bank-v1/c21-Test-2-Part-2.m4a",
+      "bytes": 2277340,
+      "sha256": "0492e9e4a199220c1ca1fb38a1900282b7ee4a7cef29c481bd70b7c741968cf1"
     },
     {
-      "path": "cambridge-bank-v1/c20-Test-2-Part-3.m4a",
-      "bytes": 1847175,
-      "sha256": "21ae5da56e7cd82f24095b60f3269431e395e5973f6c59be6e33434dc7af7437"
+      "path": "cambridge-bank-v1/c21-Test-2-Part-3.m4a",
+      "bytes": 2786868,
+      "sha256": "446b16a555b538100e4c779cc9a01e6ad66878736f8f8ff87d0f139e80f1996e"
     },
     {
-      "path": "cambridge-bank-v1/c20-Test-2-Part-4.m4a",
-      "bytes": 3341895,
-      "sha256": "96f8e507d20a4739c271f1b8b4f9ffe6d38f6aa815268d70cbba6e7befc3b70d"
+      "path": "cambridge-bank-v1/c21-Test-2-Part-4.m4a",
+      "bytes": 2860808,
+      "sha256": "e970b1a829706c6935426386b837f340a415c9bc25fc80f70dc4bbc312c6081c"
     },
     {
-      "path": "cambridge-bank-v1/c20-Test-3-Part-1.m4a",
-      "bytes": 1881929,
-      "sha256": "b487140825ddee0dce1a9b0b618ddf91bdb9c38ea77d37d4d68258896aab8e6b"
+      "path": "cambridge-bank-v1/c21-Test-3-Part-1.m4a",
+      "bytes": 2685159,
+      "sha256": "ca18be1f7c930da5bed223345cbe3d1bfd347d550aeaa8eeaa08287d08c25cd7"
     },
     {
-      "path": "cambridge-bank-v1/c20-Test-3-Part-2.m4a",
-      "bytes": 2084607,
-      "sha256": "78d93c9054fa17d67e814e5ea1022782345b5c83081a5ebf2f3e9c4193584076"
+      "path": "cambridge-bank-v1/c21-Test-3-Part-2.m4a",
+      "bytes": 2543442,
+      "sha256": "7c0404204e583dfeb4957276045a416fffafacfb675bb4ee735a4edbde87f0f9"
     },
     {
-      "path": "cambridge-bank-v1/c20-Test-3-Part-3.m4a",
-      "bytes": 2163204,
-      "sha256": "2ece8070916ac96f4cbd628631414b86247df41e576767f44952134b6fc12cab"
+      "path": "cambridge-bank-v1/c21-Test-3-Part-3.m4a",
+      "bytes": 2442060,
+      "sha256": "70ace279f3bf9c438cfd1afbccaefea122f949d29aaaedd81886f01965603c57"
     },
     {
-      "path": "cambridge-bank-v1/c20-Test-3-Part-4.m4a",
-      "bytes": 3074458,
-      "sha256": "7c7d5b05348d4c57443bea94325f36237bad2d999958f122845365cd22b61442"
+      "path": "cambridge-bank-v1/c21-Test-3-Part-4.m4a",
+      "bytes": 3472892,
+      "sha256": "a236d8163f14c4af903b0f1f25bfbefd1763811ccbc67a1757b1102b3043c766"
     },
     {
-      "path": "cambridge-bank-v1/c20-Test-4-Part-1.m4a",
-      "bytes": 1964839,
-      "sha256": "59f12b5db358bea19357eebdaf168b8d9feccbbc2a14032689b03cd18e480735"
+      "path": "cambridge-bank-v1/c21-Test-4-Part-1.m4a",
+      "bytes": 2643565,
+      "sha256": "cfc13d40da6787c670239f43492484d80644dae1d2b5dfcec368d18ebb43a40f"
     },
     {
-      "path": "cambridge-bank-v1/c20-Test-4-Part-2.m4a",
-      "bytes": 2311132,
-      "sha256": "5650fc6541453773d1841bfd39231b569ea136c2e67c5ab5ff6b8123a550dbfc"
+      "path": "cambridge-bank-v1/c21-Test-4-Part-2.m4a",
+      "bytes": 2671254,
+      "sha256": "c464880ec25d8820243ee4e439697f7c6cd33e09e133568741f1c6720e8b00c0"
     },
     {
-      "path": "cambridge-bank-v1/c20-Test-4-Part-3.m4a",
-      "bytes": 2313706,
-      "sha256": "825dc71c38f3fa354bb721fae0be4fb5c9dc66e6e4825ea42cfe8afaa9991be0"
+      "path": "cambridge-bank-v1/c21-Test-4-Part-3.m4a",
+      "bytes": 2437052,
+      "sha256": "f39a4da61c49998530b9bab5879ce2816a74093032e96b8d5f6d7ae0c1e5982c"
     },
     {
-      "path": "cambridge-bank-v1/c20-Test-4-Part-4.m4a",
-      "bytes": 2118426,
-      "sha256": "2f3b84d9483911562843c993682f41b617bd82d8b2887e79809e1d0627aaaea3"
+      "path": "cambridge-bank-v1/c21-Test-4-Part-4.m4a",
+      "bytes": 2772133,
+      "sha256": "a5e1c7d32eb8131fb9d83724aa2fb9f07a364b61dd29432a11f7e6faa0e90ccd"
     },
     {
       "path": "cambridge-bank-v1/c21-p11.jpg",
@@ -6689,86 +6769,6 @@
       "sha256": "8ae18abc58d9a681e7926f6214a83757725b0d783ca2c18b8eff91a972d4dd68"
     },
     {
-      "path": "cambridge-bank-v1/c21-Test-1-Part-1.m4a",
-      "bytes": 2915893,
-      "sha256": "70ae69b92aaee4de39f8fc9b07d34fd7dba966b92a44e6d13a5ffafac2007503"
-    },
-    {
-      "path": "cambridge-bank-v1/c21-Test-1-Part-2.m4a",
-      "bytes": 2776962,
-      "sha256": "76704b7147f30b74aa930f877d2d1dc465cb311a2040c3dd5bc07faade9f4a33"
-    },
-    {
-      "path": "cambridge-bank-v1/c21-Test-1-Part-3.m4a",
-      "bytes": 2598447,
-      "sha256": "092cd9f87c0827b356b18089fe9161df65fe054dd198a59943b108ddc4302b48"
-    },
-    {
-      "path": "cambridge-bank-v1/c21-Test-1-Part-4.m4a",
-      "bytes": 3409033,
-      "sha256": "e9844abad82403b18df484f789bae678f47da8c417da1118924676744a647b73"
-    },
-    {
-      "path": "cambridge-bank-v1/c21-Test-2-Part-1.m4a",
-      "bytes": 3131135,
-      "sha256": "e16c401ae2bc00052444e5b525aa89c623b7be70708d23d559c1bd63a17975b5"
-    },
-    {
-      "path": "cambridge-bank-v1/c21-Test-2-Part-2.m4a",
-      "bytes": 2277340,
-      "sha256": "0492e9e4a199220c1ca1fb38a1900282b7ee4a7cef29c481bd70b7c741968cf1"
-    },
-    {
-      "path": "cambridge-bank-v1/c21-Test-2-Part-3.m4a",
-      "bytes": 2786868,
-      "sha256": "446b16a555b538100e4c779cc9a01e6ad66878736f8f8ff87d0f139e80f1996e"
-    },
-    {
-      "path": "cambridge-bank-v1/c21-Test-2-Part-4.m4a",
-      "bytes": 2860808,
-      "sha256": "e970b1a829706c6935426386b837f340a415c9bc25fc80f70dc4bbc312c6081c"
-    },
-    {
-      "path": "cambridge-bank-v1/c21-Test-3-Part-1.m4a",
-      "bytes": 2685159,
-      "sha256": "ca18be1f7c930da5bed223345cbe3d1bfd347d550aeaa8eeaa08287d08c25cd7"
-    },
-    {
-      "path": "cambridge-bank-v1/c21-Test-3-Part-2.m4a",
-      "bytes": 2543442,
-      "sha256": "7c0404204e583dfeb4957276045a416fffafacfb675bb4ee735a4edbde87f0f9"
-    },
-    {
-      "path": "cambridge-bank-v1/c21-Test-3-Part-3.m4a",
-      "bytes": 2442060,
-      "sha256": "70ace279f3bf9c438cfd1afbccaefea122f949d29aaaedd81886f01965603c57"
-    },
-    {
-      "path": "cambridge-bank-v1/c21-Test-3-Part-4.m4a",
-      "bytes": 3472892,
-      "sha256": "a236d8163f14c4af903b0f1f25bfbefd1763811ccbc67a1757b1102b3043c766"
-    },
-    {
-      "path": "cambridge-bank-v1/c21-Test-4-Part-1.m4a",
-      "bytes": 2643565,
-      "sha256": "cfc13d40da6787c670239f43492484d80644dae1d2b5dfcec368d18ebb43a40f"
-    },
-    {
-      "path": "cambridge-bank-v1/c21-Test-4-Part-2.m4a",
-      "bytes": 2671254,
-      "sha256": "c464880ec25d8820243ee4e439697f7c6cd33e09e133568741f1c6720e8b00c0"
-    },
-    {
-      "path": "cambridge-bank-v1/c21-Test-4-Part-3.m4a",
-      "bytes": 2437052,
-      "sha256": "f39a4da61c49998530b9bab5879ce2816a74093032e96b8d5f6d7ae0c1e5982c"
-    },
-    {
-      "path": "cambridge-bank-v1/c21-Test-4-Part-4.m4a",
-      "bytes": 2772133,
-      "sha256": "a5e1c7d32eb8131fb9d83724aa2fb9f07a364b61dd29432a11f7e6faa0e90ccd"
-    },
-    {
       "path": "case-assets/official-diagram-original.png",
       "bytes": 82776,
       "sha256": "885344e7f452918d71a02a542113fca1e34e8b3c565d847c41e474b110bae706"
@@ -6979,6 +6979,16 @@
       "sha256": "1c9bda18d7572e3f4c3c83bae1fa39ee49013b96c55c05a67ed3e9f0d5cb681a"
     },
     {
+      "path": "local-dictionary/LICENSE",
+      "bytes": 1063,
+      "sha256": "f8552dd246f61a4e064569eae6194a01c6b3d63b03bf27c6ca863593c549ed0f"
+    },
+    {
+      "path": "local-dictionary/SOURCE.md",
+      "bytes": 791,
+      "sha256": "c4528bd35f5b8617428daef64a5ef89c0e50dfd2806bd0fdf716ed473b0f1d8f"
+    },
+    {
       "path": "local-dictionary/dictionary-engine.e7f28f76d3709df0ca23.js",
       "bytes": 19813,
       "sha256": "e7f28f76d3709df0ca2322883a4a4bac132184675620562c0d41891566d59fff"
@@ -7007,11 +7017,6 @@
       "path": "local-dictionary/dictionary.css",
       "bytes": 746,
       "sha256": "854afff7a1777b8f734d5c6801cbbfc1dd8956fc0994b6561d63ff5056f699fc"
-    },
-    {
-      "path": "local-dictionary/LICENSE",
-      "bytes": 1063,
-      "sha256": "f8552dd246f61a4e064569eae6194a01c6b3d63b03bf27c6ca863593c549ed0f"
     },
     {
       "path": "local-dictionary/shards/__.json.gz.bin",
@@ -10524,9 +10529,9 @@
       "sha256": "7edef0d83bdb830700b783b3f18da7d56046694bdf8127f1eb952fe68f9c1a23"
     },
     {
-      "path": "local-dictionary/SOURCE.md",
-      "bytes": 791,
-      "sha256": "c4528bd35f5b8617428daef64a5ef89c0e50dfd2806bd0fdf716ed473b0f1d8f"
+      "path": "progressive-build.json",
+      "bytes": 481906,
+      "sha256": "79f7fd455fb06f2666b9b24217080a3d1a4d958690c1eacbb640db451457d9b1"
     },
     {
       "path": "progressive/content.050352c4603ff4a7a280.json",
@@ -11047,11 +11052,6 @@
       "path": "progressive/manifest.ef587b123d6309a5b0eb.json",
       "bytes": 14210,
       "sha256": "ef587b123d6309a5b0ebb1137bf8eb9b4952b47db69a59e0e04ffe0fb6cc5efa"
-    },
-    {
-      "path": "progressive-build.json",
-      "bytes": 481906,
-      "sha256": "79f7fd455fb06f2666b9b24217080a3d1a4d958690c1eacbb640db451457d9b1"
     },
     {
       "path": "reading-bank-v1/199bb01dc99800679cc4.png",
@@ -19769,6 +19769,11 @@
       "sha256": "b53b6668b371b5d3ea19a11dcdd488b767398eb8171914895f6f4f9f30a0e0a0"
     },
     {
+      "path": "word-context/data/reading-hotlist-context.json",
+      "bytes": 571574,
+      "sha256": "6db006b3c3ce5b22f9da051b35a8d898811b54e9ef47634c20d3549ce3b4b76a"
+    },
+    {
       "path": "word-context/data/recitation/manifest.json",
       "bytes": 4291,
       "sha256": "dc614fbebd731ba66a2167bac9a2b8b69b9811b6c1a6028c882bd5d4230dcbce"
@@ -19815,8 +19820,8 @@
     },
     {
       "path": "word-context/data/translations.json",
-      "bytes": 920413,
-      "sha256": "b84fb199e5e7f274870a6e201ef4cde183c054ab15bce29746ddf851548ae5d1"
+      "bytes": 1074764,
+      "sha256": "c354a240ccb18fdca8e61cc5597e7f68a0150f37a1f5c28d0580f2f2515f9a54"
     },
     {
       "path": "word-context/data/words.json",
@@ -19825,8 +19830,8 @@
     },
     {
       "path": "word-context/index.html",
-      "bytes": 1189,
-      "sha256": "30c45a1526413cefd148b001eaa294ed1bde696896a837f8a4ebe50926d5942f"
+      "bytes": 1203,
+      "sha256": "3582f7b54fd378e4d6fe9f3953f9256e26161ca4f4258b81df5abffa55c41f88"
     },
     {
       "path": "word-context/reading/aids.js",
@@ -20500,8 +20505,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2016777336785571842.json",
-      "bytes": 5952,
-      "sha256": "9e3e997346feaf6caa663700e6675ba67314273a0f7d6d6684ab229796be72f9"
+      "bytes": 23080,
+      "sha256": "77d25aa859b404d9694ebbd8a3f19801b39bc8cf685cfa39939693a49c68360e"
     },
     {
       "path": "word-context/reading/data/articles/jf-2016878334334046209.json",
@@ -20525,8 +20530,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445822894081.json",
-      "bytes": 5658,
-      "sha256": "92e9ae63807cbae39189463c90ec93cb7c64e30c19dad80c9a8c062eede7d723"
+      "bytes": 16159,
+      "sha256": "cc882d947223a180673258a6b2b8781610fc9aeb02e3b1cd39c081df33ff9c63"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445822894082.json",
@@ -20540,8 +20545,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445827088386.json",
-      "bytes": 6205,
-      "sha256": "650c2c466f4a85de0dc33f264db7b9d2dd6e12a6aed95e7b0553470fad239e1b"
+      "bytes": 19958,
+      "sha256": "467671adc19ca1e01592362e98b4ddd3f108d4afaf7203f639649eb6ecc2cecb"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445827088387.json",
@@ -20560,8 +20565,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445835476994.json",
-      "bytes": 6185,
-      "sha256": "94baceb4bc6878b25424d631b268b9caa0a6c0a3e6e400c15f6159d9353b481f"
+      "bytes": 16943,
+      "sha256": "2c950c683adde9b959091e7b227ffa464d01df4bb6ba74e7ef654db98703589b"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445835476995.json",
@@ -20585,8 +20590,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445843865602.json",
-      "bytes": 5671,
-      "sha256": "5cc6aca12e5158573c3220fe0d01b9f4aec3d5facf3edd6a8bb61c516c63b99f"
+      "bytes": 17479,
+      "sha256": "2880c863b6d7c002afa15e03adc4f7c2bf75d93405ec950aa1ba66430d3981e5"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445843865603.json",
@@ -20600,13 +20605,13 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445848059906.json",
-      "bytes": 5679,
-      "sha256": "93b5320815053f540bdc6f74ec5182a7ceb8916ae8e5d0a71eae99891a4a8165"
+      "bytes": 17223,
+      "sha256": "976b261973a2998bc26c90f26d2cd60782733b60766b1123bbe83b567acdf388"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445848059907.json",
-      "bytes": 4849,
-      "sha256": "d3dbc5f6492d37c78b8ed98403004144ebfe45bbe16b36d75afa9ef823e43e1c"
+      "bytes": 16389,
+      "sha256": "4df9495b0bd4c1b62488beee0f9e5ac70e7a2f52a3a0086097c0571ac50e3873"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445852254209.json",
@@ -20630,13 +20635,13 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445856448515.json",
-      "bytes": 5954,
-      "sha256": "a7430fc5741a96e111bebff498504b52ae0e387fcb5f481515edc055e775a503"
+      "bytes": 17763,
+      "sha256": "d1cff5ddf2dcab5db1f3e4cfd3aa5195a76636fde6baf3be0238b557d500418a"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445856448516.json",
-      "bytes": 6324,
-      "sha256": "5b4757b9af38b2e4913f2b8e8cca4b10552f22e15c1081c31737fb5adb5717cf"
+      "bytes": 19208,
+      "sha256": "edd558f307b85c8770fd7108f1700c19db12491b20c27da13526ec7800422595"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445860642818.json",
@@ -20685,8 +20690,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445873225730.json",
-      "bytes": 5691,
-      "sha256": "c0ae21ea61cc364095cbdb7b59696d2ddcb3d7af8fa470ab98b65fc0c34499f1"
+      "bytes": 17742,
+      "sha256": "ffd8bbf2d5b6f77a765f72e93e6d9963ce154517c7d3b15765de895254468e50"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445873225731.json",
@@ -20740,8 +20745,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445885808644.json",
-      "bytes": 5918,
-      "sha256": "6e68c3d1f5020b74a4a0df99ed34fb15ed4fd103ddcdc6cf3eb1d6502a277ada"
+      "bytes": 27732,
+      "sha256": "73826eaeae814dcc759e9d5b0a0d81843cf7baf67bbc205956f96f71a6e7861d"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445890002945.json",
@@ -20785,8 +20790,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445906780161.json",
-      "bytes": 6142,
-      "sha256": "bb6568810c9765e484d92c8fdc41c253e0d54c9101e637e69ef19e2c1dac7a05"
+      "bytes": 19271,
+      "sha256": "0df0581119148e66304465c8f43d5298fd46136cc82576295dbacb0dd6d0f542"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445906780162.json",
@@ -20805,13 +20810,13 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445915168769.json",
-      "bytes": 6796,
-      "sha256": "e41a027329b9949d5bfbd1dd0db1a78bcfec0e3c429b644cb7702db0e7cae9b9"
+      "bytes": 21632,
+      "sha256": "c270d9bcf83e909d403bcd0b6e91c34d5ac397e8a9d8a98d7151c123ef0cc9a4"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445915168770.json",
-      "bytes": 5091,
-      "sha256": "870a5dbfee93d0d5a5e8357d3eaa8520eb82527c40537fe31d7843b59fbf41de"
+      "bytes": 18638,
+      "sha256": "e9511fb0d4b8625f34ffe86357e5199f80f3db769cc9740b4eb6ea22c1d058ae"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445915168771.json",
@@ -20845,8 +20850,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445923557379.json",
-      "bytes": 6194,
-      "sha256": "e020384cb68835c233035f436e2343a6c0f0bd705e0bdb5b5c97f3edfb3b943c"
+      "bytes": 19947,
+      "sha256": "e4f2d31828827fa4dfc8ac0205b9183c4609196e56d4c484181788a531485ce9"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445927751681.json",
@@ -20880,13 +20885,13 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445931945989.json",
-      "bytes": 6018,
-      "sha256": "69ad9c8909292caec23daef19a75da7b4bfdd0082137e07795d51ab15f49662d"
+      "bytes": 18973,
+      "sha256": "5f6da27cc578948c692809840f9ed5470780c7c8dd711d7cd79b760f83a92259"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445936140289.json",
-      "bytes": 5096,
-      "sha256": "8400aeef943ad85d1490db9c945d7f16371ddcfe8b58d86b80064ec8d53b35dd"
+      "bytes": 18988,
+      "sha256": "e02f8566cff7c9ae023012db6ddd5f1ee42c2c84a7771741d52d94c8199677ad"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445936140290.json",
@@ -20900,8 +20905,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445940334594.json",
-      "bytes": 6029,
-      "sha256": "ab99accbc2c4973a9bd458e6b9b096230987d3396080a277971be04ccda13709"
+      "bytes": 18213,
+      "sha256": "49cdd5165c817bdc2b98109716d85b856ad85f6bde734a786d5e4a1c3f9e4f07"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445940334595.json",
@@ -20915,8 +20920,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445944528897.json",
-      "bytes": 5295,
-      "sha256": "45fb47609d66f9962871cbfdc487eb949e1a1bbd3c335267498b57d72a9a41d1"
+      "bytes": 16038,
+      "sha256": "dc7c22b9aa3c28046689611c1d9e0b71723ed4493d6a3bff4d5fe2d313f6c044"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445944528898.json",
@@ -20930,8 +20935,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445948723201.json",
-      "bytes": 6159,
-      "sha256": "86b8d879a414d15dae18489b8859b31550c7a691da2e47ac7f2428c4cc3c238f"
+      "bytes": 18585,
+      "sha256": "ecbca5957856054fedd7ab9c20fba7a3473b47d2042621f8f28f682169450de8"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445948723202.json",
@@ -20975,13 +20980,13 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445965500417.json",
-      "bytes": 5592,
-      "sha256": "4be658d8f34f62a92dec8b30bac227fdc56c30066b0347b3e90eed8955bee538"
+      "bytes": 19456,
+      "sha256": "9023efe3059305d54b54762a0c6de10ea31c638b5e7f3ccb217342cba2817b35"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445965500418.json",
-      "bytes": 6110,
-      "sha256": "e5617b7fa909fef5d47f602ae29eeec71431f87256a1d1d891f77a15f4e0d2b1"
+      "bytes": 21604,
+      "sha256": "10b1e10022dbe36b67a68d46b3d5af2c48cd65152aa70f8d97ab4e10a147b2a4"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445969694722.json",
@@ -20990,13 +20995,13 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445969694723.json",
-      "bytes": 5959,
-      "sha256": "928302539c9e9918c284fb190704763a864d3f325591fb97f67d45f73c3616e0"
+      "bytes": 22888,
+      "sha256": "552a6ea8eb9028c30c32678873223bb74a7020cf93693a5dfb16bfb042e40702"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445969694724.json",
-      "bytes": 4917,
-      "sha256": "a68e57433e8f5c4a9438158ec4ce655c50ffdf4813812248bf26194f07d6567b"
+      "bytes": 18196,
+      "sha256": "249dfc0595672f3731417d65a6bf5009f4ef338259138da54a189387a4056fcf"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445973889026.json",
@@ -21035,8 +21040,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445982277634.json",
-      "bytes": 6508,
-      "sha256": "d0b442ba214fa9fdaf78e927164d69d05ee4734705ff3a2632483bff8bb5f96e"
+      "bytes": 21558,
+      "sha256": "a78b0f13e3a483e4e28a5eb0016fb0e7d846d9e9f4838a8ad2489ed3bdd5c43f"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445982277635.json",
@@ -21055,8 +21060,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445986471939.json",
-      "bytes": 5634,
-      "sha256": "7991033d5eeb734965b95e463715e8b803a0bdbea8a33e3fd65a6692e0d0a4c8"
+      "bytes": 19953,
+      "sha256": "971bd1eee4ed4e2ab18635fb6bbafc3ccec78cab8ae3f2f03ece35b21ba0b173"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445990666241.json",
@@ -21100,8 +21105,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445999054852.json",
-      "bytes": 5737,
-      "sha256": "0d1be59f9f0674d8e50e78369c59656235d41814ac29c677fdf80c773b709804"
+      "bytes": 23133,
+      "sha256": "c3715b2c8dc419c74152df767bdc3a0de057da1dfbf34d2d6075763f551d137f"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137445999054853.json",
@@ -21130,13 +21135,13 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137446011637762.json",
-      "bytes": 5726,
-      "sha256": "a68eeee1c0e163467f9b8295f2f9278ceacb0c8434c80922dff4b193d0b0f44d"
+      "bytes": 22278,
+      "sha256": "374081ec50188782de8cc89bbcfe0020a2c2f3b7bcbfce5079e2283b3cb8c8fc"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137446011637763.json",
-      "bytes": 6339,
-      "sha256": "78d591f866efeb54b270ccbb35516973855bcc1303e0ba3462375a3cfca8a48c"
+      "bytes": 24696,
+      "sha256": "9f6b3388cccdf083cb88b298a51c8d5e08a026139a12732563ceb161685d310b"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137446015832065.json",
@@ -21150,8 +21155,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137446020026370.json",
-      "bytes": 5865,
-      "sha256": "f035315bf3908e8e84de9c0771179dec1cb6c72e8d2860930a0571c2008dedf6"
+      "bytes": 20712,
+      "sha256": "18d956ba801cd244a63b09a8c2517c18e408c9c0d5e4f3c9bb58a795a6aba613"
     },
     {
       "path": "word-context/reading/data/articles/jf-2017137446020026371.json",
@@ -21200,8 +21205,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2018938319750664193.json",
-      "bytes": 5582,
-      "sha256": "48ebfbdfcc6d61d44bc13efd2437c1c552c039bcb2e8ebcc221d3c578b23d3bf"
+      "bytes": 19580,
+      "sha256": "d38098f25974336adf138c8051a8bebb93a4cf5346ce0d68deca867ac2a33b92"
     },
     {
       "path": "word-context/reading/data/articles/jf-2026524802170847233.json",
@@ -21215,13 +21220,13 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2026542514917965825.json",
-      "bytes": 6148,
-      "sha256": "87c3ee20b34ceec35d6c2c4763fca685effad40294600a9694e1e30d3e5182c8"
+      "bytes": 24886,
+      "sha256": "0efc3935e0b193d0d7f984a9e84a8aca325a38a18fe8cd5b3cd2753550f28015"
     },
     {
       "path": "word-context/reading/data/articles/jf-2026548860543401986.json",
-      "bytes": 6187,
-      "sha256": "1ab577445adcfed0be792ec587d79186ba3a93a292ddee526ba0f6d5fd625d58"
+      "bytes": 24841,
+      "sha256": "76705c38e366409a2de13aaf345d64ea764482164c5856c3526e15db13bb72ee"
     },
     {
       "path": "word-context/reading/data/articles/jf-2026890821288689666.json",
@@ -21250,8 +21255,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2027010525068099585.json",
-      "bytes": 5381,
-      "sha256": "c17dedfce2e2e99a877ceb28d596a9ec4d43dad6dee879c5135d9205d8d7f808"
+      "bytes": 19336,
+      "sha256": "25835aaef7a317a85908867c129bad0361a2cc5580b908ded24a2374b1de8a7c"
     },
     {
       "path": "word-context/reading/data/articles/jf-2027189311877251074.json",
@@ -21280,8 +21285,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2027217447373340673.json",
-      "bytes": 6876,
-      "sha256": "9f555d92e78df7353eb0416bd33e042fe989ad694f543405d72dde74fd332a5a"
+      "bytes": 21393,
+      "sha256": "d834ce5a5624a0fd9b3e3430a38ad968d03d9bbd860f2c266b9dcd46e16c7591"
     },
     {
       "path": "word-context/reading/data/articles/jf-2028322598247038978.json",
@@ -21295,8 +21300,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2029529655675551745.json",
-      "bytes": 5924,
-      "sha256": "6b6b46b30868af6ed665347901c061a4b6f77d259f5ba813671325c1ce6b34f2"
+      "bytes": 20621,
+      "sha256": "325dce7d0dd0124ed1e4e6013e2c5935b70fceb40594c56d57e56aa3ce4b87b0"
     },
     {
       "path": "word-context/reading/data/articles/jf-2029534633798500353.json",
@@ -21380,8 +21385,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2039230812471791618.json",
-      "bytes": 5232,
-      "sha256": "3afd672dd4b0042fceed198270d9add0b997ba84c4d750d359c645222182c5f7"
+      "bytes": 19200,
+      "sha256": "3042bb03ae1435b1f5f10f35ff2d259e3afe7a68bd654bd08cde1a1eaca2fadf"
     },
     {
       "path": "word-context/reading/data/articles/jf-2039239871488954370.json",
@@ -21390,8 +21395,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2039249304562536450.json",
-      "bytes": 5214,
-      "sha256": "fc3fa37b7ce0b119350d951ea42976ac862bc3317fc6b25aff6772b984ade27a"
+      "bytes": 21590,
+      "sha256": "48db45c77445ce81a5951b2642602d10fac1900fd0a7aa90e194ac728fbd3244"
     },
     {
       "path": "word-context/reading/data/articles/jf-2039255772934279169.json",
@@ -21410,13 +21415,13 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2051168670866575362.json",
-      "bytes": 5103,
-      "sha256": "5cd2930c0c14fe0d962e20e24b4617ec543db2ad914f6fc1334399c3a8de5a88"
+      "bytes": 17397,
+      "sha256": "1e67916c89ab052ec45a434290f1580c7e47cfaa26c4139ab30f9b9055cdf408"
     },
     {
       "path": "word-context/reading/data/articles/jf-2051173834394537985.json",
-      "bytes": 5693,
-      "sha256": "5ffd8564578e350663c226e3da389a0cc701afa06af84f2180f801e472251122"
+      "bytes": 19032,
+      "sha256": "a0f1e53e5c3d8c19e632ff63ba45c2e9e423c43588e6d6e69f9635d32bbd2167"
     },
     {
       "path": "word-context/reading/data/articles/jf-2051178617000005634.json",
@@ -21435,8 +21440,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2051195409483272193.json",
-      "bytes": 5842,
-      "sha256": "a3098183f799b66da0d6f979bab3912af152dff28d0609f9ea97e4bc30eefd4d"
+      "bytes": 21487,
+      "sha256": "f5c4e6723598d5fb7292c38207a3121aaffed3c42b178e2714ba9dc461cdc1fd"
     },
     {
       "path": "word-context/reading/data/articles/jf-2059138245116624897.json",
@@ -21465,8 +21470,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2061655211043295234.json",
-      "bytes": 5302,
-      "sha256": "9fca2acd8435f9d419b442f4bb4782a529269dcc22470a4c5c31f55bf2cbc350"
+      "bytes": 19395,
+      "sha256": "c80d643b91fff353bc25b47fe28cc4422bc727b64399075b1f00501f24c435f3"
     },
     {
       "path": "word-context/reading/data/articles/jf-2061672455014027265.json",
@@ -21480,8 +21485,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2063871798731182081.json",
-      "bytes": 5243,
-      "sha256": "3e34c59e624bdcd7613e6c03a8024570871e564edc39dd51c5ebe26215883802"
+      "bytes": 16736,
+      "sha256": "798aa4becaa4dc10b1e798514a30cc8d58c09a951e5cde2d35d6c56d5d3cc7fa"
     },
     {
       "path": "word-context/reading/data/articles/jf-2065363082307223553.json",
@@ -21490,8 +21495,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2065384151424483329.json",
-      "bytes": 5215,
-      "sha256": "96a431a3a438ff0956460cbc6f44a67b781d8f507be417dbbab49c6b61b2ab5e"
+      "bytes": 18730,
+      "sha256": "209e7b31126b2a74c719c78a8ababf763a70cb654206ea965a355c016e060ce0"
     },
     {
       "path": "word-context/reading/data/articles/jf-2067134329310515202.json",
@@ -21510,8 +21515,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2070468321867268097.json",
-      "bytes": 5458,
-      "sha256": "e53a5148d00daa8518e95459f99370a85da8d7f84e86f9c25b4f38defffc6d52"
+      "bytes": 19833,
+      "sha256": "04f7982e06db48d1405c44d722140a08ec7e554a81f9857e97c027bdd17dbf52"
     },
     {
       "path": "word-context/reading/data/articles/jf-2070474303930433538.json",
@@ -21530,8 +21535,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2071522493547462658.json",
-      "bytes": 5656,
-      "sha256": "7e8f31ab8f9b2cd45bc1d5f696c2956edce2b366383e74cb20c70686f086dbe5"
+      "bytes": 23309,
+      "sha256": "15119cc18c968ab24dca61551f100417b3a7f582bdfee9d328875f8593ddd560"
     },
     {
       "path": "word-context/reading/data/articles/jf-2072342265255268353.json",
@@ -21540,8 +21545,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2074391885423116290.json",
-      "bytes": 4483,
-      "sha256": "61cc5a09fb9cac8746e405323b7750c117a8b269c55a2f83952da5b6c7709e1f"
+      "bytes": 18772,
+      "sha256": "575a42162bef488a17dcf5898b650a62d6c980c1675682b3c9e93cfcb18560b5"
     },
     {
       "path": "word-context/reading/data/articles/jf-2082782761832742914.json",
@@ -21550,8 +21555,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2083032895997394946.json",
-      "bytes": 6347,
-      "sha256": "69f21aa5a7aa0abad9a827d8b8b35de99fea6adbc14e496ff5dbe82b9a56f5ca"
+      "bytes": 23201,
+      "sha256": "06ec98a8ae6807b3a720c0912edfc401db225ba8fedae2807deadb335c6e744e"
     },
     {
       "path": "word-context/reading/data/articles/jf-2083537343270141954.json",
@@ -21560,8 +21565,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2083551950118371329.json",
-      "bytes": 5377,
-      "sha256": "cb64a5534eacf8cd9852afaed933d779ca044558f3eafca54ef5b9ddbb759ff4"
+      "bytes": 20998,
+      "sha256": "c9c6b06df1931e4cd8fb54ad052a0875883d32f7db7f8be31da3b06865256113"
     },
     {
       "path": "word-context/reading/data/articles/jf-2083565165720158210.json",
@@ -21575,8 +21580,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2083798697532522498.json",
-      "bytes": 5852,
-      "sha256": "c6a2b9178d656aeac3970db7f5de9b9dca12ccdea8c8dc119db407cb6b940877"
+      "bytes": 18724,
+      "sha256": "d6c482eb322040291a80564d06de58d88fa6b2f2cc8f5bad46c0b5862f236246"
     },
     {
       "path": "word-context/reading/data/articles/jf-2083812436285652994.json",
@@ -21610,8 +21615,8 @@
     },
     {
       "path": "word-context/reading/data/articles/jf-2084506521724059650.json",
-      "bytes": 7017,
-      "sha256": "9a33793f0d5d3d8cf3d7c747b09975f2c07373a34a92b3913441036f62303ff3"
+      "bytes": 22387,
+      "sha256": "45d9234c9da7e43db41818b461cf8788b6c098b6ed53fd6a1ad413f0e9384adc"
     },
     {
       "path": "word-context/reading/data/articles/jf-2084525421475987457.json",
@@ -21859,14 +21864,79 @@
       "sha256": "c3c4cac68c44bb1ff64ee2c31ede52b67cb834d9250bcba75699e438618dcd8d"
     },
     {
+      "path": "word-context/reading/data/articles/jf-2102653806102745089.json",
+      "bytes": 16743,
+      "sha256": "a2cb92441718f165b40f9b5e7a72d38317f2b6dabc54ee672b0dc0419e2252dd"
+    },
+    {
+      "path": "word-context/reading/data/articles/jf-2102676193108070401.json",
+      "bytes": 21302,
+      "sha256": "e513669d03b259bf0e5c49af64eaa0a5ed05fe6b6c2ae5171d2164b0a910979d"
+    },
+    {
+      "path": "word-context/reading/data/articles/jf-2102715008296194050.json",
+      "bytes": 19058,
+      "sha256": "c290295f2cf65fe0fa69381171c135b8b2c00bd67ec43e0bd7636f5ea1c19c10"
+    },
+    {
+      "path": "word-context/reading/data/articles/jf-2104456787542487042.json",
+      "bytes": 23660,
+      "sha256": "78d49fc5614b7d76b2f357457895b94464cf025e0b0ffdb5bfbe7c6ed9028975"
+    },
+    {
+      "path": "word-context/reading/data/articles/jf-2105522216008499202.json",
+      "bytes": 21917,
+      "sha256": "bd8316d4e9a7530064e5aa694bdddf9912bfab03cdd17b704d8e73013b10d47e"
+    },
+    {
+      "path": "word-context/reading/data/articles/jf-2105548009325543425.json",
+      "bytes": 18503,
+      "sha256": "9d67f2246c4be6f36f87efeeab251d5356f3ce2c6723ff478a5a0287c4a7197c"
+    },
+    {
+      "path": "word-context/reading/data/articles/jf-2119643278732689410.json",
+      "bytes": 18297,
+      "sha256": "8b7a1a285ce80dec73819f33fc0bdde782f54123d1d9237ff26c6ce0c20f5e25"
+    },
+    {
+      "path": "word-context/reading/data/articles/jf-2123304200256397314.json",
+      "bytes": 15263,
+      "sha256": "173e15035dc21647fd023e28cb7326f025cdbb3d1ff30928b806cbde2ff80daa"
+    },
+    {
+      "path": "word-context/reading/data/articles/jf-2123322346904264706.json",
+      "bytes": 20121,
+      "sha256": "f1ce574847621dbee21e3cd5859327022bd2569e7a87335764a38d5e851c6fd4"
+    },
+    {
       "path": "word-context/reading/data/build-report.json",
       "bytes": 47985,
       "sha256": "1b22075110d6ec9c77a254bd41ede078b9bc94e124b560f1479fd1ff183f984c"
     },
     {
       "path": "word-context/reading/data/catalog.json",
-      "bytes": 100037,
-      "sha256": "0ec54162cff8c692fb6ae118d13d3683f3638e8996354b765d2e760d9c000d36"
+      "bytes": 102286,
+      "sha256": "552733328270e8e2565ee0878280b37c20ad68e6a35edf0c1224b0650cb29ad1"
+    },
+    {
+      "path": "word-context/reading/data/jiufen-high-frequency.json",
+      "bytes": 15262,
+      "sha256": "622034af24dd80096d0c0a8f07eb138160bd4d3dfcae1ca29032e02c28511d7e"
+    },
+    {
+      "path": "word-context/reading/data/media/814fd7c48dda4e3608a04be1b3daa6572f0e2cad50eaca224f3185c4df643d01.png",
+      "bytes": 1068996,
+      "sha256": "814fd7c48dda4e3608a04be1b3daa6572f0e2cad50eaca224f3185c4df643d01"
+    },
+    {
+      "path": "word-context/reading/data/media/afa7b78143071e514dfa8dcbaa8fc17cd0bc9a34ca6b66709f4a233acfa60c1c.png",
+      "bytes": 108759,
+      "sha256": "afa7b78143071e514dfa8dcbaa8fc17cd0bc9a34ca6b66709f4a233acfa60c1c"
+    },
+    {
+      "path": "word-context/reading/data/media/d1a75e9f24edc4bcc2a239955242f74b559a0b0b6c82fd613ed8a0e3c7adf466.png",
+      "bytes": 324265,
+      "sha256": "d1a75e9f24edc4bcc2a239955242f74b559a0b0b6c82fd613ed8a0e3c7adf466"
     },
     {
       "path": "word-context/reading/data/titles-zh.json",
@@ -21890,13 +21960,13 @@
     },
     {
       "path": "word-context/reading/reading.css",
-      "bytes": 5107,
-      "sha256": "bb501b1fb2b0863a756034f55786b4dbdda549431a7d41dacb446b5bc59063b9"
+      "bytes": 8807,
+      "sha256": "7129a15ab569890ce309e32ced5f4b82b71b325d18e4dddac38f238cacdc42a6"
     },
     {
       "path": "word-context/reading/view.js",
-      "bytes": 19253,
-      "sha256": "f2275bf0c4477b69f7c9bef2c59b239ef95ec1c1b7b57f7dc196115740f8f145"
+      "bytes": 26848,
+      "sha256": "3c6672c10792013bb2a6309b3600d6e55ccf1183fd32c39fb3c1354a6c419b62"
     },
     {
       "path": "word-context/src/account.js",
@@ -21905,8 +21975,8 @@
     },
     {
       "path": "word-context/src/app.js",
-      "bytes": 104222,
-      "sha256": "aeb132559b0ad2f5a7486f93dbb436d785f76911ad80556bb54b80ca19a5c427"
+      "bytes": 105482,
+      "sha256": "b944677fea9480528af33eb0ecb2fdb8c402f084c858ca7662c578aec8691b53"
     },
     {
       "path": "word-context/src/appearance.css",
@@ -21930,8 +22000,8 @@
     },
     {
       "path": "word-context/src/corpus.js",
-      "bytes": 9622,
-      "sha256": "c46dd4c3ac77278817a6524c2f91ad1126b3f145e8c32aecd437fd47283186f1"
+      "bytes": 15369,
+      "sha256": "5fd37275696bc419d08a1dcf91799b113024078e5c5a8f403b93d4f6cb3c142d"
     },
     {
       "path": "word-context/src/daily-plan.js",
@@ -22025,8 +22095,8 @@
     },
     {
       "path": "word-context/src/lookup.js",
-      "bytes": 10916,
-      "sha256": "c9d2356c01d2c7efd8edf9226be0c0ab533664794741444c34dd8942ee89cb67"
+      "bytes": 10982,
+      "sha256": "54c125b1ca15d597e106ba14f56218ebfca6cd8b04be0c156eabad4c031edf6e"
     },
     {
       "path": "word-context/src/mixed-practice.css",
@@ -22779,11 +22849,6 @@
       "sha256": "cf196db011cfa95ddcbaa4a96281162416b63ad57adb34f429cf72afcc0b0631"
     },
     {
-      "path": "writing/assets/original/index-CdMK026C.css",
-      "bytes": 183896,
-      "sha256": "9e6b97bd171235b286f8c9d04e9e6ceebc44b033c80b3192c170d8b581eb521d"
-    },
-    {
       "path": "writing/assets/original/LoadingProgress-DNMon3m2.css",
       "bytes": 809,
       "sha256": "551bbdfd6d8f14f8b31cb80b4e77b20beef36d226ac7401725d13009b1c3bd71"
@@ -22804,16 +22869,6 @@
       "sha256": "c1a791ed35e451e368640a04384de325ece81d66da0315af4f6d5c3f2564ad11"
     },
     {
-      "path": "writing/assets/original/useExamConfirmDialog-DL26E0pX.css",
-      "bytes": 2466,
-      "sha256": "44247b37aedef4853687a673061491b65a89101d0a32d236a46ba45cdf9a7772"
-    },
-    {
-      "path": "writing/assets/original/useExamTimerLifecycle-vSLzb127.css",
-      "bytes": 27206,
-      "sha256": "a1bac954a970ef7a9a79a5f31d95b3bc4e856747b2ba92e60d86c5a1d3b52d2e"
-    },
-    {
       "path": "writing/assets/original/WritingExamPage-C6aQPOV7.css",
       "bytes": 15335,
       "sha256": "c26ed8ec58896d3c74f526fad067aae3db4a4e62b6a22057371593660b7dcdd0"
@@ -22827,6 +22882,21 @@
       "path": "writing/assets/original/WritingReviewPage-DG44U8SD.css",
       "bytes": 15274,
       "sha256": "6df548fc0490039a5c2bd675210d0e1d1e63508b004641c3dd6ba0ced3609817"
+    },
+    {
+      "path": "writing/assets/original/index-CdMK026C.css",
+      "bytes": 183896,
+      "sha256": "9e6b97bd171235b286f8c9d04e9e6ceebc44b033c80b3192c170d8b581eb521d"
+    },
+    {
+      "path": "writing/assets/original/useExamConfirmDialog-DL26E0pX.css",
+      "bytes": 2466,
+      "sha256": "44247b37aedef4853687a673061491b65a89101d0a32d236a46ba45cdf9a7772"
+    },
+    {
+      "path": "writing/assets/original/useExamTimerLifecycle-vSLzb127.css",
+      "bytes": 27206,
+      "sha256": "a1bac954a970ef7a9a79a5f31d95b3bc4e856747b2ba92e60d86c5a1d3b52d2e"
     },
     {
       "path": "writing/assets/priority-review/agu-p02-carbon.jpg",
