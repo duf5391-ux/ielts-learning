@@ -65,17 +65,37 @@ export function jiufenFirstSpellingNote(word) {
  return `<aside class="info-block"><strong>${esc(row.label)}</strong>
    <p>${esc(row.rule)}</p></aside>`;
 }
+function recallAnswerSpans(row) {
+ return [row, ...(row.additionalAnswers || [])];
+}
+function validRecallAnswers(row) {
+ if (typeof row.text !== 'string' ||
+     (row.additionalAnswers !== undefined && !Array.isArray(row.additionalAnswers))) return false;
+ let previousEnd = 0;
+ for (const span of recallAnswerSpans(row)) {
+  if (!span || typeof span.answer !== 'string' || !span.answer.trim() ||
+      !Number.isInteger(span.answerStart) || !Number.isInteger(span.answerEnd) ||
+      span.answerStart < previousEnd || span.answerEnd > row.text.length ||
+      span.answerStart >= span.answerEnd || row.text.slice(span.answerStart, span.answerEnd) !== span.answer) return false;
+  previousEnd = span.answerEnd;
+ }
+ return true;
+}
 export function withJiufenHotlist(catalog,data){
  const fail=()=>{throw Error('九分七天热榜加载校验失败，请刷新重试。');};
  const schema = data?.schemaVersion;
  if (!['jiufen-hotlist-1', 'jiufen-hotlist-2'].includes(schema) || !data.title ||
      !data.observedAt || !Array.isArray(data.groups) || !Array.isArray(data.words) ||
-     !Array.isArray(data.questions)) fail();
+     !Array.isArray(data.questions) ||
+     (data.archiveGroups !== undefined && !Array.isArray(data.archiveGroups))) fail();
  const groups=new Map(),ranks=new Set();
- for(const g of data.groups){
-  const key=`${g.part}:${g.rank}`;
-  if(typeof g.unitId!=='string'||!g.unitId||groups.has(g.unitId)||![1,2,3,4].includes(g.part)||!Number.isInteger(g.rank)||g.rank<1||g.rank>20||ranks.has(key)||!g.title||!g.titleZh||!Number.isInteger(g.questionCount)||g.questionCount<0||typeof g.status!=='string'||!g.status)fail();
-  groups.set(g.unitId,g);ranks.add(key);
+ for (const [list, ranked] of [[data.groups, true], [data.archiveGroups || [], false]]) {
+  for (const g of list) {
+   const key = `${g.part}:${g.rank}`;
+   if(typeof g.unitId!=='string'||!g.unitId||groups.has(g.unitId)||![1,2,3,4].includes(g.part)||!Number.isInteger(g.rank)||g.rank<1||g.rank>20||(ranked&&ranks.has(key))||!g.title||!g.titleZh||!Number.isInteger(g.questionCount)||g.questionCount<0||typeof g.status!=='string'||!g.status)fail();
+   groups.set(g.unitId,g);
+   if (ranked) ranks.add(key);
+  }
  }
  const map=new Map(catalog.map(w=>[w.id,w])),added=new Map(),declared=new Map(),ids=new Set(catalog.flatMap(w=>(w.authenticQuestions||[]).map(q=>q.questionId)));
  for(const w of data.words){
@@ -101,7 +121,7 @@ export function withJiufenHotlist(catalog,data){
   if(!Array.isArray(data.recallWords))fail();const seen=new Set();
   for(const r of data.recallWords){
    const key=`${r.unitId}:${Number(r.number)}`;
-   if(!groups.has(r.unitId)||!Number.isInteger(Number(r.number))||Number(r.number)<1||Number(r.number)>40||seen.has(key)||typeof r.text!=='string'||typeof r.answer!=='string'||!r.answer.trim()||!Number.isInteger(r.answerStart)||!Number.isInteger(r.answerEnd)||r.answerStart<0||r.answerEnd>r.text.length||r.answerEnd<=r.answerStart||r.text.slice(r.answerStart,r.answerEnd)!==r.answer||r.translation!==undefined&&typeof r.translation!=='string')fail();
+   if(!groups.has(r.unitId)||!Number.isInteger(Number(r.number))||Number(r.number)<1||Number(r.number)>40||seen.has(key)||!validRecallAnswers(r)||r.translation!==undefined&&typeof r.translation!=='string')fail();
    seen.add(key);
   }
  }
@@ -112,7 +132,43 @@ export function hotlistBatch(catalog,unitId){
  const rows=catalog.flatMap(w=>(w.authenticQuestions||[]).filter(q=>q.promptType==='original-question'&&q.questionBinding?.unitId===unitId).map(q=>({w,q}))).sort((a,b)=>a.q.questionBinding.questionNumber-b.q.questionBinding.questionNumber);
  return rows.map(({w,q})=>({...w,authentic:q,authenticQuestions:[q],listeningQuestionId:q.questionId}));
 }
+function recallAnswerRow(row) {
+ const spans = recallAnswerSpans(row);
+ let end = 0;
+ const parts = spans.map(span => {
+  const before = esc(row.text.slice(end, span.answerStart));
+  end = span.answerEnd;
+  return `${before}<mark>${esc(span.answer)}</mark>`;
+ });
+ return `<section class="listen-source-text">
+   <strong>Q${esc(row.number)} · <span lang="en">${spans.map(span => esc(span.answer)).join(' · ')}</span></strong>
+   <p lang="en">${parts.join('')}${esc(row.text.slice(end))}</p>
+   ${row.translation ? `<p>${esc(row.translation)}</p>` : ''}</section>`;
+}
 export function hotlistEntry(catalog){
  if(!hotlist)return '';
- return `<section class="listen-list" id="jiufen-hotlist"><span class="listen-source-tag">九分 DDDD · 专门七天热榜</span><h2>听力七天热榜</h2><p class="subtle">按篇听录音、填写原题空位，提交后查看答案与来源解析。机经回忆篇可展开答案词；原声齐全的篇可直接填空。榜单采集：${esc(new Date(hotlist.observedAt).toLocaleDateString('zh-CN',{year:'numeric',month:'long',day:'numeric'}))}</p>${[1,2,3,4].map(part=>`<details ${part===1?'open':''}><summary>Part ${part} · ${hotlist.groups.filter(g=>g.part===part).length} 篇</summary><div class="listen-table-wrap"><table><thead><tr><th>排名</th><th>题目</th><th>练习</th></tr></thead><tbody>${hotlist.groups.filter(g=>g.part===part).sort((a,b)=>a.rank-b.rank).map(g=>{const n=hotlistBatch(catalog,g.unitId).length,recall=(hotlist.recallWords||[]).filter(r=>r.unitId===g.unitId).sort((a,b)=>Number(a.number)-Number(b.number));return `<tr><td>${g.rank}</td><td><strong>${esc(g.titleZh)}</strong><br><span lang="en">${esc(g.title)}</span></td><td>${n?`<button class="button" data-action="listen-hotlist-start" data-unit="${esc(g.unitId)}">开始填空 · ${n} 题</button>`:recall.length?`<span>机经回忆 · 原声待补</span><details><summary>查看答案词 · ${recall.length} 项</summary>${recall.map(r=>`<section class="listen-source-text"><strong>Q${esc(r.number)} · <span lang="en">${esc(r.answer)}</span></strong><p lang="en">${esc(r.text.slice(0,r.answerStart))}<mark>${esc(r.answer)}</mark>${esc(r.text.slice(r.answerEnd))}</p>${r.translation?`<p>${esc(r.translation)}</p>`:''}</section>`).join('')}</details>`:`<span>${esc(g.status)}</span>`}</td></tr>`;}).join('')}</tbody></table></div></details>`).join('')}</section>`;
+ const table = (groups, ranked) => `<div class="listen-table-wrap"><table>
+   <thead><tr><th>${ranked ? '排名' : 'Part'}</th><th>题目</th><th>练习</th></tr></thead>
+   <tbody>${groups.map(group => {
+    const count = hotlistBatch(catalog, group.unitId).length;
+    const recall = (hotlist.recallWords || []).filter(row => row.unitId === group.unitId)
+     .sort((a, b) => Number(a.number) - Number(b.number));
+    const practice = count ? `<button class="button" data-action="listen-hotlist-start" data-unit="${esc(group.unitId)}">开始填空 · ${count} 题</button>` : '';
+    const answerCount = recall.reduce((total, row) => total + 1 + (row.additionalAnswers?.length || 0), 0);
+    const answers = recall.length ? `<span>机经回忆 · 原声待补</span><details>
+     <summary>查看答案词 · ${answerCount} 项</summary>${recall.map(recallAnswerRow).join('')}</details>` : '';
+    return `<tr><td>${ranked ? group.rank : `Part ${group.part}`}</td><td><strong>${esc(group.titleZh)}</strong><br>
+     <span lang="en">${esc(group.title)}</span></td><td>${practice || answers || `<span>${esc(group.status)}</span>`}</td></tr>`;
+   }).join('')}</tbody></table></div>`;
+ const observedDate = new Date(hotlist.observedAt).toLocaleDateString('zh-CN', {
+  year: 'numeric', month: 'long', day: 'numeric', timeZone: 'Asia/Shanghai',
+ });
+ const ranks = [1, 2, 3, 4].map(part => {
+  const groups = hotlist.groups.filter(group => group.part === part).sort((a, b) => a.rank - b.rank);
+  return `<details ${part === 1 ? 'open' : ''}><summary>Part ${part} · ${groups.length} 篇</summary>${table(groups, true)}</details>`;
+ }).join('');
+ const archive = hotlist.archiveGroups || [];
+ return `<section class="listen-list" id="jiufen-hotlist"><span class="listen-source-tag">九分 DDDD</span>
+   <h2>听力七天热榜</h2><p class="subtle">${esc(observedDate)}采集 · 各 Part 公开前 20 篇</p>${ranks}
+   ${archive.length ? `<details id="jiufen-hotlist-archive"><summary>往期榜单练习 · ${archive.length} 篇</summary>${table(archive, false)}</details>` : ''}</section>`;
 }

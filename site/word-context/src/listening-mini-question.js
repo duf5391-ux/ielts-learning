@@ -101,6 +101,12 @@ export function renderPrompt(question, acceptedSpellings = []) {
     ${cloze(question)}${lines(c?.linesAfter)}</section>`;
 }
 
+function audioTranslation(entry) {
+  if (!entry?.zh) return '';
+  const label = entry.provider ? '机器参考译文' : '参考译文';
+  return `<p lang="zh-CN" class="mini-audio-translation"><small>${label}</small> ${esc(entry.zh)}</p>`;
+}
+
 function pairTable(pairs) {
   return `<div class="listen-table-wrap"><table class="mini-paraphrase-pairs"><thead><tr>
     <th>题干表达</th><th>录音表达</th><th>中文解释</th></tr></thead><tbody>
@@ -119,14 +125,16 @@ export function renderExplanation(question) {
   const original = `${before}<mark>${esc(answer)}</mark>${after}`;
   const proof = e ? `<h2>${e.kind === 'paraphrase' ? '同义替换' : '录音定位'}</h2>
     <p class="mini-evidence" lang="en">${esc(e.evidenceText)}</p>
+    ${audioTranslation(e.evidenceText === question.contextText ? question.contextTranslation : e.evidenceTranslation)}
     ${e.pairs.length ? pairTable(e.pairs) : ''}
     <p class="mini-explanation-note">${esc(e.noteZh)}</p>` :
-    `<h2>原声文本</h2><p lang="en">${esc(question.contextText)}</p>`;
+    `<h2>原声文本</h2><p lang="en">${esc(question.contextText)}</p>${audioTranslation(question.contextTranslation)}`;
   return `<section class="listen-source-text"><h2>原题与答案</h2>
-    <p lang="en">${original}</p>${proof}
+    <p lang="en">${original}</p>${question.promptTranslation ? `<p lang="zh-CN">${esc(question.promptTranslation)}</p>` : ''}${proof}
     <details class="mini-source-analysis"><summary>来源解析</summary>
       <p>${esc(question.analysis)}</p>${e
-        ? `<h3>原声文本</h3><p lang="en">${esc(question.contextText)}</p>` : ''}
+        ? `<h3>原声文本</h3><p lang="en">${esc(question.contextText)}</p>${audioTranslation(question.contextTranslation)}` : ''}
+      ${source.translationNote ? `<p>${esc(source.translationNote)}</p>` : ''}
       ${source.editorialNote
         ? `<p>校订说明：${esc(source.editorialNote)}</p>` : ''}</details>
     <small>${esc(source.title)} · Part ${esc(source.part)} · 原题
