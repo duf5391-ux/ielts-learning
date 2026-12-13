@@ -2,8 +2,8 @@
   "source_html_sha256": "99ef871a37bcb7a3a7528d71c3835aec0a985d8bac5831cfbf9358b16ed757ed",
   "published_html_sha256": "2bfbef8408977655f75b8fa25cc3ae27f02a324cf95f4ffd3a98a6c2263bb83b",
   "save_fields": 4893,
-  "published_files": 4531,
-  "total_bytes": 1043814786,
+  "published_files": 4535,
+  "total_bytes": 1046394752,
   "html_pages_checked": 17,
   "scripts_syntax_checked": 29,
   "dictionary": {
@@ -13630,8 +13630,8 @@
     },
     {
       "path": "word-context/index.html",
-      "bytes": 1316,
-      "sha256": "3c2abe316040d714aaa18751e180a25469dc464b7867051e903a6ce72c7e8075"
+      "bytes": 1291,
+      "sha256": "f5fc56e612a0a1b2394e01dc63cc005a607aa666fee36ea2962f8e78ada37c70"
     },
     {
       "path": "word-context/reading/aids.js",
@@ -20095,8 +20095,8 @@
     },
     {
       "path": "word-context/reading/reading.css",
-      "bytes": 9580,
-      "sha256": "d24bf77062cfa95540103d96330238986f4473c47bece0e7486fa675990ce92e"
+      "bytes": 9395,
+      "sha256": "a5f47dc1cfd6190ea80643d15b2831c73a480dd87065bf109df6b544e5c8adcd"
     },
     {
       "path": "word-context/reading/renderer/LoadingProgress-BVjtMG9P.js",
@@ -20190,13 +20190,13 @@
     },
     {
       "path": "word-context/src/account.js",
-      "bytes": 18438,
-      "sha256": "cd1ca84673afcda430eca80690bb274de89a97a66a6284f28b9d640774ffe694"
+      "bytes": 18342,
+      "sha256": "f6bd98e2c8dbfc69eba1f2cb2cb29691069af9d5dc6a82d198fe1eef055465f5"
     },
     {
       "path": "word-context/src/app.js",
-      "bytes": 128067,
-      "sha256": "ca2b5dd42e83490b9842d297304cc8b5017c97dd7f3bfc9b4813fc636de567e5"
+      "bytes": 128195,
+      "sha256": "6f63753de93264a78065d423dac45a7d227558452bcc9a44891f05b46ba56f44"
     },
     {
       "path": "word-context/src/appearance.css",
@@ -20260,8 +20260,8 @@
     },
     {
       "path": "word-context/src/linked-listening.css",
-      "bytes": 21663,
-      "sha256": "38a51dcb7a1f8645ca4ccc954ca8eda810833a5aa1f129de3250c12c7c1142eb"
+      "bytes": 23328,
+      "sha256": "51deea11389c221707826f44d227c57cefdf5a7d5e44fed91bcb5b8c34108127"
     },
     {
       "path": "word-context/src/linked-listening.js",
@@ -20345,8 +20345,8 @@
     },
     {
       "path": "word-context/src/motion.js",
-      "bytes": 1281,
-      "sha256": "2f1c60d708018ba22a39fa01a999e0d1079d8afa866f2c93f5e4aea4df89546b"
+      "bytes": 2959,
+      "sha256": "572abf3f38598b10948b6b2282746ab48accbb167f133bcac18d8bd7ecd64794"
     },
     {
       "path": "word-context/src/new-word-flow.js",
@@ -20390,8 +20390,8 @@
     },
     {
       "path": "word-context/src/style.css",
-      "bytes": 43944,
-      "sha256": "a36cf75581bf11929d68c71159db4608f8cf172f935fb63ecff212a23237a545"
+      "bytes": 52653,
+      "sha256": "012ee1e70adc78ce62e2010b7797f7c06d13705884b2d1ac41ccc1b86dc7cba3"
     },
     {
       "path": "word-context/src/sync-merge.js",
@@ -20420,8 +20420,8 @@
     },
     {
       "path": "word-context/stem/style.css",
-      "bytes": 3166,
-      "sha256": "fa1defd84592e18781b16fe0674e86523b7aef71918228b9076fd4636b24fb20"
+      "bytes": 3430,
+      "sha256": "1d3ccd2919796ef8a1fc44b3216ed27b5cb18def5416333537fce46eac656b12"
     },
     {
       "path": "word-context/stem/terms.json",
@@ -20450,8 +20450,8 @@
     },
     {
       "path": "word-context/synonyms/learning.css",
-      "bytes": 12078,
-      "sha256": "2febd3a5ba391ce0c2c3e70c81b28cbd5ee9916cc3245989a2984ab06244f7a4"
+      "bytes": 12418,
+      "sha256": "cb5d63b8744cf66cbfea3eecea8d62c617ddc0c0fda9909434b37f73b92015cc"
     },
     {
       "path": "word-context/synonyms/study.json",
@@ -22667,6 +22667,26 @@
       "path": "阅读538词表原件.pdf",
       "bytes": 1040677,
       "sha256": "205b0e2b55df55f12619b7a940b57c2de8b54fa2b367ccdf100f964d1f59f60e"
+    },
+    {
+      "path": "word-context/src/lake.webp",
+      "bytes": 844274,
+      "sha256": "5740292ef53417bdbc7e7449117fe2e0388e5c65e4e0900dd03c719250453532"
+    },
+    {
+      "path": "word-context/src/hills.webp",
+      "bytes": 644088,
+      "sha256": "fd18fb412e0d4541c5071fcee7098d76bdc85027d50676df4b13a0144b5e051c"
+    },
+    {
+      "path": "word-context/src/train.webp",
+      "bytes": 404332,
+      "sha256": "26a77da8722958b2afe5d4d91eb8c30c366c5310f3fce56e4c159210d8bf2af6"
+    },
+    {
+      "path": "word-context/src/journeys.webp",
+      "bytes": 674794,
+      "sha256": "608f5a6134d53f0328eade388f4a0b2d556cbca9f3914c3962914082cfa95982"
     }
   ],
   "retained_progressive_releases": [

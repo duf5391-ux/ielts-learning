@@ -3,7 +3,7 @@ import {guardComposition} from './listening-mini-question.js?v=yj-1213-exam-1';
 import {NEW_WORD_CONFIG} from './listening-config.js?v=yj-1213-exam-1';
 import {createListeningFlowController} from './listening-flow-controller.js?v=yj-1213-exam-1';
 import {withJiufenListening,withJiufenHotlist,refreshRanking,hotlistBatch,hotlistReview,jiufenBatch,setJiufenAffixes} from './jiufen.js?v=yj-1213-exam-1';
-import {initializeMotion} from './motion.js?v=yj-1213-exam-1';
+import {initializeMotion,sceneControl,nextScene} from './motion.js?v=yj-view-1';
 import {installHostBridge} from './host-bridge.js?v=yj-1213-exam-1';
 import {currentMixedQuestion} from './mixed-practice.js?v=yj-1213-exam-1';
 import {importMarkedBank} from './engine.js?v=yj-1213-exam-1';
@@ -14,7 +14,7 @@ import {completeEncounterLookup} from '../reading/lookup.js?v=yj-1213-exam-1';
 import {jiufenOrigin, readingDirectory} from '../reading/model.js?v=yj-1213-exam-1';
 import {ensureDailyPlan,sessionTrack,sessionFor,activateTrack,startSession,startGroupedSession,newWords,dueWords,unfinishedWords,getBankPending,prioritizeBankWords,compareBankWords,mergeStudyWords,importWordBank,act,getStats,getCurrentView,getSessionStatus} from './engine.js?v=yj-1213-exam-1';
 import {createStore} from './storage.js?v=yj-1213-exam-1';
-import {createAccount} from './account.js?v=yj-mail-1';
+import {createAccount} from './account.js?v=yj-view-1';
 import {config} from './config.js?v=yj-1213-exam-1';
 import {createCorpus,corpusWithBank,rotateMemoryPassages,memorySnippet,withReadingHotlist,isReadingHotlistPassage} from './corpus.js?v=yj-1213-exam-1';
 import {createLookup,wordTokens,normalizeLookupTerm} from './lookup.js?v=yj-1213-exam-1';
@@ -308,6 +308,8 @@ function shell(body) {
  const labels = {home:'今日学习',book:'语境词本',listening:'听力',bank:'我的生词',
   stats:'学习记录',settings:'设置',reading:'阅读',synonyms:'写作同义替换',stem:'理工科英语'};
  const section = route.split('/')[0];
+ const landing = ['book','bank','stats','settings','synonyms'].includes(route);
+ const library = readingDirectory(route) || ['listening','listening/weekly','listening/practice'].includes(route);
  const signed = accountSession.status==='signed-in';
  const link = key => `<a class="nav-link${section===key?' active':''}" href="#${key}" ${section===key?'aria-current="page"':''}>
    ${navSvg(key)}<span>${labels[key]}</span></a>`;
@@ -329,7 +331,7 @@ function shell(body) {
    </div>
   </aside>
   <button class="menu-shade" data-action="close-menu" aria-label="收起导航" tabindex="-1"></button>
-  <div class="workspace">
+  <div class="workspace${landing?' landing':''}">
    <header class="nav">
     <div class="mobile-title"><button class="icon-button" data-action="open-menu" aria-expanded="false" aria-controls="site-menu" aria-label="打开导航">${navSvg('menu')}</button>${brand}</div>
     <div class="workspace-location">${section==='home' ? `<h1>今日学习</h1><time>${date}</time>` : `<a href="#home">今日学习</a><span>/</span>${labels[section]||'学习'}`}</div>
@@ -341,6 +343,7 @@ function shell(body) {
      </button>
     </div>
    </header>
+   ${library?`<div class="library-heading"><div class="page-title"><h1>${labels[section]}</h1></div></div>`:''}
    ${body}
   </div>
  </div>`;
@@ -383,6 +386,7 @@ function home() {
      ${!pending && primary!=='start-review' && scoped.due ? review : ''}
     </div>
    </div>
+   ${sceneControl()}
   </section>
   <div class="home-layout">
    ${frequencyPanel()}
@@ -558,9 +562,9 @@ function canStudy(word){
 function book(){
  const list=filteredWords();
  const available=list.filter(canStudy);
- const practice=button('速刷','practice-filter','',available.some(w=>w.passages.length)?'':'disabled');
+ const practice=button('速刷','practice-filter','primary',available.some(w=>w.passages.length)?'':'disabled');
  const spell=button('拼写','spelling-filter','',available.length?'':'disabled');
- return shell(`<main class="content"><div class="page-title"><h1>语境词本</h1><button class="text-btn" data-action="print">导出词表</button></div><div class="toolbar book-tools"><input class="search" type="search" placeholder="搜索单词或词义" aria-label="搜索单词或词义" value="${esc(search)}"><details class="book-options" ${queryTopic||filter!=='all'||wordSort!=='topic'?'open':''}><summary>筛选与排序</summary><div class="toolbar">${topicSelect()}<select class="sort-select" data-sort aria-label="词表排序"><option value="topic" ${wordSort==='topic'?'selected':''}>${queryTopic?'按话题相关度':'默认顺序'}</option><option value="original" ${wordSort==='original'?'selected':''}>原词表顺序</option></select></div><div class="filters">${[['all','全部'],['new','未学'],['learned','已学'],['familiar','熟词'],['favorites','收藏'],['notes','笔记']].map(([id,title])=>`<button class="chip ${filter===id?'active':''}" data-action="filter" data-filter="${id}">${title}</button>`).join('')}</div></details></div><div class="section-heading"><p class="subtle">共 ${list.length} 词</p><div class="inline-actions">${practice}${spell}</div></div><div class="word-list">${list.length?list.map(w=>`<div class="word-row"><button class="word-open" data-action="word-detail" data-word="${esc(w.id)}">${esc(w.term)}</button><span class="word-meaning">${esc(w.meaning)}</span><span class="word-status">${w.readingHotlistWord?'九分 DDDD':`${w.semanticFrequency?.acceptedArticleCount||0} / 132 篇`}<br>${w.passages.length?`${w.passages.length} 段语料`:'语料待补'}</span><button class="icon-button ${state().favorites.includes(w.id)?'selected':''}" data-action="favorite" data-word="${esc(w.id)}" aria-label="${state().favorites.includes(w.id)?'取消收藏':'收藏'} ${esc(w.term)}"><svg viewBox="0 0 24 24">${icons.star}</svg></button></div>`).join(''):'<p class="empty">没有符合当前筛选的词。<br>可以换个话题或搜索条件。</p>'}</div><p class="sample-note">剑雅词频按 132 篇阅读正文统计。九分选词标有 DDDD 来源。</p></main>`);}
+ return shell(`<main class="content"><div class="page-title"><h1>语境词本</h1><button class="button" data-action="print">导出词表</button></div><div class="toolbar book-tools"><input class="search" type="search" placeholder="搜索单词或词义" aria-label="搜索单词或词义" value="${esc(search)}"><details class="book-options" ${queryTopic||filter!=='all'||wordSort!=='topic'?'open':''}><summary>筛选与排序</summary><div class="toolbar">${topicSelect()}<select class="sort-select" data-sort aria-label="词表排序"><option value="topic" ${wordSort==='topic'?'selected':''}>${queryTopic?'按话题相关度':'默认顺序'}</option><option value="original" ${wordSort==='original'?'selected':''}>原词表顺序</option></select></div><div class="filters">${[['all','全部'],['new','未学'],['learned','已学'],['familiar','熟词'],['favorites','收藏'],['notes','笔记']].map(([id,title])=>`<button class="chip ${filter===id?'active':''}" data-action="filter" data-filter="${id}">${title}</button>`).join('')}</div></details></div><div class="section-heading"><p class="subtle">共 ${list.length} 词</p><div class="inline-actions">${practice}${spell}</div></div><div class="word-list">${list.length?list.map(w=>`<div class="word-row"><button class="word-open" data-action="word-detail" data-word="${esc(w.id)}">${esc(w.term)}</button><span class="word-meaning">${esc(w.meaning)}</span><span class="word-status">${w.readingHotlistWord?'九分 DDDD':`${w.semanticFrequency?.acceptedArticleCount||0} / 132 篇`}<br>${w.passages.length?`${w.passages.length} 段语料`:'语料待补'}</span><button class="icon-button ${state().favorites.includes(w.id)?'selected':''}" data-action="favorite" data-word="${esc(w.id)}" aria-label="${state().favorites.includes(w.id)?'取消收藏':'收藏'} ${esc(w.term)}"><svg viewBox="0 0 24 24">${icons.star}</svg></button></div>`).join(''):'<p class="empty">没有符合当前筛选的词。<br>可以换个话题或搜索条件。</p>'}</div><p class="sample-note">剑雅词频按 132 篇阅读正文统计。九分选词标有 DDDD 来源。</p></main>`);}
 
 function dictationDetails(sessionId){
  return listeningResults(listeningAttempts(trackState('listening'),sessionId),listeningWords,state());
@@ -585,7 +589,7 @@ function recordRuns(attempts){
  return runs;
 }
 function records(){const s=stats(),attempts=listeningAttemptsBySession(trackState('listening')),runs=recordRuns(attempts);return shell(`<main class="content"><div class="page-title"><div><h1>学习记录</h1></div>${button('导出记录','export')}</div><div class="stats-grid">${[['累计学词',s.learned],['今日新学',s.todayLearned],['今日复习',s.todayReviewed],['收藏单词',s.favorites]].map(([l,n])=>`<div class="stat-card"><small>${l}</small><strong>${n}</strong></div>`).join('')}</div><div class="section-heading"><h2>最近练习</h2><span class="subtle">${runs.length} 轮</span></div>${runs.length?runs.map(r=>`<div class="history-row"><div><strong>${names[r.mode]}</strong><p class="subtle">${new Date(r.at).toLocaleString('zh-CN')}</p></div><span>${recordWordIds(r,attempts).length} 词 · ${recordStatus(r)}</span><button class="text-btn" data-action="history-detail" data-id="${esc(r.id)}">查看 →</button></div>`).join(''):'<p class="empty">还没有学习记录。<br><button class="text-btn" data-action="home">回到今日学习 →</button></p>'}<p class="sample-note">${accountSession.status==='signed-in'?'每次作答后自动保存。':'试学记录保留到刷新页面为止。'}</p></main>`);}
-function settings(){const s=state().settings;return shell(`<main class="content" style="max-width:790px"><div class="page-title"><div><h1>学习设置</h1></div></div><div class="settings-section"><div class="setting-row"><div>每日新词<small>需要记忆的新词数，熟词跳过后自动补位</small></div><select data-setting="newPerDay" aria-label="每日新词">${[5,10,15,20,25,30,50,100,300].map(n=>`<option value="${n}" ${s.newPerDay===n?'selected':''}>${n} 词</option>`).join('')}</select></div><div class="setting-row"><div>每组词数<small>新词分组练习，复习按到期数量安排</small></div><select data-setting="groupSize" aria-label="每组词数">${[1,5,6,10,15,20].map(n=>`<option value="${n}" ${s.groupSize===n?'selected':''}>${n} 词</option>`).join('')}</select></div>${[['mixedPractice','组内组合练习','读原句、双向选义、拼写（可选）、独立回忆'],['spellAfterLearn','新词学后拼写','每组语料记忆完成后，检验拼写'],['spellAfterReview','复习后拼写','全部到期词复习后，检验拼写'],['autoSpeak','自动朗读语料','浏览器语音朗读，跟随语料切换']].map(([id,title,hint])=>`<label class="setting-row"><span>${title}<small>${hint}</small></span><input class="switch" type="checkbox" data-setting="${id}" ${s[id]?'checked':''} aria-label="${title}"></label>`).join('')}<div class="setting-row"><span>发音</span><select data-setting="voice" aria-label="发音"><option value="en-GB" ${s.voice==='en-GB'?'selected':''}>英式</option><option value="en-US" ${s.voice==='en-US'?'selected':''}>美式</option></select></div></div><div class="setting-row"><div>网站账号<small>账号沿用网站，词本进度独立</small></div>${button(accountSession.status==='signed-in'?'账号信息':'登录','account')}</div><div class="inline-actions">${button('导出记录','export')}${button('语料与版本说明','about')}</div></main>`);}
+function settings(){const s=state().settings;return shell(`<main class="content"><div class="page-title"><div><h1>学习设置</h1></div></div><div class="settings-section"><div class="setting-row"><div>每日新词<small>需要记忆的新词数，熟词跳过后自动补位</small></div><select data-setting="newPerDay" aria-label="每日新词">${[5,10,15,20,25,30,50,100,300].map(n=>`<option value="${n}" ${s.newPerDay===n?'selected':''}>${n} 词</option>`).join('')}</select></div><div class="setting-row"><div>每组词数<small>新词分组练习，复习按到期数量安排</small></div><select data-setting="groupSize" aria-label="每组词数">${[1,5,6,10,15,20].map(n=>`<option value="${n}" ${s.groupSize===n?'selected':''}>${n} 词</option>`).join('')}</select></div>${[['mixedPractice','组内组合练习','读原句、双向选义、拼写（可选）、独立回忆'],['spellAfterLearn','新词学后拼写','每组语料记忆完成后，检验拼写'],['spellAfterReview','复习后拼写','全部到期词复习后，检验拼写'],['autoSpeak','自动朗读语料','浏览器语音朗读，跟随语料切换']].map(([id,title,hint])=>`<label class="setting-row"><span>${title}<small>${hint}</small></span><input class="switch" type="checkbox" data-setting="${id}" ${s[id]?'checked':''} aria-label="${title}"></label>`).join('')}<div class="setting-row"><span>发音</span><select data-setting="voice" aria-label="发音"><option value="en-GB" ${s.voice==='en-GB'?'selected':''}>英式</option><option value="en-US" ${s.voice==='en-US'?'selected':''}>美式</option></select></div></div><div class="setting-row"><div>网站账号<small>账号沿用网站，词本进度独立</small></div>${button(accountSession.status==='signed-in'?'账号信息':'登录','account')}</div><div class="inline-actions">${button('导出记录','export')}${button('语料与版本说明','about')}</div></main>`);}
 let dailyPlanRun=null,dailyPlanRetryAt=0,synonymDay;
 const isSynonymCatalogue=()=>route==='synonyms'||route.startsWith('synonyms/');
 function refreshDailyPages(foreground=false){
@@ -1026,16 +1030,15 @@ function accountDialog(){
 
 function emailDialog(mode, value=''){
  account.cancelCode();
- const binding=mode==='bind', creating=mode==='register';
- const title=binding?'绑定邮箱':creating?'注册新账号':'邮箱登录';
+ const binding=mode==='bind';
+ const title=binding?'绑定邮箱':'邮箱登录';
  const hint=binding?'验证后，邮箱会绑定到当前账号，学习记录会保留。':
-  creating?'新账号从零开始。已有手机号账号，请回到已登录设备绑定邮箱。':
-  '原手机号用户，请先在已登录设备的「我的账号」中绑定邮箱。';
+  '新邮箱首次验证后自动注册。已有手机号账号，请先在原设备的「我的账号」绑定邮箱。';
  openDialog(title,`<p class="subtle">${hint}</p>
   <label class="field-label" for="email">邮箱地址</label>
   <input class="input" id="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="254" placeholder="请输入邮箱" value="${esc(value)}" data-mode="${mode}">
   <p id="auth-message" role="status" class="subtle"></p>`,
-  (mode==='login'?button('新用户注册','register-email'):button('返回','account'))+button('发送验证码','send-code','primary'));
+  (binding?button('返回','account'):'')+button('发送验证码','send-code','primary'));
  dialog.querySelector('#email').focus();
 }
 
@@ -1051,7 +1054,7 @@ async function sendEmailCode(el,mode,email){
  try{
   const {maskedEmail}=await account.sendCode(email,mode);
   if(!dialog.open||!el.isConnected)return;
-  const label=mode==='bind'?'确认绑定':mode==='register'?'完成注册':'登录';
+  const label=mode==='bind'?'确认绑定':'登录';
   openDialog('输入验证码',`<p style="overflow-wrap:anywhere">验证码已发至 ${esc(maskedEmail)}</p>
    <label class="field-label" for="code">邮箱验证码</label>
    <input id="code" class="input" inputmode="numeric" autocomplete="one-time-code" maxlength="8" placeholder="请输入验证码" data-mode="${mode}">
@@ -1130,6 +1133,7 @@ function confirmFamiliarSkip(){
  toast('3 秒内再点一次「标为熟词」，以后跳过这个词。');return false;
 }
 async function handle(action,el){const actionEpoch=identityEpoch;if(action==='dismiss-current'){if(!confirmFamiliarSkip())return;}else clearSkipConfirmation();const id=el?.dataset.word||modalWordId||view().wordId;if(await handleListening(action,el))return;switch(action){
+ case'scene':nextScene(el);break;
  case'open-menu':setMenu(true);break;
  case'close-menu':setMenu(false);break;
  case'preview-sound':speak(wordById(id).term);break;
@@ -1260,7 +1264,6 @@ async function handle(action,el){const actionEpoch=identityEpoch;if(action==='di
  case'history-detail':{const r=recordRuns().find(e=>e.id===el.dataset.id);if(!r)break;openDialog(names[r.mode],`<p class="subtle">${new Date(r.at).toLocaleString('zh-CN')} · ${recordStatus(r)}</p>${r.mode==='dictation'?dictationDetails(r.sessionId):recordWordIds(r).map(wid=>`<p><strong>${esc(wordById(wid)?.term||wid)}</strong>　${esc(wordById(wid)?.meaning||'')}</p>`).join('')}`);break;}
  case'sync':if(store.syncStatus?.phase==='conflict'){syncDialog();break;}await store.sync();if(store.syncStatus?.phase==='conflict')syncDialog();else toast(syncLabel());break;case'sync-local':case'sync-cloud':{const expectedRevision=Number(el.dataset.revision);closeDialog();await store.sync({choice:action==='sync-local'?'local':'cloud',expectedRevision});if(store.syncStatus?.phase==='conflict')syncDialog();else toast(syncLabel());break;}case'export':exportRecords();break;case'print':printWords();break;case'account':accountDialog();break;
  case'bind-email':emailDialog('bind');break;
- case'register-email':emailDialog('register');break;
  case'send-code':{const input=dialog.querySelector('#email');if(input)await sendEmailCode(el,input.dataset.mode,input.value);break;}
  case'verify-code':await verifyEmailCode(el);break;
  case'refresh-account':await account.refresh();accountDialog();break;

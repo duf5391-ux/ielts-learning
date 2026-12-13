@@ -62,3 +62,6 @@
   .stem-actions { gap: 8px; }
   .stem-actions .button { flex: 1; }
 }
+.stem-book:has(.stem-lead){width:100%;padding-top:0}
+.stem-book:has(.stem-lead) .stem-surface{padding:24px var(--panel-inset);border:1px solid var(--line);border-radius:var(--round);background:var(--sidebar)}
+.stem-book:has(.stem-lead) .stem-meter{max-width:none}

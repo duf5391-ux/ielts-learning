@@ -218,8 +218,7 @@ export function createAccount(options = {}) {
     const uid = mode === 'bind' ? snapshot.user?.uid : null;
     return guarded(async () => {
       if (mode !== 'bind' && snapshot.status === 'checking') await refresh();
-      if (!['login','bind','register'].includes(mode)) throw new Error('请重新打开登录窗口');
-      if (mode === 'register' && !config.registrationEnabled) throw new Error('注册暂未开放');
+      if (!['login','bind'].includes(mode)) throw new Error('请重新打开登录窗口');
       if (mode !== 'bind' && snapshot.status !== 'guest') throw new Error('请先确认当前账号');
       const remaining = retryAfter(email);
       if (remaining) throw new Error(`请在 ${remaining} 秒后重新获取验证码`);
@@ -228,7 +227,7 @@ export function createAccount(options = {}) {
       if (version !== challengeVersion || startedEpoch !== epoch()) throw new Error('请重新打开账号窗口');
       const result = mode === 'bind'
         ? await auth.updateUser({email})
-        : await auth.signInWithOtp({email, options:{shouldCreateUser:mode === 'register'}});
+        : await auth.signInWithOtp({email, options:{shouldCreateUser:config.registrationEnabled === true}});
       assertActive();
       const data = emailResult(result, mode);
       if (version !== challengeVersion || startedEpoch !== epoch()) throw new Error('账号已变化，请重新获取验证码');
