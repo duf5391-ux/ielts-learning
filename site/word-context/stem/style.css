@@ -43,7 +43,7 @@
 .stem-example p { margin: 0; line-height: 1.65; }
 .stem-example small { display: block; margin-bottom: 5px; color: var(--muted, #54655e); }
 .stem-example [lang="en"] { font: 400 clamp(19px, 2vw, 24px)/1.55 var(--serif); }
-.stem-example .text-btn { min-height: 40px; padding: 6px 0; }
+.stem-example .text-btn { margin-block:10px 4px; }
 .stem-example .stem-translation { padding: 4px 0 2px; }
 .stem-actions { margin-top: 26px; justify-content: flex-start; flex-wrap: wrap; }
 .stem-actions .button { min-width: 100px; }
@@ -62,6 +62,20 @@
   .stem-actions { gap: 8px; }
   .stem-actions .button { flex: 1; }
 }
-.stem-book:has(.stem-lead){width:100%;padding-top:0}
-.stem-book:has(.stem-lead) .stem-surface{padding:24px var(--panel-inset);border:1px solid var(--line);border-radius:var(--round);background:var(--sidebar)}
+.stem-book{width:100%;padding-top:0}
+.stem-book .stem-surface{padding:24px var(--panel-inset);border:1px solid var(--line);border-radius:var(--round);background:var(--sidebar)}
 .stem-book:has(.stem-lead) .stem-meter{max-width:none}
+.stem-header .button{color:var(--ink);flex-shrink:0}
+.stem-book .stem-surface[aria-label]{background:var(--surface)}
+.stem-surface .stem-example{background:var(--sidebar);padding:18px 20px;border:0;border-radius:var(--round)}
+.stem-surface .stem-actions .button{min-width:132px}
+.stem-surface .stem-meta{font-size:14px}
+@media(max-width:560px){
+ .stem-book .stem-header{flex-wrap:nowrap}
+ .stem-book .stem-header h1{font-size:22px}
+ .stem-book .stem-header .button{font-size:13px;padding-inline:12px}
+ .stem-book .stem-surface{padding:16px}
+ .stem-surface .stem-example{padding:15px;margin-block:16px}
+ .stem-surface .stem-actions .button{min-width:0}
+ .stem-surface .stem-actions{margin-top:18px}
+}

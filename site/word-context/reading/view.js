@@ -1,5 +1,5 @@
 import {refreshRanking, readingRanking} from '../src/jiufen.js?v=yj-1213-exam-1';
-import {mountExam} from './exam.js?v=yj-1213-exam-1';
+import {mountExam} from './exam.js?v=yj-answer-1';
 import {readingDirectory, groupByTopic, sentenceAround, jiufenArticle, findPassageBlock} from './model.js?v=yj-1213-exam-1';
 import {lookupTerm, buildMarkSeed} from './lookup.js?v=yj-1213-exam-1';
 import {wordTokens, normalizeLookupTerm} from '../src/lookup.js?v=yj-1213-exam-1';

@@ -57,12 +57,20 @@ export function examDraft(id, paper, deps) {
 export function mountExam(root, article, paper, back, deps) {
   const frame = document.createElement('iframe');
   frame.title = '阅读机考 · ' + article.title;
-  frame.src = new URL('./exam.html?v=yj-1213-exam-1', import.meta.url).href;
+  frame.src = new URL('./exam.html?v=yj-answer-1', import.meta.url).href;
   const draft = examDraft(article.id, paper, deps);
   const exit = () => { if (root.isConnected) location.hash = back.hash; };
   frame.addEventListener('load', () => {
     if (!frame.isConnected) return;
     try {
+      const sheet = frame.contentDocument.documentElement;
+      const palette = getComputedStyle(document.documentElement);
+      sheet.dataset.style = document.documentElement.dataset.style || 'clear';
+      for (const token of ['--sans','--serif','--ink','--muted','--line','--page','--surface','--sidebar',
+        '--accent','--accent-soft','--accent-line','--success','--error','--control-radius','--control-line']) {
+        const value = palette.getPropertyValue(token);
+        if (value) sheet.style.setProperty(token, value);
+      }
       frame.contentWindow.startReadingExam(article, paper, draft, exit);
     } catch (error) {
       console.error(error);

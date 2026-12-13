@@ -3,7 +3,7 @@
   "published_html_sha256": "2bfbef8408977655f75b8fa25cc3ae27f02a324cf95f4ffd3a98a6c2263bb83b",
   "save_fields": 4893,
   "published_files": 4535,
-  "total_bytes": 1046394752,
+  "total_bytes": 1046411705,
   "html_pages_checked": 17,
   "scripts_syntax_checked": 29,
   "dictionary": {
@@ -13630,8 +13630,8 @@
     },
     {
       "path": "word-context/index.html",
-      "bytes": 1291,
-      "sha256": "f5fc56e612a0a1b2394e01dc63cc005a607aa666fee36ea2962f8e78ada37c70"
+      "bytes": 1295,
+      "sha256": "3f3b29dafcf4f02d5e65d73170c2fb0ca348e7c64bbbaaff6fdf40f9955b8be0"
     },
     {
       "path": "word-context/reading/aids.js",
@@ -20070,18 +20070,18 @@
     },
     {
       "path": "word-context/reading/exam.css",
-      "bytes": 5600,
-      "sha256": "2aec8def8fe0cb7faea1684f655e548b7ac2eca153c0021049c744e687a5bd6e"
+      "bytes": 11611,
+      "sha256": "34176cc04c61b556cf4e8d97e0590edd32d3dda2dd6b5fa9c8d0509dfacaa593"
     },
     {
       "path": "word-context/reading/exam.html",
-      "bytes": 966,
-      "sha256": "1fc2014130844b51fae4bc212b9a98befbe175abd3550e49049aeec358cb85be"
+      "bytes": 963,
+      "sha256": "308bab508861a049ad7c1935aca67a7d78ae786e7e5c0a352e238b4f5962b992"
     },
     {
       "path": "word-context/reading/exam.js",
-      "bytes": 4489,
-      "sha256": "e23d660742ffd932ef2beb3a5a45cf7dd48995b34706be27a1a5e39c37b62dd9"
+      "bytes": 5031,
+      "sha256": "e60762cada29d9fee426578067526e9cc729b5b90a2670a477b7119e80309991"
     },
     {
       "path": "word-context/reading/lookup.js",
@@ -20185,8 +20185,8 @@
     },
     {
       "path": "word-context/reading/view.js",
-      "bytes": 33792,
-      "sha256": "2300aeed28e97e912530ff1fd1da31b86c46b49c10afff254c234735051edd20"
+      "bytes": 33789,
+      "sha256": "9d1fe202d40f324816e428c95aacf9794eee520f994218889b41e092d4210042"
     },
     {
       "path": "word-context/src/account.js",
@@ -20195,8 +20195,8 @@
     },
     {
       "path": "word-context/src/app.js",
-      "bytes": 128195,
-      "sha256": "6f63753de93264a78065d423dac45a7d227558452bcc9a44891f05b46ba56f44"
+      "bytes": 128669,
+      "sha256": "bff28007f2867569842c6397296fdaf0025bce395cd8940af9b51bbea3c22a03"
     },
     {
       "path": "word-context/src/appearance.css",
@@ -20260,8 +20260,8 @@
     },
     {
       "path": "word-context/src/linked-listening.css",
-      "bytes": 23328,
-      "sha256": "51deea11389c221707826f44d227c57cefdf5a7d5e44fed91bcb5b8c34108127"
+      "bytes": 22598,
+      "sha256": "0ba880021a732d81e1bbfcf2b40a66d085f13b1f0b8805eaf68b1735deaafe08"
     },
     {
       "path": "word-context/src/linked-listening.js",
@@ -20320,8 +20320,8 @@
     },
     {
       "path": "word-context/src/listening.css",
-      "bytes": 18297,
-      "sha256": "1361ec58616c3dc2fa84fb42d546393f2e7ec705de0d51ba9e094e6da1925419"
+      "bytes": 20501,
+      "sha256": "9a4008606cd0682a05b4012223a656e1797fdb246b623fd7570f430e811ac6df"
     },
     {
       "path": "word-context/src/listening.js",
@@ -20335,8 +20335,8 @@
     },
     {
       "path": "word-context/src/mixed-practice.css",
-      "bytes": 2027,
-      "sha256": "532b497f1635656d7c13cba7add18e27f991c6e7449107000dfeece7d12ab85e"
+      "bytes": 2817,
+      "sha256": "73bc5e160dc1c2bc364c704367a0de49ba0c67f15b81f0ed03031cf25aa69edb"
     },
     {
       "path": "word-context/src/mixed-practice.js",
@@ -20390,8 +20390,8 @@
     },
     {
       "path": "word-context/src/style.css",
-      "bytes": 52653,
-      "sha256": "012ee1e70adc78ce62e2010b7797f7c06d13705884b2d1ac41ccc1b86dc7cba3"
+      "bytes": 59550,
+      "sha256": "b78db407d0c77fddeb46a1270b25e96e57a585b0a36f10851034c8d70a6d5fbf"
     },
     {
       "path": "word-context/src/sync-merge.js",
@@ -20420,8 +20420,8 @@
     },
     {
       "path": "word-context/stem/style.css",
-      "bytes": 3430,
-      "sha256": "1d3ccd2919796ef8a1fc44b3216ed27b5cb18def5416333537fce46eac656b12"
+      "bytes": 4087,
+      "sha256": "3798aaaa94e70e5e4a3a889b2e7f12bf07c3258799bf8804191e3659b1cde391"
     },
     {
       "path": "word-context/stem/terms.json",
@@ -20450,8 +20450,8 @@
     },
     {
       "path": "word-context/synonyms/learning.css",
-      "bytes": 12418,
-      "sha256": "cb5d63b8744cf66cbfea3eecea8d62c617ddc0c0fda9909434b37f73b92015cc"
+      "bytes": 12528,
+      "sha256": "3805d60cc158da8a70ee4870f473d86543e69f486ed6c8a2f81d98b4b318e00a"
     },
     {
       "path": "word-context/synonyms/study.json",
