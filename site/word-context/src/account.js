@@ -21,6 +21,38 @@ export function normalizePhone(value) {
   return phone;
 }
 
+export function normalizeEmail(value) {
+  const email = String(value ?? '').trim().toLowerCase();
+  if (email.length > 254 || !/^[^\s@<>]+@[^\s@<>.]+(?:\.[^\s@<>.]+)+$/.test(email)) {
+    throw new Error('请输入有效的邮箱地址');
+  }
+  return email;
+}
+
+function maskEmail(email) {
+  const [name, domain] = email.split('@');
+  return name.slice(0, 2) + '***@' + domain;
+}
+
+function emailResult(result, mode, verifying = false) {
+  if (!result?.error) return unwrap(result);
+  const error = result.error;
+  const reason = [error.code, error.error, error.message].join(' ');
+  if (/resource_exhausted|too_many|rate.?limit|频繁/i.test(reason)) throw new Error('操作频繁，请稍后再试');
+  if (/login_type_disabled|unimplemented|smtp|email.*disabled/i.test(reason)) throw new Error('邮件服务暂不可用，请稍后再试');
+  if (/already.*(used|exist|bound|registered)|already_exists|已被.*使用|已绑定|已注册/i.test(reason) ||
+      (mode === 'bind' && /failed_precondition/i.test(reason))) {
+    throw new Error('邮箱可能已用于其他账号，请换一个邮箱。当前账号和进度已保留。');
+  }
+  if (/user.?not.?exist|not_found|user.*not found|用户不存在|未注册/i.test(reason)) {
+    throw new Error('请确认邮箱。原手机号用户请先在已登录设备的「我的账号」绑定邮箱。');
+  }
+  if (verifying && /invalid_argument|invalid.*code|expired|验证码|otp_invalid/i.test(reason)) {
+    throw new Error('验证码不正确或已过期，请检查最新邮件');
+  }
+  throw new Error(verifying ? '验证失败，请检查验证码或稍后重试' : '暂时无法发送验证码，请稍后重试');
+}
+
 function unwrap(result) {
   if (result?.error) throw new Error(result.error.message || '账号服务暂时不可用');
   if (!result || !result.data || typeof result.data !== 'object') throw new Error('账号服务返回格式无效');
@@ -100,11 +132,11 @@ export function createAccount(options = {}) {
     const email = typeof user.email === 'string' ? user.email : null;
     return Object.freeze({
       id: user.id, uid: user.id, provider: 'cloudbase', owner: accountOwner(config.envId, user.id),
-      phone, email, displayName: phone ? `${phone.slice(0, 3)}****${phone.slice(-4)}` : email,
+      phone, email, displayName: phone ? `${phone.slice(0, 3)}****${phone.slice(-4)}` : maskEmail(email),
     });
   }
 
-  async function refresh(expectedPhone = null) {
+  async function refresh(expected = null) {
     assertActive();
     const ticket = ++verificationVersion;
     let startedEpoch;
@@ -124,7 +156,7 @@ export function createAccount(options = {}) {
       if (!initial.session) {
         clearRetry(); retryDelay = options.retryMs ?? 3000;
         verifiedEpoch = null;
-        if (expectedPhone) throw new Error('账号验证尚未完成');
+        if (expected) throw new Error('账号验证尚未完成');
         return publish('guest');
       }
       // getUser(true) asks the provider to validate the session. A cached UID alone is never accepted.
@@ -135,7 +167,8 @@ export function createAccount(options = {}) {
       unchanged();
       const after = final.session?.user?.id || final.session?.sub || final.user?.id;
       if (!before || !after || before !== user.uid || after !== user.uid) throw new Error('账号会话发生变化，请重新登录');
-      if (expectedPhone && user.phone !== expectedPhone) throw new Error('当前登录的手机号已经变化，请重新登录');
+      if (expected?.uid && user.uid !== expected.uid) throw new Error('登录账号已变化，请重新确认');
+      if (expected && user.email?.trim().toLowerCase() !== expected.email) throw new Error('邮箱验证尚未完成，请重新确认');
       verifiedEpoch = startedEpoch;
       clearRetry(); retryDelay = options.retryMs ?? 3000;
       return publish('signed-in', user);
@@ -162,50 +195,91 @@ export function createAccount(options = {}) {
       });
     } finally { busy = false; }
   }
-  function retryAfter(phone) {
-    return Math.max(0, Math.ceil(((cooldowns.get(normalizePhone(phone)) || 0) - now()) / 1000));
+  function retryAfter(email) {
+    return Math.max(0, Math.ceil(((cooldowns.get(normalizeEmail(email)) || 0) - now()) / 1000));
   }
-  async function sendCode(value) {
-    const phone = normalizePhone(value);
-    return guarded(async () => {
-      const remaining = retryAfter(phone);
-      if (remaining) throw new Error(`请在 ${remaining} 秒后重新获取验证码`);
+
+  // Bind only to a verified session. The learning store continues to use this same UID.
+  async function checkBinding(uid) {
+    if (snapshot.status === 'checking' && snapshot.user?.uid === uid) await refresh();
+    assertIdentity(uid);
+    const user = userIdentity(unwrap(await readSession(() => auth.getUser(true))).user);
+    assertIdentity(uid);
+    if (user.uid !== uid) {
       cancelCode();
+      await refresh();
+      throw new Error('登录账号已变化，请重新打开「我的账号」');
+    }
+    if (user.email) throw new Error('此账号已有登录邮箱，请刷新后查看');
+  }
+
+  async function sendCode(value, mode = 'login') {
+    const email = normalizeEmail(value);
+    const uid = mode === 'bind' ? snapshot.user?.uid : null;
+    return guarded(async () => {
+      if (mode !== 'bind' && snapshot.status === 'checking') await refresh();
+      if (!['login','bind','register'].includes(mode)) throw new Error('请重新打开登录窗口');
+      if (mode === 'register' && !config.registrationEnabled) throw new Error('注册暂未开放');
+      if (mode !== 'bind' && snapshot.status !== 'guest') throw new Error('请先确认当前账号');
+      const remaining = retryAfter(email);
+      if (remaining) throw new Error(`请在 ${remaining} 秒后重新获取验证码`);
       const version = challengeVersion, startedEpoch = epoch();
-      cooldowns.set(phone, now() + 60000);
-      const data = unwrap(await auth.signInWithOtp({phone, options: {shouldCreateUser: config.registrationEnabled === true}}));
+      if (mode === 'bind') await checkBinding(uid);
+      if (version !== challengeVersion || startedEpoch !== epoch()) throw new Error('请重新打开账号窗口');
+      const result = mode === 'bind'
+        ? await auth.updateUser({email})
+        : await auth.signInWithOtp({email, options:{shouldCreateUser:mode === 'register'}});
       assertActive();
+      const data = emailResult(result, mode);
       if (version !== challengeVersion || startedEpoch !== epoch()) throw new Error('账号已变化，请重新获取验证码');
-      if (typeof data.verifyOtp !== 'function') throw new Error('短信验证码登录暂不可用');
-      challenge = {version, phone, epoch: startedEpoch, verifyOtp: data.verifyOtp};
-      return Object.freeze({phone, maskedPhone: `${phone.slice(0, 3)}****${phone.slice(-4)}`, retryAfter: retryAfter(phone)});
+      if (typeof data.verifyOtp !== 'function') throw new Error('邮箱验证码暂不可用');
+      cooldowns.set(email, now() + 60000);
+      challenge = {version, mode, email, uid, epoch:startedEpoch, verifyOtp:data.verifyOtp};
+      return {maskedEmail:maskEmail(email)};
     });
   }
+
   async function verifyCode(value) {
-    const code = String(value ?? '').trim();
-    if (!/^\d{4,8}$/.test(code)) throw new Error('请输入短信中的数字验证码');
+    const token = String(value ?? '').trim();
+    if (!/^\d{4,8}$/.test(token)) throw new Error('请输入邮件中的数字验证码');
     return guarded(async () => {
       const pending = challenge;
-      if (!pending || pending.version !== challengeVersion || pending.epoch !== epoch()) {
-        cancelCode();
-        throw new Error('验证码步骤已失效，请重新发送');
+      const assertPending = () => {
+        if (!pending || pending !== challenge || pending.version !== challengeVersion || pending.epoch !== epoch()) {
+          cancelCode();
+          throw new Error('验证码步骤已失效，请重新发送');
+        }
+      };
+      assertPending();
+      const {mode, email, uid} = pending;
+      if (mode === 'bind') {
+        await checkBinding(uid);
+        assertPending();
+      } else {
+        if (snapshot.status === 'checking') await refresh();
+        assertPending();
+        if (snapshot.status !== 'guest') throw new Error('登录状态已变化，请重新确认账号');
+        pending.epoch = advanceEpoch();
+        invalidate();
       }
-      pending.epoch = advanceEpoch();
-      invalidate();
       try {
-        unwrap(await pending.verifyOtp({token: code}));
+        const reply = await pending.verifyOtp(mode === 'bind' ? {email, token} : {token});
+        emailResult(reply, mode, true);
         assertActive();
-        if (pending !== challenge || pending.epoch !== epoch()) throw new Error('账号已变化，请重新登录');
-        const result = await refresh(pending.phone);
-        if (result.status !== 'signed-in') throw new Error(result.error || '账号验证尚未完成');
-        cancelCode();
-        return result;
+        assertPending();
       } catch (error) {
         await refresh();
         throw error;
       }
+      cancelCode();
+      const result = await refresh({email, uid});
+      if (result.status !== 'signed-in' || result.user.email?.toLowerCase() !== email || (uid && result.user.uid !== uid)) {
+        throw new Error(result.error || '账号验证尚未完成，请重新确认');
+      }
+      return result;
     });
   }
+
   async function logout() {
     return guarded(async () => {
       cancelCode();

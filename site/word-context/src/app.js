@@ -14,7 +14,7 @@ import {completeEncounterLookup} from '../reading/lookup.js?v=yj-1213-exam-1';
 import {jiufenOrigin, readingDirectory} from '../reading/model.js?v=yj-1213-exam-1';
 import {ensureDailyPlan,sessionTrack,sessionFor,activateTrack,startSession,startGroupedSession,newWords,dueWords,unfinishedWords,getBankPending,prioritizeBankWords,compareBankWords,mergeStudyWords,importWordBank,act,getStats,getCurrentView,getSessionStatus} from './engine.js?v=yj-1213-exam-1';
 import {createStore} from './storage.js?v=yj-1213-exam-1';
-import {createAccount} from './account.js?v=yj-1213-exam-1';
+import {createAccount} from './account.js?v=yj-mail-1';
 import {config} from './config.js?v=yj-1213-exam-1';
 import {createCorpus,corpusWithBank,rotateMemoryPassages,memorySnippet,withReadingHotlist,isReadingHotlistPassage} from './corpus.js?v=yj-1213-exam-1';
 import {createLookup,wordTokens,normalizeLookupTerm} from './lookup.js?v=yj-1213-exam-1';
@@ -1008,7 +1008,116 @@ function about(){openDialog('语境词本',`<p>原词表来自阅读538精筛，
 function download(filename,content,type='application/json'){const link=document.createElement('a');link.href=URL.createObjectURL(new Blob([content],{type}));link.download=filename;link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000);}
 function exportRecords(){download(`语境记录-${new Date().toISOString().slice(0,10)}.json`,store.exportRaw()||JSON.stringify({state:state()},null,2));toast('记录已导出');}
 function printWords(){const list=filteredWords();document.querySelector('.print-only')?.remove();const area=document.createElement('section');area.className='print-only';area.innerHTML=`<h1>${esc(collection.title)} · ${list.length} 词</h1>${list.map(w=>`<article><h2>${esc(w.term)}</h2><p>${esc(w.pos)} ${esc(w.meaning)}</p>${englishMeaning(w)}${w.passages.map(p=>`<p>${esc(p.text)}</p><small>${esc(p.sourceLabel)}</small>`).join('')}${state().notes[w.id]?`<p>笔记：${esc(state().notes[w.id])}</p>`:''}</article>`).join('')}`;document.body.append(area);window.print();}
-function accountDialog(){const s=account.getSession();if(['checking','unavailable'].includes(s.status)){openDialog('恢复设备登录',`<p>正在恢复此设备的登录状态，连接恢复后会自动接续账号进度。</p><p class="subtle">${s.status==='unavailable'?'暂时未连上账号服务，正在自动重试。':''}</p>`,button('重试连接','refresh-account'));return;}if(s.status==='signed-in'){openDialog('我的账号',`<p>已登录：${esc(s.user.phone||s.user.displayName||'网站账号')}</p><p class="subtle">与网站共用账号身份。语境记录独立保存并同步到同一账号。${esc(syncLabel())}。</p>`,button('导出记录','export')+button('退出账号','logout'));return;}openDialog('登录网站账号',`<p class="subtle">使用网站的同一个手机号。在新地址登录后自动恢复该账号的语境记录。</p><label class="field-label" for="phone">手机号</label><input id="phone" class="input" type="tel" autocomplete="tel" placeholder="请输入手机号"><p id="auth-message" class="subtle">${s.status==='unavailable'?esc(s.error||'登录服务暂不可用'):''}</p>`,button('发送验证码','send-code','primary'));}
+function accountDialog(){
+ account.cancelCode();
+ const s=account.getSession();
+ if(['checking','unavailable'].includes(s.status)){
+  openDialog('恢复设备登录',`<p>正在恢复此设备的登录状态，连接恢复后会自动接续账号进度。</p><p class="subtle">${s.status==='unavailable'?'暂时未连上账号服务，正在自动重试。':''}</p>`,button('重试连接','refresh-account'));
+  return;
+ }
+ if(s.status==='guest')return emailDialog('login');
+ const needsEmail=!s.user.email;
+ const address=needsEmail?'手机号 '+s.user.displayName:'登录邮箱 '+s.user.email;
+ openDialog('我的账号',`<p style="overflow-wrap:anywhere">${esc(address)}</p>
+  ${needsEmail?'<p>绑定邮箱后，可在其他设备用邮箱验证码登录，继续原有进度。</p>':''}
+  <p class="subtle">${esc(syncLabel())}</p>`,
+  button('导出记录','export')+button('退出账号','logout')+(needsEmail?button('绑定邮箱','bind-email','primary'):''));
+}
+
+function emailDialog(mode, value=''){
+ account.cancelCode();
+ const binding=mode==='bind', creating=mode==='register';
+ const title=binding?'绑定邮箱':creating?'注册新账号':'邮箱登录';
+ const hint=binding?'验证后，邮箱会绑定到当前账号，学习记录会保留。':
+  creating?'新账号从零开始。已有手机号账号，请回到已登录设备绑定邮箱。':
+  '原手机号用户，请先在已登录设备的「我的账号」中绑定邮箱。';
+ openDialog(title,`<p class="subtle">${hint}</p>
+  <label class="field-label" for="email">邮箱地址</label>
+  <input class="input" id="email" type="email" inputmode="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="254" placeholder="请输入邮箱" value="${esc(value)}" data-mode="${mode}">
+  <p id="auth-message" role="status" class="subtle"></p>`,
+  (mode==='login'?button('新用户注册','register-email'):button('返回','account'))+button('发送验证码','send-code','primary'));
+ dialog.querySelector('#email').focus();
+}
+
+async function sendEmailCode(el,mode,email){
+ const message=dialog.querySelector('#auth-message');
+ if(!message || el.disabled)return;
+ const input=dialog.querySelector('input');
+ const verify=dialog.querySelector('[data-action="verify-code"]');
+ if(verify)verify.disabled=true;
+ el.disabled=true;
+ input.readOnly=true;
+ message.textContent='正在发送…';
+ try{
+  const {maskedEmail}=await account.sendCode(email,mode);
+  if(!dialog.open||!el.isConnected)return;
+  const label=mode==='bind'?'确认绑定':mode==='register'?'完成注册':'登录';
+  openDialog('输入验证码',`<p style="overflow-wrap:anywhere">验证码已发至 ${esc(maskedEmail)}</p>
+   <label class="field-label" for="code">邮箱验证码</label>
+   <input id="code" class="input" inputmode="numeric" autocomplete="one-time-code" maxlength="8" placeholder="请输入验证码" data-mode="${mode}">
+   <p id="auth-message" class="subtle" role="status"></p>`,
+   '<button type="button" class="button" id="edit-email">返回</button><button type="button" class="button" id="resend-email" disabled>重新发送</button>'+button(label,'verify-code','primary'));
+  const resend=dialog.querySelector('#resend-email');
+  dialog.querySelector('#edit-email').onclick=()=>emailDialog(mode,email);
+  resend.onclick=()=>sendEmailCode(resend,mode,email);
+  function countdown(){
+   if(!dialog.open||!resend.isConnected)return;
+   const left=account.retryAfter(email);
+   resend.disabled=left>0||dialog.querySelector('#code').readOnly;
+   resend.textContent=left?'重发（'+left+'s）':'重新发送';
+   if(resend.disabled)setTimeout(countdown,1000);
+  }
+  countdown();
+  dialog.querySelector('#code').focus();
+ }catch(error){
+  if(!el.isConnected)return;
+  message.textContent=error.message;
+  el.disabled=false;
+  if(verify)verify.disabled=false;
+  input.readOnly=false;
+ }
+}
+
+async function verifyEmailCode(el){
+ const input=dialog.querySelector('#code'),message=dialog.querySelector('#auth-message');
+ if(!input||el.disabled)return;
+ const binding=input.dataset.mode==='bind';
+ el.disabled=true;
+ const resend=dialog.querySelector('#resend-email');
+ const back=dialog.querySelector('#edit-email');
+ const cooling=resend.disabled;
+ input.readOnly=true;
+ back.disabled=true;
+ resend.disabled=true;
+ message.textContent='正在验证…';
+ try{
+  await account.verifyCode(input.value);
+  if(dialog.open&&el.isConnected)closeDialog();
+  if(!binding)goto('home');
+  toast(binding?'邮箱已绑定，原账号和学习记录已保留':'已登录');
+ }catch(error){
+  if(!el.isConnected)return;
+  message.textContent=error.message;
+  back.disabled=false;
+  input.readOnly=false;
+  resend.disabled=cooling;
+  el.disabled=false;
+  input.focus();
+ }
+}
+
+dialog.addEventListener('keydown',event=>{
+ if(event.key!=='Enter'||event.isComposing||!event.target.matches('#email,#code'))return;
+ event.preventDefault();
+ dialog.querySelector('.dialog-actions .primary')?.click();
+});
+dialog.addEventListener('close',()=>{
+ if(!dialog.open&&dialog.querySelector('#auth-message')){
+  account.cancelCode();
+  dialog.replaceChildren();
+ }
+});
+
 let skipConfirmation=null,skipConfirmTimer;
 function clearSkipConfirmation(){clearTimeout(skipConfirmTimer);skipConfirmation=null;}
 function confirmFamiliarSkip(){
@@ -1150,10 +1259,15 @@ async function handle(action,el){const actionEpoch=identityEpoch;if(action==='di
  case'end-session':{const back=state().session?.mode==='dictation'?'listening/words':'home';stopListeningAudio();closeDialog();await update({type:'CLOSE_SESSION'});goto(back);break;}
  case'history-detail':{const r=recordRuns().find(e=>e.id===el.dataset.id);if(!r)break;openDialog(names[r.mode],`<p class="subtle">${new Date(r.at).toLocaleString('zh-CN')} · ${recordStatus(r)}</p>${r.mode==='dictation'?dictationDetails(r.sessionId):recordWordIds(r).map(wid=>`<p><strong>${esc(wordById(wid)?.term||wid)}</strong>　${esc(wordById(wid)?.meaning||'')}</p>`).join('')}`);break;}
  case'sync':if(store.syncStatus?.phase==='conflict'){syncDialog();break;}await store.sync();if(store.syncStatus?.phase==='conflict')syncDialog();else toast(syncLabel());break;case'sync-local':case'sync-cloud':{const expectedRevision=Number(el.dataset.revision);closeDialog();await store.sync({choice:action==='sync-local'?'local':'cloud',expectedRevision});if(store.syncStatus?.phase==='conflict')syncDialog();else toast(syncLabel());break;}case'export':exportRecords();break;case'print':printWords();break;case'account':accountDialog();break;
- case'send-code':{const msg=document.querySelector('#auth-message');el.disabled=true;try{const r=await account.sendCode(document.querySelector('#phone').value);openDialog('输入验证码',`<p class="subtle">验证码已发送至 ${esc(r.maskedPhone||r.phone)}</p><label class="field-label" for="code">短信验证码</label><input id="code" class="input" inputmode="numeric" autocomplete="one-time-code" placeholder="请输入验证码"><p id="auth-message" class="subtle"></p>`,button('返回','account')+button('登录','verify-code','primary'));}catch(e){msg.textContent=e.message;el.disabled=false;}break;}
- case'verify-code':el.disabled=true;try{await account.verifyCode(document.querySelector('#code').value);closeDialog();goto('home');toast('已登录，已切换到此账号的独立进度');}catch(e){document.querySelector('#auth-message').textContent=e.message;el.disabled=false;}break;
+ case'bind-email':emailDialog('bind');break;
+ case'register-email':emailDialog('register');break;
+ case'send-code':{const input=dialog.querySelector('#email');if(input)await sendEmailCode(el,input.dataset.mode,input.value);break;}
+ case'verify-code':await verifyEmailCode(el);break;
  case'refresh-account':await account.refresh();accountDialog();break;
- case'logout':await account.logout();closeDialog();goto('home');toast('已退出，账号进度保留');break;
+ case'logout':
+  if(account.getSession().user?.phone&&!account.getSession().user?.email &&
+    !confirm('短信验证码服务已停用。请先绑定邮箱，方便下次登录。仍要退出吗？'))break;
+  await account.logout();closeDialog();goto('home');toast('已退出，账号进度保留');break;
 }}
 let pendingReadingReturn=null;
 document.addEventListener('click',event=>{
@@ -1290,6 +1404,6 @@ try{
  await loadEnglishDictionary();
  let renderedState=null,renderedReady=null,waitingPhase=null;
  store=createStore(allStudyWords(),(next,error)=>{if(error)toast(error.message);const ready=store.ready,phase=ready?null:store.syncStatus.phase;if(next!==renderedState||ready!==renderedReady||phase!==waitingPhase){renderedState=next;renderedReady=ready;waitingPhase=phase;render();}else{const label=document.querySelector('.sync-status');if(label)label.textContent=syncLabel();}},uid=>account.assertIdentity(uid),globalThis,(uid,action,operation)=>account.wordCloud(uid,action,operation),{canUseGuest:()=>accountSession.status==='guest',canRestore:canRestoreProgress});
- account=createAccount();account.subscribe(snapshot=>{accountSession=snapshot;bridge?.ready();if(['signed-in','guest'].includes(snapshot.status)){const newUid=snapshot.status==='signed-in'?snapshot.user.uid:null;if((store.identity?.uid||null)!==newUid){identityEpoch++;bankSeedCount=0;stopListeningAudio();identityRenderPending=true;closeDialog();selectedScope=null;bankSearch='';store.setIdentity(newUid?{verified:true,uid:newUid}:null);}if(newUid){store.sync();if(listeningSeed)queueMicrotask(()=>applyListeningSeed().catch(e=>toast(e.message)));}if(bankSeed)queueMicrotask(()=>applyBankSeed());}if(store.identity&&['checking','unavailable','signed-in'].includes(snapshot.status)){const entry=document.querySelector('.account');if(entry)entry.textContent=accountLabel();}else render();if(dialog.open&&document.querySelector('#dialog-title')?.textContent==='恢复设备登录'&&snapshot.status==='signed-in')accountDialog();});
+ account=createAccount();account.subscribe(snapshot=>{accountSession=snapshot;bridge?.ready();if(['signed-in','guest'].includes(snapshot.status)){const newUid=snapshot.status==='signed-in'?snapshot.user.uid:null;if((store.identity?.uid||null)!==newUid){identityEpoch++;bankSeedCount=0;stopListeningAudio();identityRenderPending=true;closeDialog();selectedScope=null;bankSearch='';store.setIdentity(newUid?{verified:true,uid:newUid}:null);}if(newUid){store.sync();if(listeningSeed)queueMicrotask(()=>applyListeningSeed().catch(e=>toast(e.message)));}if(bankSeed)queueMicrotask(()=>applyBankSeed());}if(store.identity&&['checking','unavailable','signed-in'].includes(snapshot.status)){const entry=document.querySelector('.account');if(entry){entry.setAttribute('aria-label',accountLabel());entry.lastElementChild.textContent=accountLabel();}}else render();if(dialog.open&&document.querySelector('#dialog-title')?.textContent==='恢复设备登录'&&['signed-in','guest'].includes(snapshot.status))accountDialog();});
  render();await account.ready;if(bankSeed)await applyBankSeed();if(listeningSeed&&accountSession.status==='signed-in')await applyListeningSeed();if(Object.keys(state().wordBank||{}).length)ensureLookup().then(()=>render()).catch(e=>toast(e.message));
 }catch(error){app.innerHTML=`<div class="loading"><h1>暂时无法打开词本</h1><p>${esc(error.message)}</p><p>请通过本地启动器打开，或刷新重试。</p></div>`;}

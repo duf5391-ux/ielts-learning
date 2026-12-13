@@ -3,7 +3,7 @@
   "published_html_sha256": "2bfbef8408977655f75b8fa25cc3ae27f02a324cf95f4ffd3a98a6c2263bb83b",
   "save_fields": 4893,
   "published_files": 4531,
-  "total_bytes": 1043807653,
+  "total_bytes": 1043814786,
   "html_pages_checked": 17,
   "scripts_syntax_checked": 29,
   "dictionary": {
@@ -13630,8 +13630,8 @@
     },
     {
       "path": "word-context/index.html",
-      "bytes": 1321,
-      "sha256": "29ad46250490f85af4cb79616c7a0674b793663810f679a4fd8a9cc025c2f6b7"
+      "bytes": 1316,
+      "sha256": "3c2abe316040d714aaa18751e180a25469dc464b7867051e903a6ce72c7e8075"
     },
     {
       "path": "word-context/reading/aids.js",
@@ -20190,13 +20190,13 @@
     },
     {
       "path": "word-context/src/account.js",
-      "bytes": 14892,
-      "sha256": "6b5ce80c1cf8038f5ccc1660102e6d96c5b557aaf99ffda45d04b3fa994a7a80"
+      "bytes": 18438,
+      "sha256": "cd1ca84673afcda430eca80690bb274de89a97a66a6284f28b9d640774ffe694"
     },
     {
       "path": "word-context/src/app.js",
-      "bytes": 124475,
-      "sha256": "e1e4eeeaf681c36efb2dbb3e79c75ece06d90184d4ae048e820a64349a0f655d"
+      "bytes": 128067,
+      "sha256": "ca2b5dd42e83490b9842d297304cc8b5017c97dd7f3bfc9b4813fc636de567e5"
     },
     {
       "path": "word-context/src/appearance.css",
