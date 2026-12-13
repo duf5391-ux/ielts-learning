@@ -21,7 +21,7 @@ import {createLookup,wordTokens,normalizeLookupTerm} from './lookup.js?v=yj-1213
 import {importListening,listeningSelection,dictationQueue,createPronunciation,withListeningAudio,withAuthenticListening,authenticQuestion,authenticPracticeWords} from './listening.js?v=yj-1213-exam-1';
 import {listeningEntry,listeningHub,listeningPage,listeningLearning,listeningResults,listeningAttempts,listeningAttemptsBySession} from './listening-view.js?v=yj-1213-exam-1';
 
-import {loadSynonymBook,isSynonymSession,categoryFromRoute,synonymWordsFor,synonymRound,isLegacySynonymSession,synonymCatalogue,synonymLearningContent} from './synonym-learning.js?v=yj-1213-exam-1';
+import {loadSynonymBook,isSynonymSession,categoryFromRoute,synonymWordsFor,synonymRound,isLegacySynonymSession,synonymCatalogue,synonymLearningContent} from './synonym-learning.js?v=yj-syn-1';
 
 const app=document.querySelector('#app'),dialog=document.querySelector('#dialog');
 const icons={back:'<path d="m14 5-7 7 7 7"/>',next:'<path d="m10 5 7 7-7 7"/>',close:'<path d="m6 6 12 12M18 6 6 18"/>',star:'<path d="m12 3 2.8 5.7 6.3.9-4.5 4.4 1.1 6.2L12 17.3l-5.7 2.9 1.1-6.2-4.5-4.4 6.3-.9Z"/>',note:'<path d="M14 4H5v16h14v-9M9 14l1-4 8-8 4 4-8 8Z"/>',sound:'<path d="M4 9v6h4l5 4V5L8 9ZM17 8c3 2 3 6 0 8m3-11c5 4 5 10 0 14"/>',pause:'<path d="M8 5v14M16 5v14"/>',more:'<circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/>',check:'<path d="m5 12 4 4L19 6"/>',light:'<path d="M8 16c0-2-3-3-3-7a7 7 0 0 1 14 0c0 4-3 5-3 7ZM9 20h6M10 23h4"/>'};

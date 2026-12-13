@@ -3,7 +3,7 @@
   "published_html_sha256": "2bfbef8408977655f75b8fa25cc3ae27f02a324cf95f4ffd3a98a6c2263bb83b",
   "save_fields": 4893,
   "published_files": 4535,
-  "total_bytes": 1046411705,
+  "total_bytes": 1046415262,
   "html_pages_checked": 17,
   "scripts_syntax_checked": 29,
   "dictionary": {
@@ -13630,8 +13630,8 @@
     },
     {
       "path": "word-context/index.html",
-      "bytes": 1295,
-      "sha256": "3f3b29dafcf4f02d5e65d73170c2fb0ca348e7c64bbbaaff6fdf40f9955b8be0"
+      "bytes": 1289,
+      "sha256": "03a648f5b4313f4a4db5d416afb95cd4a56a95a786d179a69a79a56fd0be51a9"
     },
     {
       "path": "word-context/reading/aids.js",
@@ -20195,8 +20195,8 @@
     },
     {
       "path": "word-context/src/app.js",
-      "bytes": 128669,
-      "sha256": "bff28007f2867569842c6397296fdaf0025bce395cd8940af9b51bbea3c22a03"
+      "bytes": 128663,
+      "sha256": "b0fc6d57aefa02e21f7917b275ed8806b2bd8456fc433ae45c50226cb98e43aa"
     },
     {
       "path": "word-context/src/appearance.css",
@@ -20400,8 +20400,8 @@
     },
     {
       "path": "word-context/src/synonym-learning.js",
-      "bytes": 18952,
-      "sha256": "793d2de557346a6e28a2ec7d0f74588c689f32250ecb7562197f8a6fde40db7c"
+      "bytes": 20911,
+      "sha256": "4c63e0f9e9a8d282b0b46d71e8dfebe1c2e4ab71f3957ae3312e11e2436d0b24"
     },
     {
       "path": "word-context/src/translations.js",
@@ -20450,8 +20450,8 @@
     },
     {
       "path": "word-context/synonyms/learning.css",
-      "bytes": 12528,
-      "sha256": "3805d60cc158da8a70ee4870f473d86543e69f486ed6c8a2f81d98b4b318e00a"
+      "bytes": 14138,
+      "sha256": "032b1eb139d7812b7be72ffc37e05cf086b04c8df73ce24afb2111cc75fa50e3"
     },
     {
       "path": "word-context/synonyms/study.json",
