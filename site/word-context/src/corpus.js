@@ -1,4 +1,4 @@
-import {normalizeLookupTerm, personalWordId, sentenceSpans, wordTokens} from './lookup.js';
+import {normalizeLookupTerm, personalWordId, sentenceSpans, wordTokens} from './lookup.js?v=yj-1213-exam-1';
 
 // Exact source slices only. Long sentences use an explicitly labelled fragment;
 // paragraph identity remains available for rotation, provenance and saved grades.
@@ -204,7 +204,10 @@ export function corpusWithBank(baseData,bank,lookup){
     const matches=[];
     for(const origin of entry.origins || []){
       if(!origin.context)continue;
-      const highlights=wordTokens(origin.context).filter(token=>token.form===entry.term).map(token=>({start:token.start,end:token.end}));
+      const selected=normalizeLookupTerm(origin.text);
+      const highlights=wordTokens(origin.context).filter(token=>token.form===entry.term ||
+        (token.form===selected && entry.forms.some(form=>normalizeLookupTerm(form)===selected)))
+        .map(token=>({start:token.start,end:token.end}));
       if(!highlights.length)continue;
       const articleId=`marked-${origin.paragraphId}`,id=`${articleId}-${entry.id}`;
       articles.set(articleId,{id:articleId,title:origin.sourceLabel||'阅读与写作标记',topics:[],source:{kind:'user-selection',label:origin.sourceLabel,route:origin.sourceRoute||''}});

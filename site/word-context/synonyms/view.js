@@ -1,4 +1,4 @@
-import {initializeAppearance, appearanceControl} from '../src/appearance.js';
+import {initializeAppearance, appearanceControl} from '../src/appearance.js?v=yj-1213-exam-1';
 
 const results = document.querySelector('#results');
 const search = document.querySelector('#search');

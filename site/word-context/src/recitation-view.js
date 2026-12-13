@@ -1,4 +1,4 @@
-import {recitationQueue,recitationStats} from './recitation.js';
+import {recitationQueue,recitationStats} from './recitation.js?v=yj-1213-exam-1';
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function recitationPage({data,state,collectionId,reveal,cardIndex,error,onAction}){
   const collection=data.collections.find(item=>item.id===collectionId)||data.collections[0],cards=collection?.cards||[],queue=recitationQueue(data,state,collection?.id),card=queue.length?queue[Math.min(cardIndex,queue.length-1)].card:null,stats=recitationStats(data,state);

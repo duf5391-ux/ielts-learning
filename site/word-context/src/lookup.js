@@ -39,6 +39,7 @@ export function sentenceSpans(text){
 
 function labelFor(article){
   const s=article.source||{};
+  if(s.kind==='jiufen-reading')return '九分阅读';
   if(s.book&&(s.section==='listening'||String(s.sourceQuality).includes('listening')))
     return `剑桥雅思 ${s.book} · Test ${s.test} · 听力 Part ${s.part||s.passage||3}`;
   return s.book?`剑桥雅思 ${s.book} · Test ${s.test} · Passage ${s.passage}`:'补充雅思阅读资料';
@@ -151,6 +152,22 @@ export function createLookup(baseData,lookupData,searchCorpusData=baseData){
         ...(hasContext?{context,sourceRoute}:{})}};
     });
   }
-  return {lookup,search,prepareBankImport,getParagraph:id=>paragraphs.get(id)||null,getArticle:id=>articles.get(id)||null,
+  const readingFrequency = lookupData?.readingFrequency;
+  function countForm(form) {
+    const key = normalizeLookupTerm(form);
+    if (readingFrequency) return Object.hasOwn(readingFrequency.counts,key) ? readingFrequency.counts[key] : 0;
+    return postings.get(key)?.length || 0;
+  }
+  function countFormArticles(form) {
+    const key = normalizeLookupTerm(form);
+    if (readingFrequency) {
+      const counts = readingFrequency.articleCounts;
+      if (!counts) return null;
+      return Object.hasOwn(counts,key) ? counts[key] : 0;
+    }
+    const hits = postings.get(key) || [];
+    return new Set(hits.map(hit => sentences[hit.sentenceIndex].articleId)).size;
+  }
+  return {lookup,search,prepareBankImport,countForm,countFormArticles,frequencyDocuments:readingFrequency?.documents,getParagraph:id=>paragraphs.get(id)||null,getArticle:id=>articles.get(id)||null,
     articles,paragraphs,corpusCounts:searchCorpusData.counts||{},indexedSentenceCount:sentences.length};
 }

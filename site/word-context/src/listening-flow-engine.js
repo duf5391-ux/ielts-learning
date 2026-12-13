@@ -1,8 +1,8 @@
-import {resolveAuthenticQuestion} from './listening.js';
-import {createNewWordFlow, transitionNewWordFlow} from './new-word-flow.js';
-import {NEW_WORD_CONFIG} from './listening-config.js';
-import {listeningPacing} from './listening-pacing.js';
-import {normalizeLookupTerm} from './lookup.js';
+import {resolveAuthenticQuestion} from './listening.js?v=yj-1213-exam-1';
+import {createNewWordFlow, transitionNewWordFlow} from './new-word-flow.js?v=yj-1213-exam-1';
+import {isHotlistKind, NEW_WORD_CONFIG} from './listening-config.js?v=yj-1213-exam-1';
+import {listeningPacing} from './listening-pacing.js?v=yj-1213-exam-1';
+import {normalizeLookupTerm} from './lookup.js?v=yj-1213-exam-1';
 
 const DAY = 86_400_000;
 
@@ -29,7 +29,14 @@ export function initializeListeningFlow(state, options, at, catalog) {
   const ids = s.queue.filter(id => s.plan.listeningQuestions?.[id]);
   if (!ids.length) return;
   s.legacyListeningIds = s.queue.filter(id => !ids.includes(id));
-  const quota = options.quota || listeningPacing(state, catalog, at).quota;
+  const source = options.listeningSource;
+  if (Array.isArray(source?.affixIds)) {
+    s.plan.listeningSource = 'listen-jiufen-affix';
+    s.plan.affixIds = [...source.affixIds];
+  } else if (['listen-jiufen-start','listen-authentic-start'].includes(source)) {
+    s.plan.listeningSource = source;
+  }
+  const quota = options.quota || listeningPacing(state, options.listeningCatalog || catalog, at).quota;
   s.newWordFlow = createNewWordFlow(ids, quota, at);
   s.spellingQueue = ids;
   s.phase = 'spelling';
@@ -52,16 +59,16 @@ export function appendExposure(state, wordId, at, source) {
     type: 'exposure', wordId, at, source});
 }
 
-export function spellingObservation(state, word, at) {
+export function spellingObservation(state, word, at, catalog = [word]) {
   const s = state.session;
-  if (s.plan.listeningKind === 'hotlist') return {
-    listeningKind: 'hotlist', independent: false, plays: s.audioPlays || 0,
+  if (isHotlistKind(s.plan.listeningKind)) return {
+    listeningKind: s.plan.listeningKind, independent: false, plays: s.audioPlays || 0,
     replayCount: Math.max(0, (s.audioPlays || 0) - 1),
   };
   if (s.mode !== 'dictation' || !s.flowVersion || s.plan.listeningKind !== 'review') return {};
   const exposure = state.history.filter(e => e.type === 'exposure' && e.wordId === word.id)
     .sort((a, b) => a.at - b.at).at(-1);
-  const pacing = listeningPacing(state, [word], at);
+  const pacing = listeningPacing(state, catalog, at);
   return {
     independent: !!s.audioHeard && !s.spellingHinted && s.spellingRound === 0,
     lastExposureAt: exposure?.at ?? null, plays: s.audioPlays || 0,
@@ -72,7 +79,8 @@ export function spellingObservation(state, word, at) {
 function recordEvents(state, events, at, helpers, word) {
   for (const item of events) {
     if (item.type === 'familiar' || item.type === 'undo-familiar') continue;
-    const entry = {...item, id: helpers.identify(state, item.type, at)};
+    const entry = {...item, id: helpers.identify(state, item.type, at),
+      sessionId: state.session.id, wordKey: normalizeLookupTerm(word.term)};
     if (entry.type === 'recall') {
       recordRecall(state, entry, word);
       continue;
@@ -94,10 +102,10 @@ function recordEvents(state, events, at, helpers, word) {
 
 function recordRecall(state, entry, word) {
   const s = state.session;
-  const result = {...entry, type: 'spelling', sessionId: s.id, mode: s.mode,
+  const result = {...entry, type: 'spelling', listeningKind: 'new', mode: s.mode,
     matched: entry.correct, independent: false, hinted: false, skipped: false, round: 0,
     questionId: s.plan.listeningQuestions[word.id], plays: s.audioPlays || 0,
-    eloModel: 'first-review-v1', wordKey: normalizeLookupTerm(word.term)};
+    eloModel: 'first-review-v1'};
   state.history.push(result);
   s.spellingAttempts.push(structuredClone(result));
   const p = state.progress[word.id];

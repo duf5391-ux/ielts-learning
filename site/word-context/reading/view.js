@@ -1,20 +1,61 @@
-import {groupByTopic, sentenceAround} from './model.js';
-import {lookupTerm, buildMarkSeed} from './lookup.js';
-import {wordTokens, normalizeLookupTerm} from '../src/lookup.js';
+import {refreshRanking, readingRanking} from '../src/jiufen.js?v=yj-1213-exam-1';
+import {mountExam} from './exam.js?v=yj-1213-exam-1';
+import {readingDirectory, groupByTopic, sentenceAround, jiufenArticle, findPassageBlock} from './model.js?v=yj-1213-exam-1';
+import {lookupTerm, buildMarkSeed} from './lookup.js?v=yj-1213-exam-1';
+import {wordTokens, normalizeLookupTerm} from '../src/lookup.js?v=yj-1213-exam-1';
 import {FONT_SIZES, storageKey, selectionSegments, restoreAids, annotationSlices,
-  translationURL, bingURL, parseTranslation} from './aids.js';
+  translationURL, bingURL, parseTranslation, lookupArticleTranslation} from './aids.js?v=yj-1213-exam-1';
 
-const mounted = new WeakSet();
-let catalogPromise, currentTopic, currentFrequency;
+const mounted = new WeakMap();
+let catalogPromise, currentOrigin;
 const translationCache = new Map();
+let positionListener;
+
+// Keep only a scroll offset for this tab, account and reading page. Going back
+// to the controls above the article should not discard the paragraph just read.
+function followPosition(root, route) {
+  positionListener?.abort();
+  const controller = positionListener = new AbortController();
+  const {signal} = controller;
+  const position = mounted.get(root);
+  const body = root.querySelector('.reading-text');
+  const list = root.querySelector('.reading-papers');
+  const key = 'reading:position:' + JSON.stringify([root.dataset.readingOwner || '',
+    ['reading','reading/exam'].includes(route) ? route + '/high-frequency' : route]);
+  try { position.y = Number(sessionStorage.getItem(key)) || 0; } catch {}
+  const save = () => {
+    try { sessionStorage.setItem(key, String(position.y)); } catch {}
+  };
+  const onPage = () => root.isConnected && location.hash.split('?')[0] === '#' + route;
+  const remember = () => { position.y = Math.max(0, list ? list.scrollTop : window.scrollY); };
+  list?.addEventListener('click', remember, {signal});
+  window.addEventListener('hashchange', () => {
+    if (onPage()) return;
+    save();
+    controller.abort();
+  }, {signal});
+  window.addEventListener('pagehide', save, {signal});
+  requestAnimationFrame(() => {
+    if (!onPage() || signal.aborted) return;
+    const focus = body?.querySelector('.reading-current-block');
+    if (focus) focus.scrollIntoView({block:'center'});
+    else (list || window).scrollTo(0, position.y);
+    remember();
+    (list || window).addEventListener('scroll', () => {
+      if (!onPage()) return;
+      if (body && (body.getBoundingClientRect().top > 0 || root.querySelector('.reading-bilingual'))) return;
+      remember();
+    }, {passive:true, signal});
+  });
+}
 
 async function readJSON(file, revalidate = false) {
-  const response = await fetch(new URL('../' + file, import.meta.url), {cache: revalidate ? 'no-cache' : 'default'});
+  const response = await fetch(new URL('../' + file + '?v=yj-1213-exam-1', import.meta.url), {cache: revalidate ? 'no-cache' : 'default'});
   if (!response.ok) throw new Error('阅读材料暂时加载失败，请刷新重试。');
   return response.json();
 }
 
-function loadReading(revalidate = false) {
+export function loadReading(revalidate = false) {
   if (revalidate || !catalogPromise) {
     const request = readJSON('reading/data/catalog.json', revalidate)
       .then(articles => ({articles, groups: groupByTopic(articles)}));
@@ -22,6 +63,10 @@ function loadReading(revalidate = false) {
     request.catch(() => { if (catalogPromise === request) catalogPromise = null; });
   }
   return catalogPromise;
+}
+
+export async function findJiufenArticle(id, title) {
+  return jiufenArticle((await loadReading()).articles, id, title);
 }
 
 function element(tag, className, text) {
@@ -43,12 +88,6 @@ function topicLink(topic, className = '') {
   return link;
 }
 
-function highFrequencyLink(part, text, className) {
-  const link = element('a', className, text);
-  link.href = '#reading/high-frequency' + (part === 1 ? '' : '/' + part);
-  return link;
-}
-
 function catalogPage(root, groups) {
   const navigation = element('nav', 'reading-topics');
   navigation.setAttribute('aria-label', '阅读话题');
@@ -58,8 +97,9 @@ function catalogPage(root, groups) {
     link.replaceChildren(element('span', '', topic), element('small', '', `${articles.length} 篇`));
     navigation.append(link);
   }
-  const hotlist = highFrequencyLink(1, '← DDDD 阅读热榜', 'reading-back');
-  root.replaceChildren(hotlist, element('h1', '', '阅读话题'), navigation);
+  const {source = 'high-frequency', part = history.state?.jiufenPart || 1} = history.state?.readingShelf || {};
+  const back = shelfLink(source, part, '← ' + shelves[source], 'reading-back');
+  root.replaceChildren(back, element('h1', '', '阅读话题'), navigation);
 }
 
 function articleList(articles) {
@@ -79,59 +119,142 @@ function topicPage(root, group) {
     element('p', 'reading-message', group.articles.length + ' 篇'), articleList(group.articles));
 }
 
-function highFrequencyPage(root, catalog, data, part) {
-  const nav = element('nav', 'reading-high-frequency-tabs');
-  nav.setAttribute('aria-label', '阅读热榜 Part');
-  data.parts.forEach((ids, index) => {
-    const link = highFrequencyLink(index + 1, 'Part ' + (index + 1), 'reading-part-link');
-    link.append(element('small', '', ids.length + ' 篇'));
+const shelves = {'high-frequency':'7 天热榜', jiufen:'九分', cambridge:'剑桥'};
+
+function shelfLink(source, part, text, className = '', exam = false) {
+  const link = element('a', className, text);
+  link.href = (exam ? '#reading/exam/' : '#reading/') + source + (part === 1 ? '' : '/' + part);
+  return link;
+}
+
+function readingMenu(source, part, exam) {
+  const shelf = element('aside', 'listen-shelf');
+  const modes = element('nav', 'reading-modes');
+  modes.setAttribute('aria-label', '阅读模式');
+  for (const testing of [false, true]) {
+    const link = shelfLink(source, part, testing ? '机考' : '纯读', '', testing);
+    if (testing === exam) link.setAttribute('aria-current', 'page');
+    modes.append(link);
+  }
+  const doors = element('nav', 'listen-doors');
+  doors.setAttribute('aria-label', '阅读题库');
+  for (const [key, label] of Object.entries(shelves)) {
+    const link = shelfLink(key, part, label, '', exam);
+    if (key === source) link.setAttribute('aria-current', 'page');
+    doors.append(link);
+  }
+  shelf.append(modes, doors);
+  if (!exam) {
+    const topics = element('a', 'reading-by-topic', '按话题浏览');
+    topics.href = '#reading/topics';
+    shelf.append(topics);
+  }
+  return shelf;
+}
+
+function paperRow(article, exam, rank) {
+  const item = element('li');
+  const weekly = Boolean(rank);
+  const entry = rank || article;
+  const available = article && entry.available !== false;
+  const row = element(available ? 'a' : 'div', weekly ? 'reading-rank-row' : 'reading-paper');
+  const path = available && encodeURIComponent(article.id);
+  if (available) row.href = (exam ? '#reading/exam/' : '#reading/') + path;
+  if (weekly) {
+    const delta = rank.rankDelta;
+    const change = element('span', 'rank-change' + (delta > 0 ? ' up' : delta < 0 ? ' down' : ''),
+      delta ? (delta > 0 ? '↑' : '↓') + Math.abs(delta) : '–');
+    change.setAttribute('aria-label', delta ? (delta > 0 ? '上升' : '下降') + Math.abs(delta) + '名' : '持平');
+    row.append(change, element('span', 'week-rank', String(rank.rank)));
+  } else if (article.group === 'cambridge') {
+    row.append(element('span', 'reading-book', article.sourceLabel.split(' · Passage')[0]));
+  }
+  const titles = element('span', 'paper-name');
+  const title = element('strong', '', entry.title || article?.title);
+  title.lang = 'en';
+  titles.append(title);
+  const zh = entry.titleZh || article?.titleZh;
+  if (zh && zh !== title.textContent) {
+    const subtitle = element('span', '', zh);
+    subtitle.lang = 'zh';
+    titles.append(subtitle);
+  }
+  if (!available) titles.append(element('small', 'reading-source', '原文暂不可用'));
+  row.append(titles);
+  if (weekly) {
+    const count = rank.sevenDayReportTotal;
+    row.append(element('span', 'paper-count', Number.isInteger(count) ? count + ' 次' : '—'));
+  }
+  item.append(row);
+  return item;
+}
+
+function directoryPage(root, articles, directory, bundled) {
+  const {source, part, exam} = directory;
+  const panel = element('section', 'listen-index');
+  panel.setAttribute('aria-label', shelves[source]);
+  const tools = element('div', 'listen-tools');
+  const nav = element('nav', 'part-tabs');
+  nav.setAttribute('aria-label', '阅读分区');
+  const group = source === 'jiufen' ? 'jijing' : 'cambridge';
+  const parts = bundled ? bundled.parts : [1, 2, 3].map(n =>
+    articles.filter(a => a.group === group && a.part === n));
+  parts.forEach((rows, index) => {
+    const link = shelfLink(source, index + 1, 'Part ' + (index + 1), 'reading-part-link', exam);
+    link.append(element('small', '', rows.length + ' 篇'));
     if (index === part - 1) link.setAttribute('aria-current', 'page');
     nav.append(link);
   });
-  const header = element('header', 'reading-rank-header');
-  const heading = element('div');
-  const observed = new Intl.DateTimeFormat('zh-CN', {
-    timeZone: 'Asia/Shanghai', year: 'numeric', month: 'long', day: 'numeric',
-  }).format(new Date(data.observedAt));
-  heading.append(element('h1', '', 'DDDD 阅读热榜'), element('p', 'reading-rank-date', '九分学长 · ' + observed + '更新'));
-  const topics = element('a', 'reading-all-topics', '阅读话题');
-  topics.href = '#reading/topics';
-  header.append(heading, topics);
-
-  const list = element('ol', 'reading-ranking');
-  list.setAttribute('aria-label', 'Part ' + part + ' 阅读排名');
-  const labels = element('div', 'reading-rank-labels');
-  labels.setAttribute('aria-hidden', 'true');
-  labels.append(element('span', '', '排名'), element('span', '', '阅读篇目'), element('span', '', '七天上报'));
-  for (const [index, id] of data.parts[part - 1].entries()) {
-    const article = catalog.get(id);
-    const entry = data.entries?.[id] || article;
-    if (!entry) throw new Error('阅读热榜暂时加载失败，请刷新重试。');
-    const available = Boolean(article) && entry.available !== false;
-    const row = element(available ? 'a' : 'div', 'reading-rank-row');
-    if (available) row.href = '#reading/' + encodeURIComponent(id);
-    const position = element('span', 'reading-rank-number', String(entry.rank ?? index + 1));
-    if (Number.isInteger(entry.rankDelta) && entry.rankDelta !== 0) {
-      const up = entry.rankDelta > 0;
-      const change = element('small', 'reading-rank-change', (up ? '↑' : '↓') + Math.abs(entry.rankDelta));
-      change.setAttribute('aria-label', (up ? '上升' : '下降') + Math.abs(entry.rankDelta) + '名');
-      position.append(change);
+  tools.append(nav);
+  const list = element('ol', 'reading-papers' + (bundled ? ' reading-ranking' : ''));
+  list.setAttribute('aria-label', shelves[source] + ' Part ' + part);
+  panel.append(tools, list);
+  root.classList.remove('content');
+  root.classList.add('listen-hub');
+  root.replaceChildren(readingMenu(source, part, exam), panel);
+  if (!bundled) {
+    const rows = parts[part - 1];
+    if (source === 'cambridge') {
+      rows.sort((a,b) => Number(b.id.split('-')[0].slice(1)) - Number(a.id.split('-')[0].slice(1)));
+    } else {
+      rows.sort((a,b) => a.title.localeCompare(b.title, 'en', {numeric:true}));
     }
-    const titles = element('span', 'reading-rank-titles');
-    const title = element('strong', '', entry.title || article?.title);
-    title.lang = 'en';
-    titles.append(title, element('span', '', entry.titleZh || article?.titleZh));
-    if (!available) titles.append(element('small', 'reading-rank-date', '原文暂不可用'));
-    const hasReports = Number.isInteger(entry.sevenDayReportTotal);
-    const reports = element('span', 'reading-report-count', hasReports ? String(entry.sevenDayReportTotal) : '—');
-    reports.setAttribute('aria-label', hasReports ? '七天上报 ' + entry.sevenDayReportTotal + ' 次' : '暂无上报数');
-    row.append(position, titles, reports);
-    const item = element('li');
-    item.append(row);
-    list.append(item);
+    currentOrigin = {...directory, ids:rows.map(a => a.id)};
+    for (const article of rows) list.append(paperRow(article, exam));
+    return;
   }
-  root.replaceChildren(header, nav, labels, list);
-  if (!list.children.length) root.append(element('p', 'reading-message', '本期这个 Part 暂无上榜篇目。'));
+  const catalog = new Map(articles.map(a => [a.id, a]));
+  const info = element('div', 'rank-info');
+  const stamp = element('span');
+  info.append(element('strong', '', 'DDDD 7 天热榜'), stamp, element('span', '', '七天上报'));
+  tools.append(info);
+  const draw = () => {
+    const data = readingRanking(bundled);
+    const time = new Date(data.observedAt).toLocaleString('zh-CN', {
+      timeZone:'Asia/Shanghai', month:'numeric', day:'numeric', hour:'2-digit', minute:'2-digit', hour12:false
+    });
+    stamp.textContent = (data.offline === false ? '更新于 ' : '上次同步 ') + time;
+    const ids = data.parts[part - 1];
+    currentOrigin = {...directory, ids};
+    const y = list.scrollTop;
+    const focus = list.contains(document.activeElement) ? document.activeElement.hash : null;
+    list.replaceChildren(...ids.map((id, i) => {
+      const article = catalog.get(id);
+      return paperRow(article, exam, data.entries?.[id] || {rank:i+1});
+    }));
+    list.scrollTop = y;
+    if (focus) Array.from(list.querySelectorAll('a')).find(a => a.hash === focus)?.focus({preventScroll:true});
+  };
+  draw();
+  mounted.get(root).draw = draw;
+  refreshReadingRanking(root);
+}
+
+export function refreshReadingRanking(root) {
+  const draw = mounted.get(root)?.draw;
+  if (draw && root.isConnected && !document.hidden) {
+    refreshRanking()?.then(() => { if (root.isConnected) draw(); });
+  }
 }
 
 function wrapTextNode(node) {
@@ -162,6 +285,15 @@ function selectedSentence(span) {
   return sentenceAround(text, start, start + span.textContent.length) || text.trim();
 }
 
+function frequencyNote(measurement) {
+  if (!measurement) return '';
+  const note = element('small', 'reading-source', '正在统计词频…');
+  note.dataset.wordFrequency = '';
+  measurement.then(label => { note.textContent = label; })
+    .catch(() => { note.textContent = '词频暂时无法加载'; });
+  return note;
+}
+
 function installWordPopup(root, article, deps) {
   let popup = null, listeners = null;
   const close = () => {
@@ -183,7 +315,8 @@ function installWordPopup(root, article, deps) {
     const add = element('button', 'button primary', '不会，加入语境待学');
     add.type = 'button';
     add.disabled = true;
-    panel.append(element('strong', 'reading-term', word.term), meaning,
+    const measurement = deps.getWordFrequency?.(word.term);
+    panel.append(element('strong', 'reading-term', word.term), frequencyNote(measurement), meaning,
       element('h3', '', '本页用法'), element('p', 'reading-context', sentence), add);
     root.append(panel);
     popup = panel;
@@ -223,10 +356,12 @@ function installWordPopup(root, article, deps) {
       word = await lookupTerm(span.textContent);
       if (popup !== panel || !root.isConnected) return;
       meaning.textContent = word.meaning || '本地词典释义待补。';
+      if (word.source === 'reading-study') meaning.after(element('small', 'reading-translation-label', '语境词典 · AI 参考释义'));
     } catch (error) {
       if (popup !== panel || !root.isConnected) return;
       meaning.textContent = error.message;
     }
+    await measurement?.catch(() => {});
     if (popup === panel && root.isConnected) {
       add.disabled = false;
       place();
@@ -295,6 +430,8 @@ function installAids(root, body, article, deps) {
   const selector = 'p,h3,h4,li,th,td';
   const paragraphs = [...body.querySelectorAll(selector)].filter(node => !node.querySelector(selector));
   const texts = paragraphs.map(node => node.textContent);
+  const focus = findPassageBlock(texts, deps.jiufenContext);
+  const position = mounted.get(root);
   const session = deps.getAccountSession();
   const owner = session.status === 'signed-in' ? session.user.owner : null;
   const key = storageKey(owner, article.id);
@@ -355,7 +492,11 @@ function installAids(root, body, article, deps) {
       list.append(row);
     }
   }
-  function closeDialog() { dialog?.remove(); dialog = null; }
+  function closeDialog() {
+    if (dialog?.classList.contains('reading-bilingual')) window.scrollTo(0, position.y);
+    dialog?.remove();
+    dialog = null;
+  }
   function openDialog(label) {
     closeDialog();
     window.getSelection()?.removeAllRanges();
@@ -366,6 +507,37 @@ function installAids(root, body, article, deps) {
     root.append(dialog);
     return dialog;
   }
+  const fullTranslation = aidButton('全文译文', async () => {
+    const panel = openDialog('全文译文');
+    panel.classList.add('reading-bilingual');
+    const header = element('header', 'reading-bilingual-header');
+    header.append(...panel.children);
+    panel.append(header);
+    const status = element('p', 'reading-translation-label', '正在加载译文…');
+    panel.append(status);
+    const blocks = paragraphs.filter(p => p.textContent.trim());
+    const rows = await Promise.all(blocks.map(p => lookupArticleTranslation(article.id, p.textContent)));
+    if (!panel.isConnected) return;
+    if (!rows.some(Boolean)) {
+      status.textContent = '本篇译文暂时无法加载。请重新打开全文译文，或在正文中选中需要翻译的文字。';
+      return;
+    }
+    status.textContent = rows.some(row => row?.kind === 'machine') ? '本篇含机器参考译文' : '中文参考译文';
+    const middle = position.y + innerHeight / 2 - window.scrollY;
+    const current = position.y ? blocks.find(p => p.getBoundingClientRect().bottom >= middle) : paragraphs[focus];
+    let target;
+    for (const [index, source] of blocks.entries()) {
+      const block = element('section', 'reading-parallel-paragraph');
+      const en = element('p', '', source.textContent);
+      en.lang = 'en';
+      wrapWords(en);
+      block.append(en, element('p', 'reading-translation-result', rows[index]?.zh || '本段译文待补，可在正文选中需要翻译的文字。'));
+      panel.append(block);
+      if (source === current) target = block;
+    }
+    if (target) panel.scrollTop = target.offsetTop - header.offsetHeight - 20;
+  });
+  fonts.after(fullTranslation);
   function addAnnotation(kind, choice, note = '') {
     if (!choice?.segments.length || !root.isConnected) return;
     const current = deps.getAccountSession();
@@ -379,17 +551,21 @@ function installAids(root, body, article, deps) {
   }
   toolbar.append(aidButton('翻译', async () => {
     if (!selected) return;
-    const text = selected.text;
+    const choice = selected;
+    const text = choice.text;
     toolbar.hidden = true;
     const panel = openDialog('翻译');
     panel.append(element('blockquote', 'reading-translation-source', text));
     const result = element('p', 'reading-translation-result', '正在翻译…');
     panel.append(result);
     try {
-      const translated = await translateSelection(text);
+      const hits = await Promise.all(choice.segments.map(segment => lookupArticleTranslation(article.id, segment.quote)));
+      const offline = hits.length > 0 && hits.every(Boolean);
+      const translated = offline ? hits.map(row => row.zh).join('\n') : await translateSelection(text);
       if (!panel.isConnected) return;
       result.textContent = translated;
-      panel.append(element('small', 'reading-translation-label', '机器翻译 · MyMemory'));
+      const label = offline ? (hits.some(row => row.kind === 'machine') ? '机器参考译文' : '参考译文') + ' · 本篇阅读' : '机器翻译 · MyMemory';
+      panel.append(element('small', 'reading-translation-label', label));
     } catch {
       if (!panel.isConnected) return;
       result.textContent = '翻译暂时无法加载，可使用必应翻译。';
@@ -399,7 +575,8 @@ function installAids(root, body, article, deps) {
       link.rel = 'noopener noreferrer';
       panel.append(link);
     }
-  }), aidButton('高亮', () => addAnnotation('highlight', selected)), aidButton('笔记', () => {
+  }));
+  toolbar.append(aidButton('高亮', () => addAnnotation('highlight', selected)), aidButton('笔记', () => {
     if (!selected?.segments.length) return;
     const choice = selected;
     toolbar.hidden = true;
@@ -443,6 +620,13 @@ function installAids(root, body, article, deps) {
     const first = points[0], last = points.at(-1);
     selected = {text, segments: selectionSegments(texts, {paragraph: first.paragraph, offset: first.start},
       {paragraph: last.paragraph, offset: last.end})};
+    toolbar.querySelector('[data-word-frequency]')?.remove();
+    if (deps.getWordFrequency && points.length === 1 && !/\s/u.test(text)) {
+      const words = paragraphs[first.paragraph].querySelectorAll('.reading-word');
+      if (Array.from(words).some(span => span.textContent === text && range.intersectsNode(span))) {
+        toolbar.prepend(frequencyNote(deps.getWordFrequency(text)));
+      }
+    }
     toolbar.hidden = false;
     const rect = range.getBoundingClientRect();
     toolbar.style.left = Math.max(12, Math.min(rect.left, innerWidth - toolbar.offsetWidth - 12)) + 'px';
@@ -456,71 +640,36 @@ function installAids(root, body, article, deps) {
     if (!body.contains(event.target) && !toolbar.contains(event.target)) toolbar.hidden = true;
   });
   root.addEventListener('keydown', event => {
-    if (event.key === 'Escape') { toolbar.hidden = true; closeDialog(); }
+    if (event.key === 'Escape' && !root.querySelector('.reading-popup')) {
+      toolbar.hidden = true;
+      closeDialog();
+    }
   });
   applyFont();
   paintAnnotations(body, paragraphs, state.annotations);
+  if (focus >= 0) paragraphs[focus].classList.add('reading-current-block');
   renderNotes();
 }
 
-function questionOptions(options) {
-  const list = element('ul', 'reading-options');
-  for (const option of options) {
-    const item = element('li');
-    if (option.label) item.append(element('b', '', option.label), ' ');
-    if (option.text) item.append(option.text);
-    list.append(item);
-  }
-  return list;
+function articleBack(article, exam) {
+  const stored = history.state?.readingArticleOrigin;
+  const source = stored?.id === article.id ? stored :
+    currentOrigin?.ids.includes(article.id) ? currentOrigin : null;
+  const origin = source && Boolean(source.exam) === exam ? source : null;
+  const shelf = Object.hasOwn(shelves, origin?.source) ? origin.source :
+    article.group === 'cambridge' ? 'cambridge' : 'jiufen';
+  const part = origin?.part || article.part;
+  const topic = !exam && !origin?.part && article.topics.includes(origin?.topic) ? origin.topic : null;
+  const entry = {id:article.id, source:shelf, part:topic ? null : part, topic, exam};
+  history.replaceState({...history.state, readingArticleOrigin:entry}, '');
+  currentOrigin = null;
+  if (!topic) return shelfLink(shelf, part, '← ' + shelves[shelf], 'reading-back', exam);
+  const back = topicLink(topic, 'reading-back');
+  back.textContent = '← ' + topic;
+  return back;
 }
 
-function questionPanel(groups) {
-  const panel = element('details', 'reading-questions');
-  const count = groups.reduce((total, group) => total + group.questions.length, 0);
-  const summary = element('summary', '', '阅读原题');
-  summary.append(element('small', '', count + ' 题'));
-  panel.append(summary);
-  for (const group of groups) {
-    const section = element('section', 'reading-question-group');
-    if (group.range) section.append(element('h3', '', group.range));
-    for (const html of [group.descriptionHtml, group.contentHtml]) {
-      if (!html) continue;
-      const material = element('div', 'reading-question-material');
-      // The public content builder sanitizes markup and resolves artwork at build time.
-      material.innerHTML = html;
-      section.append(material);
-    }
-    if (group.image) {
-      const image = element('img');
-      image.src = new URL('../' + group.image, import.meta.url).href;
-      image.alt = '本组原题配图';
-      image.loading = 'lazy';
-      section.append(image);
-    }
-    if (group.options?.length) section.append(questionOptions(group.options));
-    for (const question of group.questions) {
-      if (!question.text && !question.options?.length && !question.analysis?.length) continue;
-      const item = element('div', 'reading-question');
-      if (question.text || question.options?.length) {
-        const stem = element('p');
-        stem.append(element('b', '', question.number + '.'), ' ', question.text || '');
-        item.append(stem);
-      }
-      if (question.options?.length) item.append(questionOptions(question.options));
-      if (question.analysis?.length) {
-        const explanation = element('details', 'reading-explanation');
-        explanation.append(element('summary', '', '第 ' + question.number + ' 题解析'));
-        for (const paragraph of question.analysis) explanation.append(element('p', '', paragraph));
-        item.append(explanation);
-      }
-      section.append(item);
-    }
-    panel.append(section);
-  }
-  return panel;
-}
-
-function articlePage(root, article, deps) {
+function articlePage(root, article, deps, back) {
   const page = element('article', 'reading-article');
   page.dataset.articleId = article.id;
   const heading = element('header', 'reading-heading');
@@ -543,18 +692,6 @@ function articlePage(root, article, deps) {
   heading.append(element('p', 'reading-subtitle', article.titleZh),
     element('small', 'reading-source', article.sourceLabel), topics);
   page.append(heading, body);
-  if (article.questionGroups?.length) page.append(questionPanel(article.questionGroups));
-  const stored = history.state?.readingArticleOrigin;
-  const prior = stored?.id === article.id ? stored : null;
-  const topic = [prior?.topic, currentTopic].find(t => article.topics.includes(t)) || article.topics[0];
-  const frequencyPart = prior ? prior.part : currentFrequency?.ids.includes(article.id) ? currentFrequency.part : null;
-  if (!prior && (frequencyPart || currentTopic)) {
-    history.replaceState({...history.state, readingArticleOrigin:{id:article.id,part:frequencyPart,topic}}, '');
-  }
-  const back = frequencyPart || !topic
-    ? highFrequencyLink(frequencyPart || 1, '← 阅读七天热榜', 'reading-back')
-    : topicLink(topic, 'reading-back');
-  if (!frequencyPart && topic) back.textContent = '← ' + topic;
   root.replaceChildren(back, page);
   installAids(root, body, article, deps);
   installWordPopup(root, article, deps);
@@ -562,22 +699,23 @@ function articlePage(root, article, deps) {
 
 export async function renderReading(root, route, deps) {
   if (mounted.has(root)) return;
-  mounted.add(root);
+  mounted.set(root, {y:0});
+  let back;
   try {
-    const frequencyRoute = /^reading\/high-frequency(?:\/([123]))?$/.exec(route);
-    if (route === 'reading' || frequencyRoute) {
-      const [{articles}, data] = await Promise.all([loadReading(true), readJSON('reading/data/jiufen-high-frequency.json', true)]);
+    const directory = readingDirectory(route);
+    if (directory) {
+      const weekly = directory.source === 'high-frequency';
+      const [{articles}, data] = await Promise.all([
+        loadReading(weekly), weekly ? readJSON('reading/data/jiufen-high-frequency.json', true) : null
+      ]);
       if (!root.isConnected) return;
-      const part = Number(frequencyRoute?.[1] || 1);
-      highFrequencyPage(root, new Map(articles.map(article => [article.id, article])), data, part);
-      currentTopic = null;
-      currentFrequency = {part, ids: data.parts[part - 1]};
+      directoryPage(root, articles, directory, data);
       return;
     }
     const {articles, groups} = await loadReading();
     if (!root.isConnected) return;
     if (route === 'reading/topics') {
-      currentTopic = currentFrequency = null;
+      currentOrigin = null;
       catalogPage(root, groups);
       return;
     }
@@ -585,20 +723,39 @@ export async function renderReading(root, route, deps) {
       const topic = decodeURIComponent(route.slice('reading/topic/'.length));
       const group = groups.find(group => group.topic === topic);
       if (!group) throw new Error('这个话题暂未收录，请返回阅读话题选择。');
-      currentTopic = topic;
-      currentFrequency = null;
+      currentOrigin = {topic, ids: group.articles.map(a => a.id)};
       topicPage(root, group);
       return;
     }
-    const id = decodeURIComponent(route.slice('reading/'.length));
-    if (!articles.some(article => article.id === id)) throw new Error('这篇阅读材料暂未收录，请返回阅读话题选择。');
-    const article = await readJSON('reading/data/articles/' + encodeURIComponent(id) + '.json', true);
-    if (!root.isConnected) return;
-    articlePage(root, article, deps);
+    const exam = route.startsWith('reading/exam/');
+    const id = decodeURIComponent(route.slice(exam ? 'reading/exam/'.length : 'reading/'.length));
+    const entry = articles.find(article => article.id === id);
+    if (!entry) throw new Error('这篇阅读材料暂未收录。');
+    back = articleBack(entry, exam);
+    const file = encodeURIComponent(id) + '.json';
+    if (exam) {
+      const [paper, passage] = await Promise.all([
+        readJSON('reading/data/exams/' + file, true),
+        entry.group === 'cambridge' ? readJSON('reading/data/articles/' + file) : null
+      ]);
+      if (!root.isConnected) return;
+      if ((paper.channel === 'reading' ? 'jf-' + paper.id : paper.id) !== entry.id) throw new Error('题目与文章编号不符。');
+      mountExam(root, {...entry, html:passage?.html}, paper, back, deps);
+    } else {
+      const article = await readJSON('reading/data/articles/' + file, true);
+      if (root.isConnected) articlePage(root, article, deps, back);
+    }
   } catch (error) {
-    if (root.isConnected) root.replaceChildren(catalogBack(), element('p', 'reading-message', error.message));
+    mounted.delete(root);
+    if (root.isConnected) root.replaceChildren(back || catalogBack(), element('p', 'reading-message', error.message));
   } finally {
-    if (root.isConnected && deps.fromLearning) {
+    if (root.isConnected && mounted.has(root) && !root.classList.contains('reading-exam')) followPosition(root, route);
+    if (root.isConnected && deps.backToJiufen) {
+      const back = element('button', 'reading-jiufen-back', '← 返回九分原题');
+      back.addEventListener('click', deps.backToJiufen);
+      root.prepend(back);
+    }
+    if (root.isConnected && deps.fromLearning && !root.classList.contains('reading-exam')) {
       const back = element('a', 'reading-learn-back', '← 返回学习卡');
       back.href = '#learn';
       root.prepend(back);

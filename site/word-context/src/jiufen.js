@@ -1,7 +1,7 @@
-import {selectAuthenticQuestion} from './listening.js';
-import {validateMiniQuestion} from './listening-mini-question.js';
-import {NEW_WORD_CONFIG} from './listening-config.js';
-import {availableListeningWord} from './listening-word-status.js';
+import {selectAuthenticQuestion} from './listening.js?v=yj-1213-exam-1';
+import {maskSpellings,validateMiniQuestion} from './listening-mini-question.js?v=yj-1213-exam-1';
+import {isHotlistKind, NEW_WORD_CONFIG} from './listening-config.js?v=yj-1213-exam-1';
+import {availableListeningWord} from './listening-word-status.js?v=yj-1213-exam-1';
 const norm=s=>String(s).trim().toLowerCase();
 let affixes=null;
 let hotlist=null;
@@ -14,14 +14,29 @@ export function jiufenSpellingNote(word){
  const rows=affixes?.annotations[word?.id]||[];
  return rows.length?`<aside class="info-block"><strong>先记拼写</strong>${rows.map(r=>`<p><b lang="en">${esc(r.base)} → ${esc(r.word)}</b> · ${esc(r.label)}<br>${esc(r.rule)}</p>`).join('')}</aside>`:'';
 }
-export function jiufenAffixTable(catalog){
- if(!affixes)return '';
- const playable=new Set(catalog.filter(w=>w.jiufen&&w.authenticQuestions?.length).map(w=>w.id));
- return `<details class="listen-list" id="jiufen-affixes"><summary>词根词缀与拼写规律 <span class="listen-detail-count">${affixes.groups.length} 组 · ${affixes.annotatedHeadwords} 个词</span></summary><p class="subtle">按覆盖词数排序。选一组，先看拼写，再听写练习。</p><p class="subtle">${esc(affixes.countScope)}</p><div class="listen-table-wrap"><table><thead><tr><th>词缀／拼写组</th><th>覆盖词数</th><th>原声文本次数</th><th>拼写方法与答案词</th><th>练习</th></tr></thead><tbody>${affixes.groups.map(g=>{
- const ids=g.examples.flatMap(e=>e.wordIds).filter(id=>playable.has(id));
- return `<tr><td><b>${esc(g.label)}</b><br>${esc(g.meaning)}</td><td>${g.wordCount}</td><td>${g.transcriptCount}</td><td>${esc(g.rule)}<br><span lang="en">${g.examples.map(e=>`${esc(e.base)} → ${esc(e.word)}`).join('； ')}</span></td><td><button class="button" data-action="listen-jiufen-affix" data-words="${esc(JSON.stringify(ids))}" ${ids.length?'':'disabled'}>练本组</button></td></tr>`;
- }).join('')}</tbody></table></div><p class="subtle"><a href="https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms" target="_blank" rel="noopener noreferrer">拼写规则来源：Cambridge Grammar</a></p></details>`;
+export function jiufenSpellingTip(catalog, state = {progress:{}}, protectedTerms = new Set()){
+ if(!affixes?.groups.length)return '';
+ const visible=text=>esc(maskSpellings(text,protectedTerms,'复习后显示拼写'));
+ const hint=g=>g.label==='-tion / -ation'?'表示动作或过程的名词，常以 -tion 或 -ation 结尾。':g.label+' · '+(g.meaning||g.rule);
+ const options=affixes.groups.map((g,i)=>`<option value="${i}" data-hint="${visible(hint(g))}">${esc(g.label)}</option>`).join('');
+ const topics=affixes.groups.map((g,i)=>{
+  const ids=g.examples.flatMap(e=>e.wordIds);
+  const available=jiufenBatch(state,catalog,ids).length;
+  const examples=visible(g.examples.map(e=>`${e.base} → ${e.word}`).join('； '));
+  return `<div data-spelling-rule ${i?'hidden':''}>
+   <p>${visible(g.rule)}</p><p lang="en">${examples}</p>
+   <button class="button" data-action="listen-jiufen-affix" data-words="${esc(JSON.stringify(ids))}" ${available?'':'disabled'}>${available?'练本组':'暂无可练词'}</button>
+  </div>`;
+ }).join('');
+ return `<details class="spelling-tip" id="jiufen-affixes">
+  <summary><strong>拼写提示</strong> <span>${visible(hint(affixes.groups[0]))}</span></summary>
+  <div class="tip-body"><select aria-label="选择拼写规律" data-spelling-choice>${options}</select>
+   ${topics}
+   <a href="https://dictionary.cambridge.org/grammar/british-grammar/spelling-and-verb-forms" target="_blank" rel="noopener noreferrer">Cambridge Grammar</a>
+  </div>
+ </details>`;
 }
+
 export function withJiufenListening(catalog,data){
  const fail=()=>{throw Error('九分答案词语境加载校验失败，请刷新重试。');};
  if(data?.schemaVersion!=='jiufen-context-1'||!Array.isArray(data.words)||!Array.isArray(data.questions)||data.legacyQuestions!==undefined&&!Array.isArray(data.legacyQuestions))fail();
@@ -43,7 +58,11 @@ export function withJiufenListening(catalog,data){
  for(const w of map.values())if(w.authenticQuestions.length)w.authentic=w.authenticQuestions[0];
  return [...catalog,...map.values()];
 }
-export function jiufenBatch(state,catalog){
+export function jiufenBatch(state,catalog,affixIds){
+ if (affixIds) {
+  const selected = new Set(affixIds);
+  catalog = catalog.filter(w=>!w.jiufen || selected.has(w.id));
+ }
  const mastered=new Set(catalog.filter(w=>state.progress[w.id]?.status==='familiar').map(w=>norm(w.term)));
  const now=Date.now(),seen=new Set();
  return catalog.filter(word => word.jiufen && !word.jiufenHot &&
@@ -80,6 +99,19 @@ function validRecallAnswers(row) {
   previousEnd = span.answerEnd;
  }
  return true;
+}
+function validPracticeAudio(row) {
+ if ([row.practiceAudio, row.practiceText, row.practiceSource, row.practiceSentence, row.practiceMeaning].every(value => value === undefined)) return true;
+ const audio = row.practiceAudio, source = row.practiceSource;
+ const feedback = [row.practiceSentence, row.practiceMeaning];
+ return typeof row.practiceText === 'string' &&
+   (feedback.every(value => value === undefined) || feedback.every(value => typeof value === 'string' && value.trim())) &&
+   (row.practiceText.match(/\[blank\]/gi) || []).length === recallAnswerSpans(row).length &&
+   source?.kind === 'jiufen-spelling-sentence' && source.number === Number(row.number) &&
+   typeof source.questionId === 'string' && /^\d{10,22}$/.test(source.questionId) &&
+   typeof source.unitId === 'string' && /^\d{10,22}$/.test(source.unitId) &&
+   audio?.file === `data/listening-jiufen/special/${source.questionId}.mp3` &&
+   /^[a-f0-9]{64}$/.test(audio.sha256) && Number.isFinite(audio.duration) && audio.duration > 0;
 }
 export function withJiufenHotlist(catalog,data){
  const fail=()=>{throw Error('九分七天热榜加载校验失败，请刷新重试。');};
@@ -121,16 +153,52 @@ export function withJiufenHotlist(catalog,data){
   if(!Array.isArray(data.recallWords))fail();const seen=new Set();
   for(const r of data.recallWords){
    const key=`${r.unitId}:${Number(r.number)}`;
-   if(!groups.has(r.unitId)||!Number.isInteger(Number(r.number))||Number(r.number)<1||Number(r.number)>40||seen.has(key)||!validRecallAnswers(r)||r.translation!==undefined&&typeof r.translation!=='string')fail();
+   if(!groups.has(r.unitId)||!Number.isInteger(Number(r.number))||Number(r.number)<1||Number(r.number)>40||seen.has(key)||!validRecallAnswers(r)||!validPracticeAudio(r)||r.translation!==undefined&&typeof r.translation!=='string')fail();
    seen.add(key);
   }
  }
  hotlist=structuredClone(data);
+ restoreRanking();
  return [...catalog.map(w=>added.get(w.id)||w),...[...added.values()].filter(w=>!map.has(w.id))];
+}
+function pinHotlistQuestion(word, question) {
+ return {...word, authentic: question, authenticQuestions: [question], listeningQuestionId: question.questionId};
 }
 export function hotlistBatch(catalog,unitId){
  const rows=catalog.flatMap(w=>(w.authenticQuestions||[]).filter(q=>q.promptType==='original-question'&&q.questionBinding?.unitId===unitId).map(q=>({w,q}))).sort((a,b)=>a.q.questionBinding.questionNumber-b.q.questionBinding.questionNumber);
- return rows.map(({w,q})=>({...w,authentic:q,authenticQuestions:[q],listeningQuestionId:q.questionId}));
+ return rows.map(({w,q})=>pinHotlistQuestion(w, q));
+}
+export function hotlistReview(state, catalog, now = Date.now()) {
+ const latest = new Map(), byUnit = new Map();
+ let nextDueAt = null;
+ for (const attempt of state?.history || []) {
+  if (attempt.type !== 'spelling' || attempt.mode !== 'dictation' || attempt.undone ||
+      !Number.isFinite(attempt.at) || typeof attempt.correct !== 'boolean' ||
+      typeof attempt.questionId !== 'string' || !attempt.questionId.startsWith('jfh-') ||
+      (attempt.listeningKind && !isHotlistKind(attempt.listeningKind))) continue;
+  const key = `${attempt.wordId}:${attempt.questionId}`;
+  const previous = latest.get(key);
+  if (!previous || previous.at <= attempt.at) latest.set(key, attempt);
+ }
+ if (latest.size) for (const word of catalog) {
+  for (const q of word.authenticQuestions || []) {
+   if (q.promptType !== 'original-question') continue;
+   const attempt = latest.get(`${word.id}:${q.questionId}`);
+   if (!attempt || attempt.correct) continue;
+   const dueAt = attempt.at + NEW_WORD_CONFIG.reviewDelayDays * 86400000;
+   if (dueAt > now) {
+    nextDueAt = Math.min(nextDueAt ?? Infinity, dueAt);
+    continue;
+   }
+   const unitId = q.questionBinding.unitId;
+   if (!byUnit.has(unitId)) byUnit.set(unitId, []);
+   byUnit.get(unitId).push(pinHotlistQuestion(word, q));
+  }
+ }
+ for (const items of byUnit.values()) {
+  items.sort((a, b) => a.authentic.questionBinding.questionNumber - b.authentic.questionBinding.questionNumber);
+ }
+ return {byUnit, nextDueAt};
 }
 function recallAnswerRow(row) {
  const spans = recallAnswerSpans(row);
@@ -145,30 +213,165 @@ function recallAnswerRow(row) {
    <p lang="en">${parts.join('')}${esc(row.text.slice(end))}</p>
    ${row.translation ? `<p>${esc(row.translation)}</p>` : ''}</section>`;
 }
-export function hotlistEntry(catalog){
+function practiceAudioRows(rows) {
+ const matched = rows.filter(row => row.practiceAudio);
+ if (!matched.length) return '';
+ return `<div><details class="listen-recalled-answers"><summary>九分专项单句录音 · ${matched.length} 题</summary>
+  ${matched.map(row => {
+   const audio = row.practiceAudio;
+   const answers = recallAnswerSpans(row).map(span => esc(span.answer)).join(' · ');
+   return `<section class="listen-source-text"><strong>Q${esc(row.number)}</strong>
+    <p lang="en">${esc(row.practiceText.replace(/\[blank\]/gi, '________'))}</p>
+    <audio controls preload="none" style="max-width:100%" aria-label="Q${esc(row.number)} 九分专项单句录音"
+      src="./${esc(audio.file)}?v=${audio.sha256.slice(0,16)}"></audio>
+    <details><summary>核对答案</summary><p lang="en">${answers}</p>
+     ${row.practiceMeaning ? `<p>${esc(row.practiceMeaning)}</p><p lang="en">${esc(row.practiceSentence)}</p>` : ''}</details></section>`;
+  }).join('')}</details></div>`;
+}
+export const listeningKinds={single:'单选',multiple:'多选',matching:'配对',map:'地图'};
+const rankingURL='https://www.9fnnn.com/api/practice/v1/high-frequency/albums?includeEntryModes=memory_link,spelling_recall';
+const charts={
+ listening:{albumId:'2062072431402598401',parts:4},
+ reading:{albumId:'2062072260316938241',parts:3}
+};
+const rankingKey=channel=>'word-context:dddd-'+channel+'-ranking';
+let checking,checkedAt=0,materials=[];
+export function rankingStatus(){
+ return {time:hotlist?.observedAt,offline:!!charts.listening.offline};
+}
+export function isWeeklySource(sourceId){
+ return hotlist?.groups.some(g=>'jiufen-'+g.unitId===sourceId);
+}
+
+// Validate the two albums independently so one incomplete chart cannot displace the other.
+function checkGroups(groups,parts){
+ const count=parts*20;
+ if(groups.length!==count||new Set(groups.map(g=>g.unitId)).size!==count||
+  !groups.every((g,i)=>typeof g.unitId==='string'&&/^\d{10,22}$/.test(g.unitId)&&g.rank===i%20+1&&g.part===Math.floor(i/20)+1&&
+   typeof g.title==='string'&&g.title.trim()&&typeof g.titleZh==='string'&&Number.isSafeInteger(g.sevenDayReportTotal)&&g.sevenDayReportTotal>=0&&
+   (g.rankDelta===null||Number.isSafeInteger(g.rankDelta))))throw Error('榜单条目异常');
+}
+function albumRanking(data,channel){
+ const {albumId,parts}=charts[channel];
+ const album=data?.data?.list?.find(a=>a.channel===channel&&a.albumId===albumId);
+ if(String(data?.code)!=='200'||album?.slots?.length!==parts)throw Error('榜单格式异常');
+ const groups=Array.from({length:parts},(_,i)=>i+1).flatMap(part=>{
+  const slot=album.slots.find(s=>s.key==='part:Part '+part);
+  if(slot?.list?.length!==20)throw Error('榜单不完整');
+  return slot.list.map((row,i)=>{
+   const {id,title,titleZh,sevenDayReportTotal,rankDelta}=row;
+   if(row.partNo!=='Part '+part||row.rank!==i+1)throw Error('榜单条目异常');
+   return {unitId:id,part,rank:i+1,title,titleZh,sevenDayReportTotal,
+    rankDelta:Number.isSafeInteger(rankDelta)?rankDelta:null,recall:row.entryMode==='memory_link'};
+  });
+ });
+ checkGroups(groups,parts);
+ return groups;
+}
+function applyRanking({observedAt,groups}){
+ const byId=new Map(materials.map(g=>[g.unitId,g]));
+ const current=groups.map(g=>{
+  const old=byId.get(g.unitId);
+  return {...old,...g,status:old?.status||(g.recall?'机经回忆':'新上榜')};
+ });
+ const active=new Set(current.map(g=>g.unitId));
+ hotlist={...hotlist,observedAt,groups:current,archiveGroups:materials.filter(g=>!active.has(g.unitId))};
+}
+function newerRanking(channel,baseline){
+ const chart=charts[channel];
+ if(!chart.last){
+  try{
+   const last=JSON.parse(localStorage.getItem(rankingKey(channel)));
+   if(!last||!Number.isFinite(Date.parse(last.observedAt)))return;
+   checkGroups(last.groups,chart.parts);
+   chart.last=last;
+  }catch{return;}
+ }
+ if(Date.parse(chart.last.observedAt)>Date.parse(baseline))return chart.last;
+}
+function restoreRanking(){
+ materials=[...hotlist.groups,...(hotlist.archiveGroups||[])];
+ const last=newerRanking('listening',hotlist.observedAt);
+ if(last)applyRanking(last);
+}
+export function readingRanking(bundled){
+ const last=newerRanking('reading',bundled.observedAt);
+ if(!last)return bundled;
+ const parts=[[],[],[]],entries={};
+ for(const g of last.groups){
+  const id='jf-'+g.unitId;
+  parts[g.part-1].push(id);
+  entries[id]=g;
+ }
+ return {parts,entries,observedAt:last.observedAt,offline:charts.reading.offline!==false};
+}
+export function refreshRanking(){
+ if(checking)return checking;
+ if(Date.now()-checkedAt<60000)return;
+ checkedAt=Date.now();
+ checking=fetch(rankingURL,{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(10000)})
+  .then(response=>response.ok?response.json():null).catch(()=>null)
+  .then(data=>{
+   const observedAt=new Date().toISOString();
+   for(const [channel,chart] of Object.entries(charts)){
+    let groups;
+    try{groups=albumRanking(data,channel);}catch{chart.offline=true;continue;}
+    chart.last={observedAt,groups};
+    chart.offline=false;
+    if(channel==='listening'&&hotlist)applyRanking(chart.last);
+    try{localStorage.setItem(rankingKey(channel),JSON.stringify(chart.last));}catch{/* Storage may be disabled. */}
+   }
+  }).finally(()=>{checking=null;});
+ return checking;
+}
+
+export function weeklyPart(part){
+ return (hotlist?.groups||[]).filter(g=>g.part===part).sort((a,b)=>a.rank-b.rank);
+}
+function recallRows(unitId){
+ return (hotlist?.recallWords||[]).filter(row=>row.unitId===unitId).sort((a,b)=>a.number-b.number);
+}
+export function weeklyPaper(unitId){
+ const group=hotlist?.groups.find(g=>g.unitId===unitId)||materials.find(g=>g.unitId===unitId);
+ if(!group)throw Error('找不到这篇听力');
+ return {...group,recall:recallRows(unitId)};
+}
+function recallResources(unitId){
+    const recall=recallRows(unitId);
+    const answerCount = recall.reduce((total, row) => total + 1 + (row.additionalAnswers?.length || 0), 0);
+    const sentencePractice = practiceAudioRows(recall);
+    return recall.length ? `<span class="listen-availability">机经回忆 · ${sentencePractice ? '原卷音频待补' : '原声待补'}</span>${sentencePractice}<details class="listen-recalled-answers">
+     <summary>查看答案词 · ${answerCount} 项</summary>${recall.map(recallAnswerRow).join('')}</details>` : '';
+}
+export function hotlistEntry(catalog, state, now = Date.now()){
  if(!hotlist)return '';
- const table = (groups, ranked) => `<div class="listen-table-wrap"><table>
+ const {byUnit, nextDueAt} = hotlistReview(state, catalog, now);
+ const reviewRows = [...hotlist.groups, ...(hotlist.archiveGroups || [])].filter(g => byUnit.has(g.unitId));
+ const review = reviewRows.length ? reviewRows.map(g => `<section class="listen-review">
+   <div><h3>${esc(g.titleZh || g.title)}</h3><p lang="en">${esc(g.title)}</p></div>
+   <button class="button" data-action="listen-hotlist-review" data-unit="${esc(g.unitId)}">复习错题 · ${byUnit.get(g.unitId).length} 题</button></section>`).join('')
+   : `<p class="subtle">${nextDueAt === null ? '暂无到期错题' : '下次复习 · ' + esc(new Date(nextDueAt).toLocaleString('zh-CN', {month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit'}))}</p>`;
+ const table = (groups, ranked) => `<div class="listen-table-wrap listen-chart"><table>
    <thead><tr><th>${ranked ? '排名' : 'Part'}</th><th>题目</th><th>练习</th></tr></thead>
    <tbody>${groups.map(group => {
     const count = hotlistBatch(catalog, group.unitId).length;
-    const recall = (hotlist.recallWords || []).filter(row => row.unitId === group.unitId)
-     .sort((a, b) => Number(a.number) - Number(b.number));
     const practice = count ? `<button class="button" data-action="listen-hotlist-start" data-unit="${esc(group.unitId)}">开始填空 · ${count} 题</button>` : '';
-    const answerCount = recall.reduce((total, row) => total + 1 + (row.additionalAnswers?.length || 0), 0);
-    const answers = recall.length ? `<span>机经回忆 · 原声待补</span><details>
-     <summary>查看答案词 · ${answerCount} 项</summary>${recall.map(recallAnswerRow).join('')}</details>` : '';
-    return `<tr><td>${ranked ? group.rank : `Part ${group.part}`}</td><td><strong>${esc(group.titleZh)}</strong><br>
-     <span lang="en">${esc(group.title)}</span></td><td>${practice || answers || `<span>${esc(group.status)}</span>`}</td></tr>`;
+    const answers=recallResources(group.unitId);
+    return `<tr><td>${ranked ? group.rank : `Part ${group.part}`}</td>
+     <td class="listen-chart-title"><strong lang="en">${esc(group.title)}</strong>
+       ${group.titleZh && group.titleZh !== group.title ? `<span>${esc(group.titleZh)}</span>` : ''}</td>
+     <td class="listen-chart-action">${practice || answers || `<span class="listen-availability">${esc(group.status)}</span>`}</td></tr>`;
    }).join('')}</tbody></table></div>`;
  const observedDate = new Date(hotlist.observedAt).toLocaleDateString('zh-CN', {
   year: 'numeric', month: 'long', day: 'numeric', timeZone: 'Asia/Shanghai',
  });
  const ranks = [1, 2, 3, 4].map(part => {
-  const groups = hotlist.groups.filter(group => group.part === part).sort((a, b) => a.rank - b.rank);
+  const groups = weeklyPart(part);
   return `<details ${part === 1 ? 'open' : ''}><summary>Part ${part} · ${groups.length} 篇</summary>${table(groups, true)}</details>`;
  }).join('');
  const archive = hotlist.archiveGroups || [];
- return `<section class="listen-list" id="jiufen-hotlist"><span class="listen-source-tag">九分 DDDD</span>
-   <h2>听力七天热榜</h2><p class="subtle">${esc(observedDate)}采集 · 各 Part 公开前 20 篇</p>${ranks}
+ return `<section class="listen-list" id="jiufen-hotlist"><header class="listen-chart-heading">
+   <h2>听力七天热榜</h2><p>九分 DDDD · ${esc(observedDate)}</p></header>
+   <section aria-label="热榜错题"><h3>热榜错题</h3>${review}</section>${ranks}
    ${archive.length ? `<details id="jiufen-hotlist-archive"><summary>往期榜单练习 · ${archive.length} 篇</summary>${table(archive, false)}</details>` : ''}</section>`;
 }

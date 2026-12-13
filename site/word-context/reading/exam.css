@@ -1,0 +1,79 @@
+html, body, #app {height:100%;margin:0;overflow:hidden}
+body {color:#20242d;background:white;font:15px Arial,"Microsoft YaHei UI",sans-serif}
+#app .app-container {display:flex;flex-direction:column;height:100dvh;min-width:0;padding:0}
+#app .main-content {flex:1;min-width:0;min-height:0;position:relative}
+#app .exam-footer {position:static;flex:none}
+#app .unified-right__content {overflow-x:auto}
+#app .matching-container :is(.questions-section,.options-section,.options-list) {min-width:0;max-width:100%}
+#app .matching-container :is(.option-item,.dropped-option,.dropzone) {max-width:100%;white-space:normal}
+#app .matching-container .option-text {min-width:0;overflow-wrap:anywhere;line-height:1.3}
+#app .question-panel .content-area table:not(.map-table) {max-width:100%;overflow-wrap:anywhere}
+#app .fill-in-the-blank-question .question-content {overflow-x:auto}
+#app .pause-overlay {position:fixed}
+.match-picker {width:min(420px,92vw);max-height:80dvh;margin:auto;background:white;color:#172733;border:0;padding:8px;border-radius:10px}
+.match-picker::backdrop {background:#17273355}
+.match-picker button {display:block;text-align:left;width:100%;font:15px/1.5 Arial,sans-serif;color:inherit;background:none;border:0;border-bottom:1px solid #ddd;padding:12px}
+.match-picker button[aria-pressed],.match-picker button:first-child {color:#1167a8;background:#eaf5ff}
+.match-picker button:disabled {color:#888}
+.exam-tabs {display:none}
+.book-text, .book-questions, .answer-review {font:var(--text-body,15px)/1.65 var(--exam-paper-font);overflow-wrap:anywhere}
+.book-text {height:100%;overflow:auto;box-sizing:border-box;padding:24px}
+.book-text p, .book-questions p, .answer-review p {margin:0 0 .9em}
+.book-text :is(h3,h4), .book-questions :is(h3,h4), .answer-review h2 {font-size:1.16em;margin:0 0 1em;font-weight:bold}
+.book-questions section {margin-bottom:26px}
+.book-questions input,.book-questions select {color:#182338;max-width:100%;font:inherit;font-size:1em;border-radius:3px;border:1px solid #9ca3af;padding:2px 6px;background:#fff;box-sizing:border-box}
+.book-questions input {width:9em}
+.book-questions input:focus,.book-questions select:focus {outline:2px solid #418ec8}
+.book-questions .rb-options {padding-left:1.2em}
+.book-questions label,.book-questions li {line-height:1.8}
+.book-questions img,.book-text img {height:auto;max-width:100%}
+.book-questions figure {margin:1em 0}
+.book-questions table {width:100%;border-collapse:collapse;table-layout:fixed}
+.book-questions td {padding:6px;border:1px solid #ccc}
+.book-questions :is(.rb-instruction,.cb-group-answer,.rb-table) {margin-block:10px}
+.cambridge .time-display {display:none}
+.answer-review .review-count {color:#536170}
+.answer-review .answer-right,.answer-review .answer-wrong {margin-left:12px;font-size:14px}
+.answer-right {color:#087458}
+.answer-wrong {color:#b23829}
+.self-check {display:flex;align-items:center;gap:8px;margin-top:12px;font-size:14px}
+.self-check button {border:1px solid #bbc3ce;background:white;color:#243344;border-radius:5px;min-width:52px;padding:7px;cursor:pointer}
+.self-check [aria-pressed=true] {background:#176bae;border-color:#176bae;color:white}
+.answer-review article {padding:16px 0;border-top:1px solid #e1e4e9}
+.answer-review strong,.answer-review summary {font-weight:bold}
+.answer-review summary {color:#24679d;cursor:pointer}
+.answer-review .answer-value {margin-block:8px;font-weight:bold}
+.answer-review details > p {margin-top:8px;white-space:pre-line}
+.review-actions {display:flex;gap:12px;justify-content:flex-end;flex:none;border-top:1px solid #ddd;padding:10px 20px}
+.review-actions button,.exam-tabs button {padding:8px 16px;border-radius:4px;cursor:pointer;color:#152938;background:#fff;border:1px solid #bbc3ce;font:inherit;font-size:14px}
+.review-actions button:last-child,.exam-tabs [aria-pressed=true] {color:white;border-color:#176bae;background:#176bae}
+@media(max-width:800px) {
+ .review-actions {gap:6px;padding:10px 8px}
+ .review-actions button {padding:9px 5px;flex:1}
+ .exam-tabs {display:flex;gap:8px;padding:6px 12px;border-bottom:1px solid #e0e0e0}
+ .exam-tabs button {flex:1;padding:6px}
+ #app .unified-left,#app .unified-right {width:100%!important;min-width:0!important}
+ #app .unified-resizer-v,#app .show-questions .unified-left,#app main:not(.show-questions) .unified-right {display:none}
+ #app .unified-right__inner {padding:16px 14px}
+ #app .unified-right__inner--bookmark-space {padding-right:42px;--bookmark-gutter-min:42px}
+ #app .bookmark-icon {right:-36px}
+ #app .map-question {overflow-x:auto;padding-right:38px;margin-right:-38px}
+ #app .karaoke-transcript,.book-text {padding:16px}
+ #app .part-header {padding:6px 12px}
+ #app .part-header-box {padding:6px 10px}
+ #app .part-description {font-size:13px;line-height:1.35;white-space:normal}
+ #app .footer-top {padding:4px 10px 7px}
+ #app .footer-bottom {padding:0 12px;height:48px}
+ #app .footer-bottom .control-left {display:none}
+ #app .control-buttons {width:100%;justify-content:space-between}
+ #app .footer-bottom-btn {padding:7px 12px}
+ #app .exam-header {padding:6px 10px;height:auto;min-height:44px}
+ #app .exam-header__candidate-info {display:none}
+ #app .part-navigation {margin:0;padding:0}
+ #app .part-section,#app .part-nav-header {min-width:0;width:100%}
+ #app .part-label-wrapper {display:none}
+ #app .question-numbers {width:100%;display:grid;grid-template-columns:repeat(7,1fr);gap:6px 4px}
+ #app .question-number-wrapper {width:100%;min-width:0}
+ #app .question-number {min-width:0;width:100%;white-space:nowrap;padding:0 1px}
+ #app .exam-note-panel {max-width:100vw}
+}

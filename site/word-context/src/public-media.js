@@ -1,8 +1,10 @@
 const station = new URL('../', import.meta.url);
+const mainSite = station.hostname.endsWith('.tcloudbaseapp.com')
+  ? new URL('https://duf5391-ux.github.io/ielts-learning/') : new URL('../',station);
 let pending;
 
 async function loadMedia() {
-  if (!pending) pending = fetch(new URL('data/public-media.json?v=20261118', station))
+  if (!pending) pending = fetch(new URL('data/public-media.json?v=yj-1213-exam-1', station))
     .then(async response => {
       if (!response.ok) throw Error();
       const data = await response.json();
@@ -23,8 +25,13 @@ function httpsURL(path, base) {
 
 export async function resolveRecording(recording, file, catalog = loadMedia) {
   const jiufen = recording.sourceType === 'jiufen' || file?.startsWith('data/listening-jiufen/');
-  if (!jiufen) {
-    const url = new URL(recording.audioFile ? '../cambridge-bank-v1/' + recording.audioFile : file, station);
+  if (file?.startsWith('data/listening-audio/') && !station.hostname.endsWith('.tcloudbaseapp.com')) {
+    const primary = 'https://ielts-learning-d5gnsv9d5e3b32220-1493998458.tcloudbaseapp.com/word-context/';
+    const backup = 'https://raw.githubusercontent.com/duf5391-ux/ielts-learning/ed20ea1963dcda995811b713881e040673ab9917/site/word-context/';
+    return {urls:[primary + file, backup + file], duration:recording.duration};
+  }
+  if (!jiufen || file?.startsWith('data/listening-jiufen/special/')) {
+    const url = recording.audioFile ? new URL('cambridge-bank-v1/' + recording.audioFile, mainSite) : new URL(file, station);
     url.searchParams.set('v', recording.sha256.slice(0, 16));
     return {urls: [url.href], duration: recording.duration, start: recording.start, end: recording.end};
   }

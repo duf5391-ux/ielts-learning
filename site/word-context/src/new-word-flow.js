@@ -1,4 +1,4 @@
-import {NEW_WORD_CONFIG as config} from './listening-config.js';
+import {NEW_WORD_CONFIG as config} from './listening-config.js?v=yj-1213-exam-1';
 
 export function createNewWordFlow(wordIds, quota, at) {
   return {

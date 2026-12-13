@@ -1,4 +1,4 @@
-import {FIRST_REVIEW_CONFIG as config} from './listening-config.js';
+import {FIRST_REVIEW_CONFIG as config, isHotlistKind} from './listening-config.js?v=yj-1213-exam-1';
 
 const HOUR_MS = 3_600_000;
 
@@ -91,8 +91,16 @@ function isCleanObservation(word, event) {
   return elapsedHours >= config.minimumExposureHours && elapsedHours <= config.maximumExposureHours;
 }
 
+// Older recall events lack a kind, but only due reviews recorded a prediction
+// and a last-exposure snapshot. A recall can cross midnight while paused.
+export function isLearningRecall(event) {
+  return event.type === 'spelling' && (event.listeningKind === 'new' ||
+    (!event.listeningKind && event.eloModel === 'first-review-v1' && event.independent === false &&
+      !('predicted' in event) && !('lastExposureAt' in event)));
+}
+
 function recordReview(state, word, event) {
-  if (word.learnedAt === null || word.reviewed || event.mode !== 'dictation' || event.round > 0) {
+  if (word.learnedAt === null || word.reviewed || event.mode !== 'dictation' || event.round > 0 || isLearningRecall(event)) {
     return;
   }
   if (calendarDayStart(event.at) <= calendarDayStart(word.learnedAt)) {
@@ -111,7 +119,7 @@ function recordReview(state, word, event) {
 }
 
 function replayEvent(state, event, wordKeyOf) {
-  if (event.listeningKind === 'hotlist') return;
+  if (isHotlistKind(event.listeningKind)) return;
   if (!['pretest', 'exposure', 'spelling'].includes(event.type)) {
     return;
   }
@@ -135,7 +143,7 @@ function replayEvent(state, event, wordKeyOf) {
 }
 
 // wordKeyOf supplies normalized spellings; each numeric tier is its default learning quota.
-export function replayPacing(history, wordKeyOf, now) {
+export function replayPacing(history, wordKeyOf, now, includeWords = false) {
   const state = {
     theta: Math.log(config.initialProbability / (1 - config.initialProbability)),
     observations: 0,
@@ -157,5 +165,6 @@ export function replayPacing(history, wordKeyOf, now) {
     observations: state.observations,
     quota: state.tier,
     tier: state.tier,
+    ...(includeWords ? {words: state.words} : {}),
   };
 }

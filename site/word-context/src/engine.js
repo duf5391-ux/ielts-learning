@@ -1,7 +1,8 @@
-import {validNewWordFlow} from './new-word-flow.js';
+import {validNewWordFlow} from './new-word-flow.js?v=yj-1213-exam-1';
+import {isHotlistKind} from './listening-config.js?v=yj-1213-exam-1';
 import {
   initializeListeningFlow, actListeningFlow, appendExposure, spellingObservation, flowEventId,
-} from './listening-flow-engine.js';
+} from './listening-flow-engine.js?v=yj-1213-exam-1';
 /**
  * Independent, word-level learning domain. No DOM, storage, host-site or network code.
  * Intervals below are an explicit local approximation, NOT BBDC's private algorithm.
@@ -9,11 +10,11 @@ import {
  * Successive remembered reviews = 1/3/7/14/30/60 days.
  * Spelling can admit an encountered word, but does not replace an existing schedule.
  */
-import {normalizeLookupTerm, personalWordId as lookupPersonalWordId} from './lookup.js?v=33cd379debda';
-import {validateListening,selectAuthenticQuestion,resolveAuthenticQuestion} from './listening.js?v=33cd379debda';
-import {getDailyPlan,ensureDailyPlan,validDailyPlan} from './daily-plan.js?v=33cd379debda';
-export {getDailyPlan,ensureDailyPlan} from './daily-plan.js?v=33cd379debda';
-import {createMixedRound,currentMixedQuestion,submitMixedAnswer,advanceMixedRound,validateMixedRound} from './mixed-practice.js?v=33cd379debda';
+import {normalizeLookupTerm, personalWordId as lookupPersonalWordId} from './lookup.js?v=yj-1213-exam-1';
+import {validateListening,selectAuthenticQuestion,resolveAuthenticQuestion} from './listening.js?v=yj-1213-exam-1';
+import {getDailyPlan,ensureDailyPlan,validDailyPlan} from './daily-plan.js?v=yj-1213-exam-1';
+export {getDailyPlan,ensureDailyPlan} from './daily-plan.js?v=yj-1213-exam-1';
+import {createMixedRound,currentMixedQuestion,submitMixedAnswer,advanceMixedRound,validateMixedRound} from './mixed-practice.js?v=yj-1213-exam-1';
 
 export const SCHEMA_VERSION = 1;
 export const DEFAULT_SETTINGS = Object.freeze({
@@ -218,6 +219,40 @@ export function createState(now = Date.now()) {
     settings: { ...DEFAULT_SETTINGS }, progress: {}, favorites: [], notes: {}, wordBank: {}, history: [], parkedSessions: [], session: null };
 }
 
+const TRACKS = ['words', 'synonyms', 'listening'];
+export function sessionTrack(session) {
+  if (!session) return null;
+  if (session.mode === 'dictation') return 'listening';
+  return session.plan?.collectionId === 'synonyms' ? 'synonyms' : 'words';
+}
+
+export function sessionFor(state, track) {
+  if (!TRACKS.includes(track)) return null;
+  return sessionTrack(state.session) === track ? state.session : state.otherSessions?.[track] || null;
+}
+
+// Only the foreground session receives actions. Keep the same queue, draft and
+// answer IDs when another collection takes its place.
+export function activateTrack(state, track, now = Date.now()) {
+  const current = sessionTrack(state.session);
+  if (!TRACKS.includes(track) || current === track || (!current && !state.otherSessions?.[track])) return state;
+  const at = time(now), next = copy(state);
+  const others = next.otherSessions || {};
+  if (current) {
+    if (getSessionStatus(next) === 'complete') finishSession(next, at);
+    else {
+      next.session.paused = true;
+      others[current] = next.session;
+    }
+  }
+  next.session = others[track] || null;
+  delete others[track];
+  if (Object.keys(others).length) next.otherSessions = others;
+  else delete next.otherSessions;
+  next.updatedAt = at;
+  return next.dailyPlan ? ensureDailyPlan(next, at) : next;
+}
+
 function progressFor(state, id) { return state.progress[id] || null; }
 const finalAnswers = s => [...new Map(s.answers.map(answer => [answer.wordId, answer])).values()];
 const memoryCompleted = s => finalAnswers(s).filter(a => !s.retryQueue?.some(r => r.wordId === a.wordId)).length;
@@ -331,6 +366,8 @@ export function getSessionStatus(state) {
 
 export function startSession(state, words, mode = 'learn', now = Date.now(), options = {}) {
   if (!MODES.has(mode)) return state;
+  const track = sessionTrack({mode,plan:options});
+  if (state.otherSessions?.[track]) return state;
   if(mode==='learn')state=ensureDailyPlan(state,time(now),options.dailyWordIds || [...wordMap(words).keys()]);
   if (getSessionStatus(state) === 'pending') return state;
   const at = time(now), next = copy(state), map = wordMap(words);
@@ -347,10 +384,13 @@ export function startSession(state, words, mode = 'learn', now = Date.now(), opt
   } else if (mode === 'practice') queue = admitBankWords(state, words).map(w=>w.id);
   else if (mode === 'review') queue = dueWords(state, words, at).map(w => w.id);
   next.session = initialSession(next, queue, mode, at);
+  // Two devices can start different tracks from the same sequence and timestamp.
+  if (track !== 'words') next.session.id += '-' + track;
   if(mode==='learn' && validRecipe(options.mixedRecipe)){next.session.plan.mixedRecipe=[...options.mixedRecipe];next.session.plan.spellAfter=false;next.session.mixedAttempts=[];}
   if(mode==='dictation'){
-    next.session.plan.listeningKind=['review','hotlist'].includes(options.listeningKind)?options.listeningKind:'new';
-    if(options.listeningKind==='hotlist')next.session.phase='spelling';
+    const kind = options.listeningKind;
+    next.session.plan.listeningKind = isHotlistKind(kind) || kind === 'review' ? kind : 'new';
+    if (isHotlistKind(kind)) next.session.phase = 'spelling';
     const questions=Object.fromEntries(words.filter(w=>queue.includes(w.id)).map(w=>[w.id,(w.listeningQuestionId?resolveAuthenticQuestion(w,w.listeningQuestionId):selectAuthenticQuestion(w,state.progress[w.id]?.spellingAttempts))?.questionId]).filter(([,id])=>id));
     if(Object.keys(questions).length)next.session.plan.listeningQuestions=questions;
   }
@@ -453,7 +493,8 @@ function advanceMemory(state, at, map) {
 function insertPendingAtBoundary(state, map, at) {
   const s = state.session;
   if (!['learn','practice'].includes(s.mode) || s.index >= s.queue.length) return;
-  const pending = s.plan.collectionId === 'synonyms' ? [] : getBankPending(state, [...map.values()]).filter(e=>e.ready && e.meaning.trim() && !s.queue.includes(e.id) &&
+  const pending = s.plan.collectionId === 'synonyms' ? [] : getBankPending(state, [...map.values()]).filter(e=>
+    (s.mode === 'learn' || e.markedInSessionId === s.id) && e.ready && e.meaning.trim() && !s.queue.includes(e.id) &&
     state.progress[e.id]?.status !== 'familiar' && map.get(e.id)?.passages?.length &&
     (!s.context?.topic || map.get(e.id).passages.some(p=>p.topics?.includes(s.context.topic))));
   let allowance = getDailyPlan(state,at,s.plan.dailyWordIds || undefined).remaining;
@@ -527,6 +568,15 @@ function newProgress() {
     spellingAttempts: 0, spellingCorrect: 0, lastGrade: null, lastEventId: null };
 }
 
+// Only the last graded answer can be corrected. Historical answers and scores
+// remain available after their queue snapshots have served that purpose.
+function discardOldQueueCopies(answer) {
+  if (!answer) return;
+  delete answer.beforeQueue;
+  delete answer.beforeGroupWordIds;
+  delete answer.beforeRetryQueue;
+}
+
 function gradeMemory(state, grade, wordId, at, map, passageId) {
   const s = state.session, beforeProgress = state.progress[wordId] ? copy(state.progress[wordId]) : null;
   const p = { ...newProgress(), ...beforeProgress }, id = eventId(state, 'memory', at);
@@ -574,7 +624,7 @@ export function spellingTargets(word) {
   return Array.isArray(values) ? values.filter(value => typeof value === 'string' && value.trim()) : [];
 }
 
-function submitSpelling(state, word, at, skipped = false) {
+function submitSpelling(state, word, at, skipped, catalog) {
   const s = state.session;
   if (s.spellingRevealed) return;
   // Group recall answers and ordinary spelling aliases are explicitly enumerated.
@@ -585,12 +635,14 @@ function submitSpelling(state, word, at, skipped = false) {
     mode: s.mode, wordId: word.id, at, input: s.spellingInput, matched,
     correct: matched && !s.spellingHinted, hinted: s.spellingHinted, skipped, round: s.spellingRound };
   if(s.mode==='dictation'&&s.plan.listeningQuestions?.[word.id])result.questionId=s.plan.listeningQuestions[word.id];
-  Object.assign(result, spellingObservation(state, word, at));
+  Object.assign(result, spellingObservation(state, word, at, catalog));
   if (s.flowVersion) result.id = flowEventId(state, 'spelling', at);
   s.spellResults.push(result); s.spellingAttempts.push(copy(result)); s.spellingRevealed = true;
   state.history.push(copy(result));
   if (s.flowVersion) appendExposure(state, word.id, at, 'spelling-feedback');
   if(s.mode==='dictation'){
+    // A question shared with the ordinary word list keeps its own review history.
+    if (isHotlistKind(s.plan.listeningKind) && !word.jiufenHot) return;
     const p={...newProgress(),...state.progress[word.id]};
     if(p.introducedAt===null)p.introducedAt=at;
     p.lastStudiedAt=at;p.lastEventId=result.id;p.lastGrade=result.correct?'known':'forgot';
@@ -644,7 +696,8 @@ export function act(state, action, words, now = Date.now()) {
     if (prior && prior.label === label && (label === 'known' || prior.pending) &&
         JSON.stringify(bankWord(prior)) === JSON.stringify(entry) && JSON.stringify(origins) === JSON.stringify(prior.origins)) return state;
     next = copy(state); next.wordBank ||= {};
-    const active = next.session && next.session.phase !== 'complete' ? next.session : null;
+    const wordsSession = sessionFor(next, 'words');
+    const active = wordsSession?.phase !== 'complete' ? wordsSession : null;
     next.wordBank[entry.id] = {...entry, label, origins, addedAt:prior?.addedAt ?? at,
       markedAt:Math.max(at, prior?.addedAt ?? at), pending:label === 'unknown',
       markedInSessionId:active?.id || null, markedGroupIndex:active ? active.groupIndex || 0 : null};
@@ -770,13 +823,13 @@ export function act(state, action, words, now = Date.now()) {
           if (s.phase !== 'memory') return state;
           const count = map.get(activeId)?.passages?.length || 1;
           s.passageIndex = integer(action.index, 0, count - 1, 0);
-          if (s.context) delete s.context.scroll;
+          if (s.context && s.browseIndex === null) delete s.context.scroll;
           break;
         }
         case 'MEMORY_CHOICE': {
           const word = map.get(activeId);
           if (action.sessionId !== s.id || s.phase !== 'memory' || s.browseIndex !== null ||
-              (word?.kind === 'synonym-card' && !s.revealed) || (s.revealed && !s.pendingGrade && !isSynonymWord(word)) ||
+              (word?.kind === 'synonym-card' && !s.revealed) ||
               id !== activeId || !['known','forgot'].includes(action.grade)) return state;
           s.revealed = true; s.pendingGrade = action.grade; break;
         }
@@ -794,12 +847,16 @@ export function act(state, action, words, now = Date.now()) {
           break;
         case 'PREVIOUS': {
           if (s.phase !== 'memory' || !s.index) return state;
+          if (s.browseIndex === null) s.returnPassageIndex = s.passageIndex;
           s.browseIndex = Math.max(0, (s.browseIndex === null ? s.index : s.browseIndex) - 1);
           s.passageIndex = s.answers.find(a => a.index === s.browseIndex)?.passageIndex || 0; break;
         }
         case 'RETURN_CURRENT':
           if (s.browseIndex === null) return state;
-          s.browseIndex = null; s.passageIndex = 0; break;
+          s.browseIndex = null;
+          s.passageIndex = s.returnPassageIndex ?? 0;
+          delete s.returnPassageIndex;
+          break;
         case 'CORRECT_LAST': {
           if (!canCorrectLast(state)) return state;
           const last = s.answers.pop();
@@ -808,6 +865,7 @@ export function act(state, action, words, now = Date.now()) {
           if (last.beforeBankEntry) next.wordBank[last.wordId] = copy(last.beforeBankEntry);
           const event = next.history.find(e => e.id === last.eventId); if (event) { event.undone = true; event.correctedAt = at; }
           s.index = last.beforeSessionIndex ?? last.index; s.phase = 'memory'; s.browseIndex = null; s.correctableEventId = null;
+          delete s.returnPassageIndex;
           s.passageIndex = last.passageIndex; s.revealed = true;
           s.retryQueue = copy(last.beforeRetryQueue || []); s.retryWordId = last.beforeRetryWordId || null;
           s.pendingGrade = last.beforePendingGrade || null;
@@ -836,7 +894,8 @@ export function act(state, action, words, now = Date.now()) {
             if (pinnedId && !question) return state;
             if (!s.audioHeard && question?.promptType !== 'original-question') return state;
           }
-          submitSpelling(next, map.get(activeId), at, action.type === 'SPELL_SKIP'); break;
+          submitSpelling(next, map.get(activeId), at, action.type === 'SPELL_SKIP',
+            s.mode === 'dictation' ? words : undefined); break;
         case 'SPELL_NEXT':
           if (s.phase !== 'spelling' || !s.spellingRevealed) return state;
           s.spellingIndex += 1; resetSpellingPrompt(s);
@@ -864,6 +923,11 @@ export function act(state, action, words, now = Date.now()) {
     if (next.session) next.session.lastActionAt = at;
   }
   if (!next) return state;
+  // Preserve an older session exactly on open. Only an accepted action may
+  // retire its redundant undo snapshots, leaving the last correction intact.
+  for (const answer of next.session?.answers || []) {
+    if (answer.eventId !== next.session.correctableEventId && answer.beforeQueue) discardOldQueueCopies(answer);
+  }
   next.updatedAt = at;
   return next.dailyPlan || next.session?.mode==='learn' ? ensureDailyPlan(next,at) : next;
 }
@@ -914,8 +978,15 @@ export function validateState(value, words) {
     if (!next.history.every(e => e && typeof e === 'object' && historyTypes.includes(e.type) &&
       Number.isFinite(e.at) &&
       (e.type !== 'word-label' || safeId(e.wordId) && ['unknown','known'].includes(e.label)))) return null;
-    if (next.session !== null) {
-      const s = next.session;
+    const others = next.otherSessions;
+    if (others !== undefined && (!others || typeof others !== 'object' || Array.isArray(others))) return null;
+    const sessions = next.session === null ? [] : [next.session];
+    for (const [track, session] of Object.entries(others || {})) {
+      if (!TRACKS.includes(track) || sessionTrack(session) !== track || !session.paused || session.phase === 'complete' ||
+          track === sessionTrack(next.session) || sessions.some(s => s.id === session.id)) return null;
+      sessions.push(session);
+    }
+    for (const s of sessions) {
       if (s && s.groupIndex === undefined) s.groupIndex = Math.max(0, Math.floor((s.index - (s.phase === 'memory' ? 0 : 1)) / (s.plan?.groupSize || 1)));
       if (!s || !safeId(s.id) || !MODES.has(s.mode) || !PHASES.has(s.phase) || !Array.isArray(s.queue) ||
           s.queue.some(id => !sessionAccepted(id)) || unique(s.queue).length !== s.queue.length ||
@@ -968,6 +1039,8 @@ export function validateState(value, words) {
           s.phase === 'memory' && s.index >= s.queue.length && !s.retryWordId ||
           s.phase === 'spelling' && s.spellingIndex >= s.spellingQueue.length) return null;
       s.passageIndex = integer(s.passageIndex, 0, 1000, 0);
+      if (s.browseIndex !== null) s.returnPassageIndex = integer(s.returnPassageIndex, 0, 1000, 0);
+      else delete s.returnPassageIndex;
       s.spellingInput = String(s.spellingInput || '').slice(0, 200);
       s.hintLevel = integer(s.hintLevel, 0, 200, 0);
       if (typeof s.spellingHinted !== 'boolean' || typeof s.spellingRevealed !== 'boolean') return null;
@@ -1004,10 +1077,23 @@ export function validateState(value, words) {
  * together with a later authorized user action; the original cache is not cleared.
  */
 export function reconcileCollection(state, words, now = state.updatedAt) {
-  if (!state.session) return state;
-  const map = wordMap(mergeStudyWords(words, state)), missingWordIds = state.session.queue.filter(id => !map.has(id));
-  if (!missingWordIds.length) return state;
-  const next = copy(state), s = next.session, at = time(now);
+  if (!state.session && !state.otherSessions) return state;
+  const map = wordMap(mergeStudyWords(words, state)), at = time(now);
+  let next;
+  for (const s of [state.session, ...Object.values(state.otherSessions || {})]) {
+    if (!s) continue;
+    const missing = s.queue.filter(id => !map.has(id));
+    if (!missing.length) continue;
+    next ||= copy(state);
+    archiveCollection(next, s, missing, at);
+    if (s === state.session) next.session = null;
+    else delete next.otherSessions[sessionTrack(s)];
+  }
+  if (next?.otherSessions && !Object.keys(next.otherSessions).length) delete next.otherSessions;
+  return next || state;
+}
+
+function archiveCollection(next, s, missingWordIds, at) {
   next.parkedSessions ||= [];
   if (!next.parkedSessions.some(parked => parked.session.id === s.id)) next.parkedSessions.push({
     reason: 'collection-changed', parkedAt: at, missingWordIds: unique(missingWordIds), session: copy(s),
@@ -1019,6 +1105,4 @@ export function reconcileCollection(state, words, now = state.updatedAt) {
       forgot: finalAnswers(s).filter(answer => answer.grade === 'forgot').length,
       spellingAttempts: s.spellingAttempts.length, spellingCorrect: s.spellingAttempts.filter(answer => answer.correct).length });
   }
-  next.session = null;
-  return next;
 }

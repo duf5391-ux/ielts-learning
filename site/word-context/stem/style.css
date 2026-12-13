@@ -1,0 +1,64 @@
+.stem-book {
+  width: min(100%, 47rem);
+  margin: 0 auto;
+  padding: clamp(18px, 3vw, 38px) 0 32px;
+  box-sizing: border-box;
+  color: var(--ink, #233d34);
+  overflow-wrap: anywhere;
+}
+.stem-book *, .stem-book *::before, .stem-book *::after { box-sizing: border-box; }
+.stem-header, .stem-meta, .stem-actions, .stem-footer, .stem-review summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.stem-header { margin-bottom: 17px; flex-wrap: wrap; }
+.stem-header h1 { margin: 0; font: 500 clamp(29px, 3.2vw, 42px)/1.24 var(--serif); }
+.stem-book .button { min-height: 44px; white-space: normal; }
+.stem-surface { border-top: 1px solid var(--line); padding: clamp(19px, 2.4vw, 30px) 0 12px; }
+.stem-lead { margin: 0 0 28px; color: var(--ink); font-size: clamp(17px, 1.8vw, 21px); line-height: 1.55; }
+.stem-meter { display: grid; grid-template-columns: 1fr auto; gap: 10px; max-width: 32rem; font-size: 14px; }
+.stem-meter label { color: var(--muted); }
+.stem-meter strong { font-variant-numeric: tabular-nums; }
+.stem-meter progress { grid-column: 1 / -1; appearance: none; width: 100%; height: 4px; border: 0; background: var(--line); color: var(--accent); accent-color: var(--accent); }
+.stem-meter progress::-webkit-progress-bar { background: var(--line); }
+.stem-meter progress::-webkit-progress-value { background: var(--accent); }
+.stem-meter progress::-moz-progress-bar { background: var(--accent); }
+.stem-meta, .stem-footer, .stem-review small { font-size: 13px; color: var(--muted, #54655e); }
+.stem-term {
+  margin: 22px 0 16px;
+  font-family: var(--serif);
+  font-size: clamp(32px, 6vw, 54px);
+  font-weight: 500;
+  line-height: 1.15;
+}
+.stem-definition strong { font-size: 21px; }
+.stem-definition p, .stem-review p { margin: 6px 0 12px; line-height: 1.7; }
+.stem-example {
+  margin: 22px 0;
+  padding: 2px 0 2px clamp(14px, 2vw, 22px);
+  border-inline-start: 2px solid var(--accent);
+}
+.stem-example p { margin: 0; line-height: 1.65; }
+.stem-example small { display: block; margin-bottom: 5px; color: var(--muted, #54655e); }
+.stem-example [lang="en"] { font: 400 clamp(19px, 2vw, 24px)/1.55 var(--serif); }
+.stem-example .text-btn { min-height: 40px; padding: 6px 0; }
+.stem-example .stem-translation { padding: 4px 0 2px; }
+.stem-actions { margin-top: 26px; justify-content: flex-start; flex-wrap: wrap; }
+.stem-actions .button { min-width: 100px; }
+.stem-footer { padding-top: 15px; flex-wrap: wrap; }
+.stem-reference { color: var(--accent, #27674e); text-underline-offset: 3px; }
+.stem-review details { padding: 0; border-bottom: 1px solid var(--line); }
+.stem-review details:first-child { border-top: 1px solid var(--line); }
+.stem-review summary [lang="en"] { font: 500 21px/1.45 var(--serif); }
+.stem-review summary { padding: 15px 0; cursor: pointer; font-weight: 600; }
+.stem-review summary small { flex-shrink: 0; font-weight: 400; }
+.stem-review details[open] { padding-bottom: 16px; }
+@media (max-width: 560px) {
+  .stem-book { padding: 8px 0 28px; }
+  .stem-surface { padding: 19px 0 8px; }
+  .stem-lead { margin-bottom: 23px; }
+  .stem-actions { gap: 8px; }
+  .stem-actions .button { flex: 1; }
+}

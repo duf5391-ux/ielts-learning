@@ -1,3 +1,5 @@
+export const isHotlistKind = kind => kind === 'hotlist' || kind === 'hotlist-review';
+
 export const FIRST_REVIEW_CONFIG = Object.freeze({
   initialProbability: 0.8,
   wordDifficulty: 0,

@@ -1,5 +1,5 @@
-import {NEW_WORD_CONFIG} from './listening-config.js';
-import {hasListeningStudy, availableListeningWord} from './listening-word-status.js';
+import {NEW_WORD_CONFIG} from './listening-config.js?v=yj-1213-exam-1';
+import {hasListeningStudy, availableListeningWord} from './listening-word-status.js?v=yj-1213-exam-1';
 // Selection belongs to the existing account state. It is not a mastery judgement.
 const unique = xs => [...new Set(xs)];
 const nextSelectionPage = (selection,catalog) => {
@@ -9,11 +9,34 @@ const nextSelectionPage = (selection,catalog) => {
 };
 const validId = id => typeof id === 'string' && /^listen-[a-f0-9]{16}$/.test(id);
 export const emptyListening = () => ({selectedIds:[],reviewedIds:[],imports:[],draft:null});
+// Older entries also recorded a timestamp on open. Only actual activity counts.
+export function hasClipPractice(entry){
+ return !!entry&&(entry.practiced===true||entry.replay.length>0||Object.values(entry.inputs).some(v=>v.trim()));
+}
+export function practicedListeningUnits(linked){
+ const units=new Set();
+ for(const [id,entry] of Object.entries(linked||{})){
+  const match=/^(?:(?:para-)?(?:hot|jf)|recall)-(\d+)-q\d+(?:-\d+)?$/.exec(id);
+  if(match&&hasClipPractice(entry))units.add(match[1]);
+ }
+ return units;
+}
 export function validateListening(value) {
   if(value===undefined)return emptyListening();
   if(!value||typeof value!=='object'||Array.isArray(value))return null;
   for(const key of ['selectedIds','reviewedIds'])if(!Array.isArray(value[key])||value[key].some(id=>!validId(id))||unique(value[key]).length!==value[key].length)return null;
   if(!Array.isArray(value.imports)||value.imports.some(id=>typeof id!=='string'||id.length>100))return null;
+  if(value.linked!==undefined){
+    const records=value.linked;
+    if(!records||typeof records!=='object'||Array.isArray(records))return null;
+    for(const [id,item] of Object.entries(records)){
+      if(item?.lastN!==undefined&&(!Number.isInteger(item.lastN)||item.lastN<1||item.lastN>40))return null;
+      if(item?.practiced!==undefined&&typeof item.practiced!=='boolean')return null;
+      if(!/^[a-z0-9-]{1,80}$/.test(id)||!Number.isFinite(item?.at)||!item.inputs||
+        typeof item.inputs!=='object'||Array.isArray(item.inputs)||Object.entries(item.inputs).some(([n,v])=>!/^\d{1,2}$/.test(n)||typeof v!=='string'||v.length>120)||
+        !Array.isArray(item.replay)||item.replay.some(n=>!Number.isInteger(n)||n<1||n>40))return null;
+    }
+  }
   if(value.draft!==null&&(!value.draft||!Array.isArray(value.draft.ids)||!Array.isArray(value.draft.selectedIds)||
     !value.draft.ids.length||value.draft.ids.length>20||value.draft.ids.some(id=>!validId(id)||value.reviewedIds.includes(id))||
     unique(value.draft.ids).length!==value.draft.ids.length||unique(value.draft.selectedIds).length!==value.draft.selectedIds.length||

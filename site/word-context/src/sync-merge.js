@@ -1,3 +1,6 @@
+import {isHotlistKind} from './listening-config.js?v=yj-1213-exam-1';
+import {sessionFor, sessionTrack} from './engine.js?v=yj-1213-exam-1';
+
 // Keep the last shared version as a local inverse patch. A keystroke stores its
 // former value, and an appended history entry stores the former array length.
 export const canonical = value => value && typeof value === 'object'
@@ -47,8 +50,7 @@ function hotlistPosition(left, right) {
 
 // A disconnected copy can submit a question that was already answered in
 // this same run. Keep one graded result for that question and round.
-function alignRepeatedAnswers(base, earlier, further) {
-  const id = further.session.id;
+function alignRepeatedAnswers(base, earlier, further, id) {
   const original = new Set(base.history.map(event => event.id));
   const prompt = event => JSON.stringify([event.questionId,event.wordId,event.round]);
   const fresh = event => event.sessionId === id && event.type === 'spelling' && event.questionId && !original.has(event.id);
@@ -70,12 +72,13 @@ function alignRepeatedAnswers(base, earlier, further) {
 // intact. Only independent records are combined automatically.
 export function mergeStudyState(base, local, cloud, preference = null) {
   let collision = false, backup = null;
-  const sameHotlist = local.session?.plan?.listeningKind === 'hotlist' &&
-    local.session.id === cloud.session?.id && local.session.id === base.session?.id;
+  const localListening = sessionFor(local, 'listening'), cloudListening = sessionFor(cloud, 'listening');
+  const sameHotlist = isHotlistKind(localListening?.plan?.listeningKind) &&
+    localListening.id === cloudListening?.id && localListening.id === sessionFor(base, 'listening')?.id;
   if (sameHotlist) {
-    const order = hotlistPosition(local.session,cloud.session) || local.session.lastActionAt - cloud.session.lastActionAt;
+    const order = hotlistPosition(localListening,cloudListening) || localListening.lastActionAt - cloudListening.lastActionAt;
     const earlier = order > 0 ? cloud : local;
-    const aligned = alignRepeatedAnswers(base,earlier,order > 0 ? local : cloud);
+    const aligned = alignRepeatedAnswers(base,earlier,order > 0 ? local : cloud, localListening.id);
     if (aligned !== earlier) {
       if (order > 0) {cloud = aligned; backup = 'cloud';}
       else {local = aligned; backup = 'local';}
@@ -133,7 +136,7 @@ export function mergeStudyState(base, local, cloud, preference = null) {
       return active;
     }
     let useLocal = localMoved !== cloudMoved ? localMoved : latestLocal;
-    if (localMoved && cloudMoved && sameHotlist)
+    if (localMoved && cloudMoved && sameHotlist && left?.id === localListening.id && right?.id === localListening.id)
       useLocal = (hotlistPosition(left,right) || (latestLocal ? 1 : -1)) > 0;
     const older = useLocal ? right : left;
     if (older && (localMoved === cloudMoved || older.spellingInput || older.mixedInput || older.newWordFlow?.input)) {
@@ -146,11 +149,18 @@ export function mergeStudyState(base, local, cloud, preference = null) {
     updatedAt: (_, a, b) => Math.max(a, b),
     sequence: (_, a, b) => Math.max(a, b),
     notes: records, progress: records, settings: records, wordBank: records,
-    favorites: membership, session,
+    favorites: membership,
     history: (o, a, b) => entries(o, a, b, e => e.id).sort((x, y) => x.at - y.at),
     parkedSessions: (o, a, b) => entries(o, a, b, e => e.session.id),
     listening: (o, a, b) => Object.fromEntries([...keys(o, a, b)].map(key =>
-      [key, field(o?.[key], a?.[key], b?.[key], ['selectedIds','reviewedIds','imports'].includes(key) ? membership : null)])),
+      [key, field(o?.[key], a?.[key], b?.[key], key==='linked'
+        ? (base,left,right)=>records(base,left,right,(old,x,y)=>({
+            at:Math.max(x.at,y.at), inputs:records(old?.inputs,x.inputs,y.inputs),
+            replay:membership(old?.replay,x.replay,y.replay),
+            ...((x.at>=y.at?x:y).lastN?{lastN:(x.at>=y.at?x:y).lastN}:{}),
+            ...(x.practiced||y.practiced?{practiced:true}:{})
+          }))
+        : ['selectedIds','reviewedIds','imports'].includes(key) ? membership : null)])),
     dailyPlan: (o, a, b) => {
       if (a && b && a.day !== b.day) return a.day > b.day ? a : b;
       if (!a || !b) {collision = true; return;}
@@ -158,8 +168,24 @@ export function mergeStudyState(base, local, cloud, preference = null) {
         ['wordIds','beforeIds'].includes(key) ? membership : null)]));
     },
   };
-  const merged = Object.fromEntries([...keys(base, local, cloud)].map(key =>
+  const domains = keys(base, local, cloud);
+  domains.delete('session');
+  domains.delete('otherSessions');
+  const merged = Object.fromEntries([...domains].map(key =>
     [key, field(base[key], local[key], cloud[key], rules[key])]
   ).filter(([,value]) => value !== undefined));
+  // Moving a draft between the foreground and a paused slot is independent
+  // of editing that draft on another device. Merge the same track together.
+  const tracks = [base, local, cloud].map(s => sessionTrack(s.session));
+  const current = field(...tracks, (_, a, b) => local.updatedAt > cloud.updatedAt ? a : b);
+  const all = new Set([...tracks, ...keys(base.otherSessions, local.otherSessions, cloud.otherSessions)]);
+  merged.session = null;
+  for (const track of all) {
+    if (!track) continue;
+    const result = field(sessionFor(base, track), sessionFor(local, track), sessionFor(cloud, track), session);
+    if (!result) continue;
+    if (track === current) merged.session = result;
+    else if (result.phase !== 'complete') (merged.otherSessions ||= {})[track] = {...result, paused:true};
+  }
   return collision ? null : {state:merged, backup};
 }

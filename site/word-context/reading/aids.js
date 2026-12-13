@@ -1,3 +1,53 @@
+import {sentenceSpans} from '../src/lookup.js?v=yj-1213-exam-1';
+
+// Keep headings, footnotes and the final unpunctuated fragment alongside complete sentences.
+export function translationParts(text) {
+  const parts = [];
+  let offset = 0;
+  for (const span of sentenceSpans(text)) {
+    const prefix = text.slice(offset, span.start).trim();
+    if (prefix) parts.push(prefix);
+    parts.push(span.text);
+    offset = span.end;
+  }
+  const tail = text.slice(offset).trim();
+  if (tail) parts.push(tail);
+  return parts;
+}
+
+const translationPacks = new Map();
+
+async function loadArticleEntries(articleId) {
+  if (typeof articleId !== 'string' || !/^[\w-]+$/.test(articleId)) return null;
+  if (!translationPacks.has(articleId)) {
+    const url = new URL('./data/translations/' + articleId + '.json', import.meta.url);
+    const pending = fetch(url).then(async response => {
+      if (!response.ok) throw new Error('暂时无法加载文章译文。');
+      const pack = await response.json();
+      if (pack.articleId !== articleId || !pack.entries) throw new Error('文章译文版本不匹配。');
+      return pack.entries;
+    }).catch(() => {
+      translationPacks.delete(articleId);
+      return null;
+    });
+    translationPacks.set(articleId, pending);
+  }
+  return translationPacks.get(articleId);
+}
+
+export async function lookupArticleTranslation(articleId, text) {
+  const source = text?.trim();
+  if (!source) return null;
+  const entries = await loadArticleEntries(articleId);
+  if (!entries) return null;
+  if (Object.hasOwn(entries, source)) return entries[source];
+  const parts = translationParts(source);
+  if (!parts.length || !parts.every(part => Object.hasOwn(entries, part))) return null;
+  const rows = parts.map(part => entries[part]);
+  return {zh: rows.map(row => row.zh).join(''), kind: rows.some(row => row.kind === 'machine') ? 'machine' : 'reviewed',
+    provider: [...new Set(rows.map(row => row.provider))].join('、')};
+}
+
 // Pure reading-aid values and range logic. Paragraph offsets use UTF-16 [start, end).
 export const FONT_SIZES = Object.freeze([
   {value: 'standard', label: '标准'}, {value: 'large', label: '大'}, {value: 'larger', label: '更大'},

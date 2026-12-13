@@ -1,28 +1,31 @@
 {
   "counts": {
-    "total": 405,
+    "total": 423,
     "cambridge": 132,
-    "jijing": 273,
-    "media": 0
+    "jijing": 291,
+    "media": 14
   },
   "cambridge21Test1": {
     "c21-t1-p1": {
       "kind": "progressive",
       "file": "progressive/content.88d77080ebbfa765565d.json",
       "target": "ielts-progressive-anchor-184",
-      "paperId": "ux-reading-part-1-paper"
+      "paperId": "ux-reading-part-1-paper",
+      "examSha256": "bf07837c3776319da9eacb2661c27511339a9ef6c74095295357f8a925d1e280"
     },
     "c21-t1-p2": {
       "kind": "progressive",
       "file": "progressive/content.d59c40b1d0cdd4326e4e.json",
       "target": "ielts-progressive-anchor-187",
-      "paperId": "ux-reading-part-2-paper"
+      "paperId": "ux-reading-part-2-paper",
+      "examSha256": "d52d722a7a960a52fa07db9f9da305af7da6d4df4ec2b14d406bacc9d53103f9"
     },
     "c21-t1-p3": {
       "kind": "progressive",
       "file": "progressive/content.d59c40b1d0cdd4326e4e.json",
       "target": "ielts-progressive-anchor-189",
-      "paperId": "ux-reading-part-3-paper"
+      "paperId": "ux-reading-part-3-paper",
+      "examSha256": "a123d1dc795988c4ed457ec3837da6ec00f3628c9cb561b1935f2ea194bcba9d"
     }
   },
   "inlineNormalization": {
@@ -34,1629 +37,2165 @@
   "sources": {
     "c11-t1-p1": {
       "file": "cambridge-bank-v1/c11-t1-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "65e7b2ddbd38d3690a4b7766452717d5c750ed2bbd3bac2ffa6bc13c24711759"
     },
     "c11-t1-p2": {
       "file": "cambridge-bank-v1/c11-t1-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "958b712579b2df7ce82e3462dd1b7f039290c4f61dc79299a18e06aaf52ca669"
     },
     "c11-t1-p3": {
       "file": "cambridge-bank-v1/c11-t1-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "29f27b8056361f06dd57ed9a0c3116735c8a91c3f58faf6f83a5a46b06b92b46"
     },
     "c11-t2-p1": {
       "file": "cambridge-bank-v1/c11-t2-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "9eea63a899fe3b2d53def875374baa4da0f06d28ed334776814c9fcb55929630"
     },
     "c11-t2-p2": {
       "file": "cambridge-bank-v1/c11-t2-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "af35569a53b91a21be6f55a8ef8fbd89ebfbf437a834a17a3082ead8afbb04ef"
     },
     "c11-t2-p3": {
       "file": "cambridge-bank-v1/c11-t2-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "079dc2d658fbf383143e59ad6ea2dc4e239bac981febfaa85536cf8176513274"
     },
     "c11-t3-p1": {
       "file": "cambridge-bank-v1/c11-t3-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "9cb027f6b1b73b744b9b5484e313d03d0055aa1ca330ae699d781941ffae0e8f"
     },
     "c11-t3-p2": {
       "file": "cambridge-bank-v1/c11-t3-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "0e6339f34b8254f0d2cca393b6a7521d2d6fd06667c52e8b875deb43378b9ead"
     },
     "c11-t3-p3": {
       "file": "cambridge-bank-v1/c11-t3-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "273affe090b6260779b1bd612ec3721e24fb6fba2d82528d5d5e0f7073ed5b3b"
     },
     "c11-t4-p1": {
       "file": "cambridge-bank-v1/c11-t4-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "9e6dd53a802c25a179f30695b013f273a51d61eb1b2243e3b8a133f37a4c9aaa"
     },
     "c11-t4-p2": {
       "file": "cambridge-bank-v1/c11-t4-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "ac2bced7c0a7428432256452c3ece5105d17db91e27fe7e555878eacc0f56616"
     },
     "c11-t4-p3": {
       "file": "cambridge-bank-v1/c11-t4-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "97454bf3fa33591a1e86c1cfcde822bf30a32dc6196c6514bc46e3e8868d4778"
     },
     "c12-t5-p1": {
       "file": "cambridge-bank-v1/c12-t5-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "9aecd7f525f468ff332ac999626ae98c885aa37ef0e0406c058a069f39147e70"
     },
     "c12-t5-p2": {
       "file": "cambridge-bank-v1/c12-t5-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "0238c42d3352555824b5a32a7f1b170e79a35bc89cb24590bc2570c28682228e"
     },
     "c12-t5-p3": {
       "file": "cambridge-bank-v1/c12-t5-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "307f83c9c4556f6b3fce95d2c107c4b2690d3e5ff220609b865403c5232605bf"
     },
     "c12-t6-p1": {
       "file": "cambridge-bank-v1/c12-t6-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "915f1e99d7547e3638b062fd0dbc885c2f17fbac1ec43d59ee0cd8ade4a2cdda"
     },
     "c12-t6-p2": {
       "file": "cambridge-bank-v1/c12-t6-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "eeb62c176091e0b95716c2a80f8c3c6f32386aee4d1aee647231b70ef1bcc89e"
     },
     "c12-t6-p3": {
       "file": "cambridge-bank-v1/c12-t6-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "e4ffa06119cec9d7bc0b29de6a76ee30a4a4037bcec18e502d4b361b649d6d04"
     },
     "c12-t7-p1": {
       "file": "cambridge-bank-v1/c12-t7-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "0125147265543d8955176631ee6f0d7e145747a10f892b91cc8a0695875c7bd6"
     },
     "c12-t7-p2": {
       "file": "cambridge-bank-v1/c12-t7-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "b02593b88852ea03c1e60f8b2759185fe2ea5efe80257684bdeb78303ea32351"
     },
     "c12-t7-p3": {
       "file": "cambridge-bank-v1/c12-t7-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "fba6a033500cef99911debfea27cee0dcd17792292960c302228257f6f2ccda0"
     },
     "c12-t8-p1": {
       "file": "cambridge-bank-v1/c12-t8-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "af3caaf88e63be70c7529b1538ba9a680cf5a5996d53b3739c077f2eaf29df7a"
     },
     "c12-t8-p2": {
       "file": "cambridge-bank-v1/c12-t8-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "e16ad5d8d08332e26872d6f275a515593f1873f7a466a833a0d95368d1f498cd"
     },
     "c12-t8-p3": {
       "file": "cambridge-bank-v1/c12-t8-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "4cd9a4dcd1121feb961107d2e003787723884b0409ff3dbe61ecc2a1eef9eaac"
     },
     "c13-t1-p1": {
       "file": "cambridge-bank-v1/c13-t1-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "1baac94c737d0b358fa69f60634d14096e187ad51982f4a165ef312d5446097a"
     },
     "c13-t1-p2": {
       "file": "cambridge-bank-v1/c13-t1-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "d68ab9650de3e14315bdeed681de80b15f60ab437688308455f6e1b04be31cef"
     },
     "c13-t1-p3": {
       "file": "cambridge-bank-v1/c13-t1-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "6b0a18b839618ad78b2ac1a8876e0c205fa18964335d2ed0ec4b49f6b8c640c5"
     },
     "c13-t2-p1": {
       "file": "cambridge-bank-v1/c13-t2-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "7d9e43e17c5dff511dde235c84b372177ac590d31f2345c5c858fcbf51084af7"
     },
     "c13-t2-p2": {
       "file": "cambridge-bank-v1/c13-t2-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "439e4c8ac213df5b130a8a554e9561cf106f5b8213f7ffa9a289213ce477d1d1"
     },
     "c13-t2-p3": {
       "file": "cambridge-bank-v1/c13-t2-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "6c60f753c438f5db5f282d166344bfac0390490f6281c35103175dab18ad93d1"
     },
     "c13-t3-p1": {
       "file": "cambridge-bank-v1/c13-t3-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "f8bcf2377357f1c229345078793b9a6fee4aca2fe3873b3abc2c2def8abafc7b"
     },
     "c13-t3-p2": {
       "file": "cambridge-bank-v1/c13-t3-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "bb83f2fe53b4ecf18bcf843fdb8e8a39b6c9eadba0f4ada986422bfa2c139dc2"
     },
     "c13-t3-p3": {
       "file": "cambridge-bank-v1/c13-t3-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "4098b6233449b6acb0c115520d914e4ad6f38cd11c0ba910f3bc5cc04b280b20"
     },
     "c13-t4-p1": {
       "file": "cambridge-bank-v1/c13-t4-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "525d01006b7db220934f2581974b98d1ad0d78e19f5ea48665d58b5fa2f718e9"
     },
     "c13-t4-p2": {
       "file": "cambridge-bank-v1/c13-t4-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "97cb6a3b813d4deb827363881f13cbf75b412c8c0abf3baab2046770eb55703c"
     },
     "c13-t4-p3": {
       "file": "cambridge-bank-v1/c13-t4-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "fc087fd96222148a3ad72e07900b13955d5b7052da97a4bdf15fe082bed046c9"
     },
     "c14-t1-p1": {
       "file": "cambridge-bank-v1/c14-t1-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "612a3d56fc29e9d91b547eb0f5b211cc21e88358bcde298b34c9518367f986ec"
     },
     "c14-t1-p2": {
       "file": "cambridge-bank-v1/c14-t1-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "d3ac62f20386440cedeb03e7a913c5d57e7f246348b042f34ffad02c5a9ab3d2"
     },
     "c14-t1-p3": {
       "file": "cambridge-bank-v1/c14-t1-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "7828d03080ca1df16a464c0c7700b17a8b2db90f4f6941924155edf4477ce1a7"
     },
     "c14-t2-p1": {
       "file": "cambridge-bank-v1/c14-t2-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "c15463082eecf6fc208579eb036b2acef65f1a12418a66045489dc7fa8f0e4c7"
     },
     "c14-t2-p2": {
       "file": "cambridge-bank-v1/c14-t2-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "160bab8f9faa269191f16349c7c73f1fef7bcde11ed7b99c0a61c7aede19cb04"
     },
     "c14-t2-p3": {
       "file": "cambridge-bank-v1/c14-t2-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "0df1bee773718e4f5fccfe588c090ae5bf937a009fa8f83431b2d02ba0d473ac"
     },
     "c14-t3-p1": {
       "file": "cambridge-bank-v1/c14-t3-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "b4c3f4b503c43592dac077863668094b6424ec719abd55fd7f95be23e5df8a14"
     },
     "c14-t3-p2": {
       "file": "cambridge-bank-v1/c14-t3-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "092f9395cb4c5f98ffda4884501ba7f68c7b3b20f7015b6d5415d13701e08d02"
     },
     "c14-t3-p3": {
       "file": "cambridge-bank-v1/c14-t3-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "5301fa8d94a5576a0803e0d0a8d29f898d1af9a5160f5da943b9cfe92d51c017"
     },
     "c14-t4-p1": {
       "file": "cambridge-bank-v1/c14-t4-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "4ce80309cc1d649cb03b29f0adfb0e4f5bec05c4e14eaa765af20a031e70a430"
     },
     "c14-t4-p2": {
       "file": "cambridge-bank-v1/c14-t4-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "91c6f9936e8fb762aaa547ab3c7b61d092e56310556b881be897944050f83390"
     },
     "c14-t4-p3": {
       "file": "cambridge-bank-v1/c14-t4-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "d861f3866fe11ea9439d52dd723780e1059d1c7e1005344f7e4f3da1607c0a48"
     },
     "c15-t1-p1": {
       "file": "cambridge-bank-v1/c15-t1-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "99f9badc4a2a585a95ee6617c40bd72f1eebf9732d04adffbb96eff0811e1950"
     },
     "c15-t1-p2": {
       "file": "cambridge-bank-v1/c15-t1-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "ae5679f2b9fd28b3d0909e53b5121a9d976928492fabe2a0f00b48a4de1d6226"
     },
     "c15-t1-p3": {
       "file": "cambridge-bank-v1/c15-t1-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "ebc13f42251712d2a355d48cb891f7e565a259f8ad1db7c138fa0707fa5899ea"
     },
     "c15-t2-p1": {
       "file": "cambridge-bank-v1/c15-t2-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "5b78bca8282de10e0fe37911cf2cc7e2968bbf5981a17d544c1472be79e61683"
     },
     "c15-t2-p2": {
       "file": "cambridge-bank-v1/c15-t2-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "8ffd57b2c944951e659eff7f2c4ffb954a8c23214f29cff98bd9451ccd45974f"
     },
     "c15-t2-p3": {
       "file": "cambridge-bank-v1/c15-t2-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "db8496f855e415a16c9f1628a273ec0b160b42749950bd3643453fda34e680c5"
     },
     "c15-t3-p1": {
       "file": "cambridge-bank-v1/c15-t3-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "69391cf062678f65939d52d6709efc18b3eb3e6c6b97f6bfa4ab345f1e27508d"
     },
     "c15-t3-p2": {
       "file": "cambridge-bank-v1/c15-t3-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "7fd88781f3fed9141698a270c34977d0aa4b09fad4f680c86c47aa0295a58acd"
     },
     "c15-t3-p3": {
       "file": "cambridge-bank-v1/c15-t3-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "ba91b1561c29ff0bda42d30482168956bc42aaa4fa917d8ae5bab5fccf99b23e"
     },
     "c15-t4-p1": {
       "file": "cambridge-bank-v1/c15-t4-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "f3401359b44b248c2a370369b41c52d0e82fac3577a7dd466b17a0d2ed9d2b46"
     },
     "c15-t4-p2": {
       "file": "cambridge-bank-v1/c15-t4-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "bf89d27a4c6900e92f14bdab70727459caa1b9c9b48bd3f1192bd00725c76b8c"
     },
     "c15-t4-p3": {
       "file": "cambridge-bank-v1/c15-t4-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "af47c58238e4eef5d7614cb45c6ecea001572c72059c5b41ecac47e928c1af47"
     },
     "c16-t1-p1": {
       "file": "cambridge-bank-v1/c16-t1-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "2e141d04b791eb2a90d03dc90b692eff1ebf90d39ecf1fa381f75365432d93c4"
     },
     "c16-t1-p2": {
       "file": "cambridge-bank-v1/c16-t1-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "a943480c23234c91879ffccc0da912971fb857243408a12e039201749f3f574a"
     },
     "c16-t1-p3": {
       "file": "cambridge-bank-v1/c16-t1-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "41fe4d0184c662c3595ab2d63f5c50bfd4ac57c362099d9b26bb48b62ed92c2c"
     },
     "c16-t2-p1": {
       "file": "cambridge-bank-v1/c16-t2-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "c0cd7f12de8386386f5de2ccb65161db8e1a01a2aeb0867c5a36faaacdeec29c"
     },
     "c16-t2-p2": {
       "file": "cambridge-bank-v1/c16-t2-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "3c7a4221cd634ca4b9f8b56328f1c17ee834158f5975b7fc7a6982e18304aab8"
     },
     "c16-t2-p3": {
       "file": "cambridge-bank-v1/c16-t2-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "865e6e6d121251d05901bc1b4ff79f14b74c3e7c9ff0181b289816f472e5930d"
     },
     "c16-t3-p1": {
       "file": "cambridge-bank-v1/c16-t3-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "3e608b216efe39a17a805feeee34719d6ab8366c4eb0bd90f0933fd7bb6820b2"
     },
     "c16-t3-p2": {
       "file": "cambridge-bank-v1/c16-t3-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "a79b1f1f0511e4bf5b7c5a0ba4378d518d48763bca4b69eeac736304c6e82c0a"
     },
     "c16-t3-p3": {
       "file": "cambridge-bank-v1/c16-t3-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "74ae0f9aba11f5ffd615a399542fe90a0ad5582a9822b6ddece6a5f1d8510445"
     },
     "c16-t4-p1": {
       "file": "cambridge-bank-v1/c16-t4-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "cca8e5032c84e28947810031e0f1bed828c356a68dc9131822f4331fcdecccf9"
     },
     "c16-t4-p2": {
       "file": "cambridge-bank-v1/c16-t4-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "12455cdc882a9507bddb437379e6127704254c953a6b4a2792edffeb5e90f416"
     },
     "c16-t4-p3": {
       "file": "cambridge-bank-v1/c16-t4-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "19b8eb4cb4431394116750919a1afbd6ed52b5ff37ef157118063189aa64a934"
     },
     "c17-t1-p1": {
       "file": "cambridge-bank-v1/c17-t1-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "2edb92f13ab172e8d4afdeba661241e2f8dcc4728069ddf385d6aaed669cf4ee"
     },
     "c17-t1-p2": {
       "file": "cambridge-bank-v1/c17-t1-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "50f001db7db935b50fe4590ed0f5cccdf5efd8e50baff48f67adc23e783c0bb4"
     },
     "c17-t1-p3": {
       "file": "cambridge-bank-v1/c17-t1-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "095a593eeb5282dfa4905d024b633311af0f03f347cbe799746bf264a58460af"
     },
     "c17-t2-p1": {
       "file": "cambridge-bank-v1/c17-t2-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "5ccd066f685e02b33f3b61a1d14c5c7a6e4e68d6b81a3cb461e47940df7fa633"
     },
     "c17-t2-p2": {
       "file": "cambridge-bank-v1/c17-t2-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "d8b228e76a9dcfaa42e919275b8f0acca59a4abd90a065d8760459251c0e2e29"
     },
     "c17-t2-p3": {
       "file": "cambridge-bank-v1/c17-t2-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "e94ea8defa24b90cee7d28fa12d4c3afd33d91fba4a106c1561d892bb3d0ac11"
     },
     "c17-t3-p1": {
       "file": "cambridge-bank-v1/c17-t3-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "f005269331d4351c30fa74dc2dc17aeaa5b7babb16310ecb17fd1ad0cb6460ab"
     },
     "c17-t3-p2": {
       "file": "cambridge-bank-v1/c17-t3-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "ca9945ba32953e388f3c4a6b3cd78f76a4adef50618ce888938e6a2595b603cb"
     },
     "c17-t3-p3": {
       "file": "cambridge-bank-v1/c17-t3-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "52b96e98454c1e573cbf951a03f46a5cf07e0f835c91c1ec256a8b725e966da0"
     },
     "c17-t4-p1": {
       "file": "cambridge-bank-v1/c17-t4-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "12e2140bb4ecd2ff23ced2305ebb29ba0835e9198cb91ab8b97ac5c6d7872ee6"
     },
     "c17-t4-p2": {
       "file": "cambridge-bank-v1/c17-t4-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "87c6a464a3ddb78cf94c7b5a701ae6d366c9ece9fa2cb625406ce228e6d3a44d"
     },
     "c17-t4-p3": {
       "file": "cambridge-bank-v1/c17-t4-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "2a4c32b518b8f813a2032ff83d5ae048ed26c57b971532187c5d16cb09ee2ff7"
     },
     "c18-t1-p1": {
       "file": "cambridge-bank-v1/c18-t1-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "9dc161cdab201799f86573fdd647c4076e3bfb4e18fc2c0cf91007fb3c35d2df"
     },
     "c18-t1-p2": {
       "file": "cambridge-bank-v1/c18-t1-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "02ff6e227f93aa4977da0c3f0d8fd8da1c921519145f6a01547e9ed07ba5a744"
     },
     "c18-t1-p3": {
       "file": "cambridge-bank-v1/c18-t1-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "e80c8957b6c8bcb2c643d825f4e81418675f24cf6cfed5e0a4b756cdb8892e85"
     },
     "c18-t2-p1": {
       "file": "cambridge-bank-v1/c18-t2-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "db20a649ff48681f9ee11d103064855634f557712856274f5c53ce2d02260de0"
     },
     "c18-t2-p2": {
       "file": "cambridge-bank-v1/c18-t2-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "919d789e16587282535d676c91f750458a8e8780f3917bff20b5cea147cbe223"
     },
     "c18-t2-p3": {
       "file": "cambridge-bank-v1/c18-t2-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "a5d11f5dd222ffe8331684a7c5528887233e0e924cf94bea35b14492eb25b21d"
     },
     "c18-t3-p1": {
       "file": "cambridge-bank-v1/c18-t3-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "9acbde53b7886c0b49777dbfe2d4611ca132f9df636ced81348a463091186bd1"
     },
     "c18-t3-p2": {
       "file": "cambridge-bank-v1/c18-t3-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "961a13eb20db2b9528e5836e206bcafca2bbd23a10bdea17419e0158335d6165"
     },
     "c18-t3-p3": {
       "file": "cambridge-bank-v1/c18-t3-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "aaad54aa54a34f063cbc8d5a3ee5085b11dad3e088d2a01b5c939a4082abb716"
     },
     "c18-t4-p1": {
       "file": "cambridge-bank-v1/c18-t4-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "44054b048c51cb58964b49333c362354693e0281d8bc28abcaa435de2db71e39"
     },
     "c18-t4-p2": {
       "file": "cambridge-bank-v1/c18-t4-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "0882f787d8ea00d4e203dd5a62596f0eb4d841f0cd40055a784c3c4d5ecbda41"
     },
     "c18-t4-p3": {
       "file": "cambridge-bank-v1/c18-t4-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "91d6a7da574ef8a64b85585b0062e75de40e9be4bd549c2f1d1cf8ad48a1db43"
     },
     "c19-t1-p1": {
       "file": "cambridge-bank-v1/c19-t1-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "4d3ae7d5acfb6a844023c97d8ddaf02040fcbf0e9e5355fbba7c9979011ef2df"
     },
     "c19-t1-p2": {
       "file": "cambridge-bank-v1/c19-t1-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "5d06455371b04104c0fe41462cb179a5e3b96337f7d03e24b726b98700585432"
     },
     "c19-t1-p3": {
       "file": "cambridge-bank-v1/c19-t1-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "ef238f1ecadde4a25caa5473610e6b61d6e4305c268ece8529b91850a755f5bc"
     },
     "c19-t2-p1": {
       "file": "cambridge-bank-v1/c19-t2-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "9f93716f6c20c009ed63c865698fe888d6bacc407b3fe7b2aecc147ca7beb128"
     },
     "c19-t2-p2": {
       "file": "cambridge-bank-v1/c19-t2-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "c88a2129ef1bad967c9c384ee4e2e5a96a2caf32e52255df47dd2878a140433a"
     },
     "c19-t2-p3": {
       "file": "cambridge-bank-v1/c19-t2-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "8c2d46695df3d9a72a83ec9b5be7904fc7c6f9de10b8d7a582aec8c6d91b23ae"
     },
     "c19-t3-p1": {
       "file": "cambridge-bank-v1/c19-t3-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "a3736c6d8fa99bb2b0ae308994efe7516c9695b6d3705cfbef9c41e31754b27e"
     },
     "c19-t3-p2": {
       "file": "cambridge-bank-v1/c19-t3-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "d569601ff10bf39f986dcb8b5bca5c5ea555916134cf0b0e42ee32512cc0f042"
     },
     "c19-t3-p3": {
       "file": "cambridge-bank-v1/c19-t3-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "d18a96bda712e73318ccfb8e8af68bead260c2470702221e565c88191892ee87"
     },
     "c19-t4-p1": {
       "file": "cambridge-bank-v1/c19-t4-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "f466968f6146199766f35965b2ff731f4bccd79f8fc4230cc85daa8ef4e5237f"
     },
     "c19-t4-p2": {
       "file": "cambridge-bank-v1/c19-t4-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "a1d7c547edaddfdff6e69a07d60ab235136bf20b2be9675f1442b19cad6dbdab"
     },
     "c19-t4-p3": {
       "file": "cambridge-bank-v1/c19-t4-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "35dc0e6af953a1eded0c08a2d41c322929582aeae07a29b383f395d83e32d442"
     },
     "c20-t1-p1": {
       "file": "cambridge-bank-v1/c20-t1-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "294949d05bf4d972db2a8a3181fc430f59de08d19957c07b7ac81f66f40b72e9"
     },
     "c20-t1-p2": {
       "file": "cambridge-bank-v1/c20-t1-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "f58008e2f66584a4bc49607d4d24034126baff84f892d4d14b81f26856f57d74"
     },
     "c20-t1-p3": {
       "file": "cambridge-bank-v1/c20-t1-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "957f12615477129d485abe4e67f9c613f829a370b65d2e914564f2a4efd95e81"
     },
     "c20-t2-p1": {
       "file": "cambridge-bank-v1/c20-t2-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "10bcccd622907df15b68c2676300c373b3413a6e153a3f948d887a69cbd3b577"
     },
     "c20-t2-p2": {
       "file": "cambridge-bank-v1/c20-t2-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "832d82bdc5a121ab774417d96b38beceec39d46fc7e74d378246507d06bc3224"
     },
     "c20-t2-p3": {
       "file": "cambridge-bank-v1/c20-t2-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "2e5659de546ed11c4d5817fd97e6f18c251474384a6bb71991de39fa8713d95a"
     },
     "c20-t3-p1": {
       "file": "cambridge-bank-v1/c20-t3-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "a325d43569c127d17152a866c422580e9d523675242b21f4804e3c1ec6970c0f"
     },
     "c20-t3-p2": {
       "file": "cambridge-bank-v1/c20-t3-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "c82a4a098a32e40ec472040578bb98e159452a11d8bc604375fc4803c4e7b38a"
     },
     "c20-t3-p3": {
       "file": "cambridge-bank-v1/c20-t3-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "89c42d31ca70c9928a7ab2faac5f0e5857231482c3bf7dc738cb53c7edfe8d63"
     },
     "c20-t4-p1": {
       "file": "cambridge-bank-v1/c20-t4-reading-v1.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "1adcf30e16479618738468f4fc927f1447266f7c272a50fdaa53d2f1968cb59b"
     },
     "c20-t4-p2": {
       "file": "cambridge-bank-v1/c20-t4-reading-v1.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "085e54de91e22e5daadb44f3dfa639a3d888b279575db05cfca3ca3f9f59a177"
     },
     "c20-t4-p3": {
       "file": "cambridge-bank-v1/c20-t4-reading-v1.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "bdfac1e46e2e30d44af67fb61053ae6e197dc834f158b839f29bf4297b7169ad"
     },
     "c21-t1-p1": {
       "kind": "progressive",
       "file": "progressive/content.88d77080ebbfa765565d.json",
       "target": "ielts-progressive-anchor-184",
-      "paperId": "ux-reading-part-1-paper"
+      "paperId": "ux-reading-part-1-paper",
+      "examSha256": "bf07837c3776319da9eacb2661c27511339a9ef6c74095295357f8a925d1e280"
     },
     "c21-t1-p2": {
       "kind": "progressive",
       "file": "progressive/content.d59c40b1d0cdd4326e4e.json",
       "target": "ielts-progressive-anchor-187",
-      "paperId": "ux-reading-part-2-paper"
+      "paperId": "ux-reading-part-2-paper",
+      "examSha256": "d52d722a7a960a52fa07db9f9da305af7da6d4df4ec2b14d406bacc9d53103f9"
     },
     "c21-t1-p3": {
       "kind": "progressive",
       "file": "progressive/content.d59c40b1d0cdd4326e4e.json",
       "target": "ielts-progressive-anchor-189",
-      "paperId": "ux-reading-part-3-paper"
+      "paperId": "ux-reading-part-3-paper",
+      "examSha256": "a123d1dc795988c4ed457ec3837da6ec00f3628c9cb561b1935f2ea194bcba9d"
     },
     "c21-t2-p1": {
       "file": "reading-bank-v1/c21-t2.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "f7046fbf45d6cf65ddf17065c14f63410f9c7bca5418992d5623c3881b53ada4"
     },
     "c21-t2-p2": {
       "file": "reading-bank-v1/c21-t2.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "aab454e3e38abbbab4e99f5057b5744919b05333f2cc9f98ae84385dabc9a992"
     },
     "c21-t2-p3": {
       "file": "reading-bank-v1/c21-t2.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "e0df77fdea690ea0746fdb9b47eee7a5c3a83cc73dae8c4426f78ed9b84d10a8"
     },
     "c21-t3-p1": {
       "file": "reading-bank-v1/c21-t3.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "01a481703322894c5f4d4fc33c48fd3dbcffb4b6076541140aee341126567fea"
     },
     "c21-t3-p2": {
       "file": "reading-bank-v1/c21-t3.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "ddef9fff0668acd75dc38cd80762ac03ef7e818330dd2290f66e14e633aa49fc"
     },
     "c21-t3-p3": {
       "file": "reading-bank-v1/c21-t3.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "486e36ce40abbec6465790c31160a81f03c964803a29a69007eb4f24dbcacada"
     },
     "c21-t4-p1": {
       "file": "reading-bank-v1/c21-t4.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "d944b43f3d811f6cd46a58943976f894ccbef3c747940ff8d90594cc05172531"
     },
     "c21-t4-p2": {
       "file": "reading-bank-v1/c21-t4.json",
-      "partIndex": 1
+      "partIndex": 1,
+      "examSha256": "8bb9d34a7678434db8e77807c464cd638cfedf3bfed0e4fbe20b0067f89e9d75"
     },
     "c21-t4-p3": {
       "file": "reading-bank-v1/c21-t4.json",
-      "partIndex": 2
+      "partIndex": 2,
+      "examSha256": "ed9c331d25f9c1a8595348e2caef9f20941f0b79dec33388402bde16c01ffc55"
     },
     "jf-2016734588640526338": {
       "file": "reading-bank-v1/jf-2016734588640526338.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "d9f7ab207e2694e49fc1db9369a2f3486d4d7939f78f513e8cea08d348ab9669"
     },
     "jf-2016777336785571842": {
       "file": "reading-bank-v1/jf-2016777336785571842.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "60a4b05ff0631fa6ac449ca675f687631b72bec06ba602c3325bc2dff2be15bc"
     },
     "jf-2016878334334046209": {
       "file": "reading-bank-v1/jf-2016878334334046209.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "e83ed5762d45d5686f87ac7e393c64d1c0e324172ad25fe14977e11c6fe11277"
     },
     "jf-2017067274563325954": {
       "file": "reading-bank-v1/jf-2017067274563325954.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "c0d0b0e2a9d248d604c7dab1aaf5c9200e0b52fe68639a18b8aa5158e4b87768"
     },
     "jf-2017088315125764097": {
       "file": "reading-bank-v1/jf-2017088315125764097.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "86ef8375f582660dd4d0ba26ac6af4beb26cd57067581ec14cad29a37d50e7a4"
     },
     "jf-2017135407969964033": {
       "file": "reading-bank-v1/jf-2017135407969964033.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "d0787ed797044496e04244f0a4811150654a17944ef71aaec6b6d3411a52f737"
     },
     "jf-2017137445822894081": {
       "file": "reading-bank-v1/jf-2017137445822894081.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "8a0c80e3f498be4bebe321535f04ed953c4c48b8767b30b684dc47fdbff33af9"
     },
     "jf-2017137445822894082": {
       "file": "reading-bank-v1/jf-2017137445822894082.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "ed04690a08f1b5528a3c978b2e49571759b37db5b36cdad9baa3e8adc6f20be5"
     },
     "jf-2017137445822894083": {
       "file": "reading-bank-v1/jf-2017137445822894083.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "fa7f08ccba3082abdf213d6411d62e90c87e6624d6e54b229a9950eaebc176be"
     },
     "jf-2017137445827088386": {
       "file": "reading-bank-v1/jf-2017137445827088386.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "27aa5b4b12ca53433c00f39e44ea6ad521cd4d427d20366677001e3912e83860"
     },
     "jf-2017137445827088387": {
       "file": "reading-bank-v1/jf-2017137445827088387.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "57350f3a6b4934ad793f4a54bf7beeaca9a187aaf15de7da40d56af3981de77b"
     },
     "jf-2017137445831282690": {
       "file": "reading-bank-v1/jf-2017137445831282690.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "04f2e432a2630bd6883b527bfa07e04e917d1ff755272e6b7027ad617b3b2738"
     },
     "jf-2017137445831282691": {
       "file": "reading-bank-v1/jf-2017137445831282691.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "c0c35e5c0320c8ea6b032a146b94c04c2812e7d1f9b1b1eaf140239158ad9d96"
     },
     "jf-2017137445835476994": {
       "file": "reading-bank-v1/jf-2017137445835476994.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "ab7de4096a6eac9187fba2fc8f89e1ece4d3cc223818f1407a3c55f2fe9d9e29"
     },
     "jf-2017137445835476995": {
       "file": "reading-bank-v1/jf-2017137445835476995.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "0c691647c0dc90febbf5f12f82e5425c3d3f920099c627537d91c57cb6614053"
     },
     "jf-2017137445835476996": {
       "file": "reading-bank-v1/jf-2017137445835476996.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "bfa4911bb2d3054a7b788b902a616ef2e4c846a7cd21e241921beac62a480fe9"
     },
     "jf-2017137445839671297": {
       "file": "reading-bank-v1/jf-2017137445839671297.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "11de3372a5458fd7f7cc6269078d034055eb237a950d86760887e93ad2c15857"
     },
     "jf-2017137445839671298": {
       "file": "reading-bank-v1/jf-2017137445839671298.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "3f49c76dcc32c18dc08ee1fa4ae26ffa23ee0f5a1db2b7fd418fe922f0b3477e"
     },
     "jf-2017137445843865602": {
       "file": "reading-bank-v1/jf-2017137445843865602.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "06efb56932ca6e740fe70cfc214de882afe0f004c0a8025eee15a14118889272"
     },
     "jf-2017137445843865603": {
       "file": "reading-bank-v1/jf-2017137445843865603.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "c4b14bc576f04dbe0547f6cc53f61743709c4b234eac1f1f2aaf81cdab4f8722"
     },
     "jf-2017137445848059905": {
       "file": "reading-bank-v1/jf-2017137445848059905.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "aad1f8d09e5e8f1c6b097d264ea3a82a6274ddbf353c824f86c4df62fccc1dc8"
     },
     "jf-2017137445848059906": {
       "file": "reading-bank-v1/jf-2017137445848059906.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "06e193d8b4d56a87c59b8ff07f97c5d27a29fd1919efc33b4b84735a2d9d8f93"
     },
     "jf-2017137445848059907": {
       "file": "reading-bank-v1/jf-2017137445848059907.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "141e53bbd1ac6dd358423b908ec602a556ff51d4b3a78eface23b02f8d9eb54e"
     },
     "jf-2017137445852254209": {
       "file": "reading-bank-v1/jf-2017137445852254209.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "55727cf1562136c59947b86e5051028d5305346430bdce31c3414a9cae32b044"
     },
     "jf-2017137445852254210": {
       "file": "reading-bank-v1/jf-2017137445852254210.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "8699087e3040cf34d98390bde8273c7e7bafafd4daff5095692cbdaa6ac94a1e"
     },
     "jf-2017137445852254211": {
       "file": "reading-bank-v1/jf-2017137445852254211.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "7605a495fefdcc76e8a07433c37a5e233afed6c521548b42a99890bfb47f2848"
     },
     "jf-2017137445856448514": {
       "file": "reading-bank-v1/jf-2017137445856448514.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "743c7f08c1e8daab4867b1ea8f0b6e9cfe434ead57eac9f85a6ab8489f17c90c"
     },
     "jf-2017137445856448515": {
       "file": "reading-bank-v1/jf-2017137445856448515.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "852b2299618eb86aa5be2ada925afa85f0e3a5bb7bc09d148ae983e9eafb4743"
     },
     "jf-2017137445856448516": {
       "file": "reading-bank-v1/jf-2017137445856448516.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "4961309eb7dc0e89c899b639c66260526c0b57ee26102f4d0ac991f2b9df7339"
     },
     "jf-2017137445860642818": {
       "file": "reading-bank-v1/jf-2017137445860642818.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "ebb9dd36a8fa532dcffd62cbab6899ab712d89a684c40fe2776783c8ea8abe5e"
     },
     "jf-2017137445860642819": {
       "file": "reading-bank-v1/jf-2017137445860642819.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "7c7a6dcade166ffbdaf10cce3cb99245a7bec294fbb94e20c7d0890a6d014c95"
     },
     "jf-2017137445860642820": {
       "file": "reading-bank-v1/jf-2017137445860642820.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "07fada52029db0bd3e6c4965faf0d846f712de0fa6c52f36a5ff2c1acfa00aa1"
     },
     "jf-2017137445864837122": {
       "file": "reading-bank-v1/jf-2017137445864837122.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "57e80edbbe3583b28419cf2aa0906152f874132184526c3e7cbc27ed3e62be8a"
     },
     "jf-2017137445864837123": {
       "file": "reading-bank-v1/jf-2017137445864837123.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "c13054836674f5d639f00f54911786cb7944fe6f0fb7bea0a6694b6889adc612"
     },
     "jf-2017137445864837124": {
       "file": "reading-bank-v1/jf-2017137445864837124.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "06757a4464cc2c09aa694cf477dadc123ad25f425821e0399630819fbb759739"
     },
     "jf-2017137445869031425": {
       "file": "reading-bank-v1/jf-2017137445869031425.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "5a0b7a778d6dffa33f798e88ac3ff0923c4bd55d3882a4d04df2d508f581b020"
     },
     "jf-2017137445869031426": {
       "file": "reading-bank-v1/jf-2017137445869031426.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "35b9cf6a446366e21b59ee77603c44ae920f5ec6d1a6d9251133cdc660c81c3e"
     },
     "jf-2017137445869031427": {
       "file": "reading-bank-v1/jf-2017137445869031427.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "2da0a5d86cbb3cd25878dbc81048febe38dd3e1dcf7337f07a6b8c95067da42e"
     },
     "jf-2017137445873225730": {
       "file": "reading-bank-v1/jf-2017137445873225730.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "6cb32ec5e2796aa2f38ae116e07ce83c2b8a5172a39c635016a0e3839f25eba6"
     },
     "jf-2017137445873225731": {
       "file": "reading-bank-v1/jf-2017137445873225731.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "33dd89f4b2e52860b4f9a60d8bc7946045c1e9ad72a2ee52553ab6dbd9d7773b"
     },
     "jf-2017137445873225732": {
       "file": "reading-bank-v1/jf-2017137445873225732.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "c9de340848c796d4977a6205d70ca2a2822e94c1068703a68ca6a6754749412c"
     },
     "jf-2017137445877420033": {
       "file": "reading-bank-v1/jf-2017137445877420033.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "6608c3d02042ebba17824a9c559115d7ead2c428b9e4e178851d4fcb096ce47e"
     },
     "jf-2017137445877420034": {
       "file": "reading-bank-v1/jf-2017137445877420034.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "e98b6674e5b3536647212c1b5396cff21ce59d41a0918aed0e78eed5dbaa23d4"
     },
     "jf-2017137445877420035": {
       "file": "reading-bank-v1/jf-2017137445877420035.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "ba82a2a570d680694f91afcd0b38976e0930c02f1268d344aa3fddd9cf336db8"
     },
     "jf-2017137445881614337": {
       "file": "reading-bank-v1/jf-2017137445881614337.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "5db105b6a0aba1d1e06557577c541026d0bab66b2238535a4e3b378e23efd1da"
     },
     "jf-2017137445881614338": {
       "file": "reading-bank-v1/jf-2017137445881614338.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "20f1cb9c50f94f0a0b106565f0fd20dd3fa84705e038c59ddf436e86f35602a5"
     },
     "jf-2017137445881614339": {
       "file": "reading-bank-v1/jf-2017137445881614339.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "e829561f971a5c259e253842c3ec579532d4e0ca6ee0072e19195dc8f7f4773a"
     },
     "jf-2017137445885808642": {
       "file": "reading-bank-v1/jf-2017137445885808642.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "d4a2df324709957b4ffcafd048b90691179abad7fd3d47b4586275b5265d613e"
     },
     "jf-2017137445885808643": {
       "file": "reading-bank-v1/jf-2017137445885808643.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "2c5e61db0fd438c02d6e26209675b009502c72ef7612409e2e841227369ed9fa"
     },
     "jf-2017137445885808644": {
       "file": "reading-bank-v1/jf-2017137445885808644.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "9c37d8f60ac760bdc0d5e31c1483f3d7b3daed84d6bf9bbd3338de5bc98a4205"
     },
     "jf-2017137445890002945": {
       "file": "reading-bank-v1/jf-2017137445890002945.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "e7df8b2420d41a14153f0884ccb7946ebb4eb300dccd409ef1491f86e49deea6"
     },
     "jf-2017137445890002946": {
       "file": "reading-bank-v1/jf-2017137445890002946.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "f8d05c89390fd0c5b1e7b96cb05e42939f66de3b4c7c2d0c15602646bcbcce4a"
     },
     "jf-2017137445894197249": {
       "file": "reading-bank-v1/jf-2017137445894197249.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "d0250218af30b11f0952ada05f4d82656428406e8810207814eed1982ad68621"
     },
     "jf-2017137445894197250": {
       "file": "reading-bank-v1/jf-2017137445894197250.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "5b16b7434e22370c5c75056a68a06b92b174707ef8f68f67abc612fee6dbfeb1"
     },
     "jf-2017137445894197251": {
       "file": "reading-bank-v1/jf-2017137445894197251.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "14e989cf91b3a434b7e43f3333d0776c6957e4a65f649f8d2f537ccf7eb6bdf9"
     },
     "jf-2017137445898391555": {
       "file": "reading-bank-v1/jf-2017137445898391555.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "199a119b8f37259625a9e2e62e2d7928de5707490e9176d623b7d7025394ffcf"
     },
     "jf-2017137445902585857": {
       "file": "reading-bank-v1/jf-2017137445902585857.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "a4c3c47d4c488789a91d2d71b68f5b2894af3cde9e5ec33b90e578ce095a7a98"
     },
     "jf-2017137445902585858": {
       "file": "reading-bank-v1/jf-2017137445902585858.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "02d51a495ad2cbcbe526aa583380c78eecddc53e65c4b6fa8bf86307eace59ba"
     },
     "jf-2017137445906780161": {
       "file": "reading-bank-v1/jf-2017137445906780161.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "afcaba65975eae885270df40f99424d1391075d216d9ff7402144d64eb39600a"
     },
     "jf-2017137445906780162": {
       "file": "reading-bank-v1/jf-2017137445906780162.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "03da21852ac7816370a174e3c0a388993584f7561c99f134eeec55b33313275c"
     },
     "jf-2017137445910974465": {
       "file": "reading-bank-v1/jf-2017137445910974465.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "2bd7e9b42d0f7ab77736b791552175bc448a52226005d8cf2c4455d871f74011"
     },
     "jf-2017137445910974466": {
       "file": "reading-bank-v1/jf-2017137445910974466.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "79c70d285118259974d26e187915a58112fadb2c1cdd3a47cde3488b45a86961"
     },
     "jf-2017137445915168769": {
       "file": "reading-bank-v1/jf-2017137445915168769.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "e5aee68cb1a3963085c64d6ec394baa4bf2ed7f2f4bfe87caf2b5f6e6d77bd8e"
     },
     "jf-2017137445915168770": {
       "file": "reading-bank-v1/jf-2017137445915168770.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "3ef89f2b07ba4fb46d76bbd032f4deef63ccd0ba10b213f8990de28febc347a8"
     },
     "jf-2017137445915168771": {
       "file": "reading-bank-v1/jf-2017137445915168771.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "75dc29d69ebd39cb13fb17b3171e0b54948b9bc6bc5e64a8200a7abe869f3003"
     },
     "jf-2017137445919363073": {
       "file": "reading-bank-v1/jf-2017137445919363073.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "32b019637d9ea13f824285b1e18fa72f63a3c8594ef66b3540955cba03a0d9c7"
     },
     "jf-2017137445919363074": {
       "file": "reading-bank-v1/jf-2017137445919363074.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "b4bbc255380f5dbb2cef502bb9cdb2d99c1fc0c4286faaad1f2932233835b86a"
     },
     "jf-2017137445919363075": {
       "file": "reading-bank-v1/jf-2017137445919363075.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "29bc1a54832614c24e077f3e2463d2528ec89d50d14ea9ae52114b3a076d7a1e"
     },
     "jf-2017137445923557377": {
       "file": "reading-bank-v1/jf-2017137445923557377.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "ee25ff40cfe70f06808fbc8408af1d3935c0fee06bd44cc3e78d8c684cb4761d"
     },
     "jf-2017137445923557378": {
       "file": "reading-bank-v1/jf-2017137445923557378.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "d146b6cad779b7633cd20fffe0a175a4ef50c072da3bf7d46869e99049fa7ef8"
     },
     "jf-2017137445923557379": {
       "file": "reading-bank-v1/jf-2017137445923557379.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "298b05e7b915bf832add371e182bdaeb1c675dd847e21477e84da025d825d062"
     },
     "jf-2017137445927751681": {
       "file": "reading-bank-v1/jf-2017137445927751681.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "bc40209419b2ea57aa29f642c1afab133e0ac1e93ea7a083f8691583b36e838f"
     },
     "jf-2017137445927751682": {
       "file": "reading-bank-v1/jf-2017137445927751682.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "ee50a09ad921724fa801a328852551d3c9b25622d590470524811ba14ad32987"
     },
     "jf-2017137445927751683": {
       "file": "reading-bank-v1/jf-2017137445927751683.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "8184964ed8c21bb34938bb462643daf4ebeeb1f1ea3820e38045b708af290b1b"
     },
     "jf-2017137445931945986": {
       "file": "reading-bank-v1/jf-2017137445931945986.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "19018a867bbc1a04e7be481a852c15e302be2205c2b3e98300d91700b3ef5fda"
     },
     "jf-2017137445931945987": {
       "file": "reading-bank-v1/jf-2017137445931945987.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "4704c99897cff0858e1e671f8f523c5cff2fef55f84637c298cc94982a057bda"
     },
     "jf-2017137445931945988": {
       "file": "reading-bank-v1/jf-2017137445931945988.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "73d8514d01f4fc3021e9a6de4a7b5d7bae0b122981b3001de7f1f72aa5c1e715"
     },
     "jf-2017137445931945989": {
       "file": "reading-bank-v1/jf-2017137445931945989.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "2a03a066631b3970128396fc796a41c9984370641aff760070fbf346c3f4daba"
     },
     "jf-2017137445936140289": {
       "file": "reading-bank-v1/jf-2017137445936140289.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "08eb8f2dbb96cc916b018b4ab84e141f997d890b6537a6aa9eab065ca82c19fb"
     },
     "jf-2017137445936140290": {
       "file": "reading-bank-v1/jf-2017137445936140290.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "881c62503287b63a65065975f8cd1e28780ec860b69c7862740ff7194d42c4f6"
     },
     "jf-2017137445936140291": {
       "file": "reading-bank-v1/jf-2017137445936140291.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "bf046280a9cabc6732561bbb9c5ccdb0fc3f6571c583b3b092f44790fe8a9e4f"
     },
     "jf-2017137445940334594": {
       "file": "reading-bank-v1/jf-2017137445940334594.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "8c5fa87a309744ed6a3fb484b0e37bc6a79205d16b4143e9b0e95c4bdd59986a"
     },
     "jf-2017137445940334595": {
       "file": "reading-bank-v1/jf-2017137445940334595.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "571a7b3481559cd7f353a08cb709537bb2a1bf1c4ab2fd4eb954bbad42884129"
     },
     "jf-2017137445940334596": {
       "file": "reading-bank-v1/jf-2017137445940334596.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "d6ef29a9133f1c537a914f5d30a9fc089d337abcb1021c9b9f0572ca1c8147cf"
     },
     "jf-2017137445944528897": {
       "file": "reading-bank-v1/jf-2017137445944528897.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "ed3c5036eac84a153a4796d80f9511dbcb1bf8268c1cdbe526eed39a801058d6"
     },
     "jf-2017137445944528898": {
       "file": "reading-bank-v1/jf-2017137445944528898.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "3110dd378e21c61069aea47f1cf2dc0a5106beb961e5d40e05f9e2c23fd54473"
     },
     "jf-2017137445944528899": {
       "file": "reading-bank-v1/jf-2017137445944528899.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "2b9cbaa118dffbc52ac026f01f0731dd8e2a2cc968920d5e74daec70f1541f08"
     },
     "jf-2017137445948723201": {
       "file": "reading-bank-v1/jf-2017137445948723201.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "f28badc145c408a9f7b522b1ac33fb59665cda2aa4f8b7788d57dfda498ccf99"
     },
     "jf-2017137445948723202": {
       "file": "reading-bank-v1/jf-2017137445948723202.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "5fe871c1302044025151b0e98b762bb1ad3d6fffa89e1e961af6cccf39e51cc8"
     },
     "jf-2017137445948723203": {
       "file": "reading-bank-v1/jf-2017137445948723203.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "2386ee1a36e0b352f021f95c6e3d7593b8b1c220e7c5ab42e535e18c77b7ed6b"
     },
     "jf-2017137445952917506": {
       "file": "reading-bank-v1/jf-2017137445952917506.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "da6eaeb2a5cfa894d04984de136a176724d9470c31c7339cbd4db729613dff9b"
     },
     "jf-2017137445952917507": {
       "file": "reading-bank-v1/jf-2017137445952917507.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "816d100b175242bfed7c4ea97deb58db230288a7d851b504d9df0ec5464a9e05"
     },
     "jf-2017137445957111810": {
       "file": "reading-bank-v1/jf-2017137445957111810.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "41dbe6dd2d4e934421e737963c6d1ce1095d90474416671d6138e63178c763b6"
     },
     "jf-2017137445957111811": {
       "file": "reading-bank-v1/jf-2017137445957111811.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "4689d0b0c3277bab38d2fc392f7840fdf5926bc9fc29afd3276a6d7965c80bcd"
     },
     "jf-2017137445961306114": {
       "file": "reading-bank-v1/jf-2017137445961306114.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "65efcf6ed253047a5da288764dd3debdbdae74596285963d46e4f89c166745d8"
     },
     "jf-2017137445961306115": {
       "file": "reading-bank-v1/jf-2017137445961306115.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "97529aaf96f44244a996cef0ee62afdd80b5f2f9f9e0c445d2b273060b575f69"
     },
     "jf-2017137445965500417": {
       "file": "reading-bank-v1/jf-2017137445965500417.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "a3d0a9dbc5383c4ddee7d0a7aa6794bdc24c9e6ed2088d4504e0b06cc4a4b2c3"
     },
     "jf-2017137445965500418": {
       "file": "reading-bank-v1/jf-2017137445965500418.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "bab66174d3dda88bf30a193ee8ed7f3d6ed7af7d7f0c3a92affe197cd142a1cd"
     },
     "jf-2017137445969694722": {
       "file": "reading-bank-v1/jf-2017137445969694722.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "ccbbe19fa2c1d8219ff060500e20e00caa6ad3acd9e7751eb3e46ed763eda332"
     },
     "jf-2017137445969694723": {
       "file": "reading-bank-v1/jf-2017137445969694723.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "ba47f034c128e2011a3c709b5c50fd4a317989e22cc1c15defe86eb91c8d67de"
     },
     "jf-2017137445969694724": {
       "file": "reading-bank-v1/jf-2017137445969694724.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "8f5450787ff07cc51b698e7efd4abd0c69df292acc0a968b92acc7205b3b20cb"
     },
     "jf-2017137445973889026": {
       "file": "reading-bank-v1/jf-2017137445973889026.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "299d557560231dc83b2c5f0e4078deac6c12b97f2fac8884095fa41a031c56a3"
     },
     "jf-2017137445973889027": {
       "file": "reading-bank-v1/jf-2017137445973889027.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "d8098bd51fefaa5e6046dc6d123f81b291c3844208bd36ff64e52b4043ca9724"
     },
     "jf-2017137445973889028": {
       "file": "reading-bank-v1/jf-2017137445973889028.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "cfd2da8fbc222c4738146d5ca105c0604049b7f335349a63320b1ebc0de6f3f3"
     },
     "jf-2017137445978083330": {
       "file": "reading-bank-v1/jf-2017137445978083330.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "1421fcab67c8ce2bf7417d21ef5a5a6c7cd5e160b52e108cae2ba9e3c0d9cd36"
     },
     "jf-2017137445978083331": {
       "file": "reading-bank-v1/jf-2017137445978083331.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "354d13feedd92c3ec8629d4934512612a6712e41abe4489e8ad2ca2b205f7569"
     },
     "jf-2017137445978083332": {
       "file": "reading-bank-v1/jf-2017137445978083332.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "5260d98d34b7aca7890d67d227bad3ec416af1058ce82b2c4e1f7a871b9f2d03"
     },
     "jf-2017137445982277633": {
       "file": "reading-bank-v1/jf-2017137445982277633.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "b75f954bc0a4cff87185f793189c78b42332bc1acacc12e80a413ecf9b706c48"
     },
     "jf-2017137445982277634": {
       "file": "reading-bank-v1/jf-2017137445982277634.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "56468cef7c8c2fca89bef6d5cb004c984ef77b0b3f7320f72178c5d79b953753"
     },
     "jf-2017137445982277635": {
       "file": "reading-bank-v1/jf-2017137445982277635.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "66d2c626245807fc3acd0a1cad7d010b67f5668bef4cda4db0bc210c4093202b"
     },
     "jf-2017137445986471937": {
       "file": "reading-bank-v1/jf-2017137445986471937.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "b6194b9c2cf872620f2ddd98651ba87edec9f5109c99aae83a4c0a7edeafb207"
     },
     "jf-2017137445986471938": {
       "file": "reading-bank-v1/jf-2017137445986471938.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "c1ad204b446fb05f59e51402bcee5415fbe78eaa19d9dfff267dca0bf58419e3"
     },
     "jf-2017137445986471939": {
       "file": "reading-bank-v1/jf-2017137445986471939.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "27cf3816f37011ce6cac1f3578c702f83dbb1923819a82b8fef50b810db0180e"
     },
     "jf-2017137445990666241": {
       "file": "reading-bank-v1/jf-2017137445990666241.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "fb55799568d760a97197235f75b770eb4ab4d8adfb36bf3c2812d4ab99a4fc17"
     },
     "jf-2017137445990666242": {
       "file": "reading-bank-v1/jf-2017137445990666242.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "d00ce31cc3a99de08d54339d132d169b93b8471cdb99bf5f52108c72633b3fe6"
     },
     "jf-2017137445990666243": {
       "file": "reading-bank-v1/jf-2017137445990666243.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "5445bdef6ecb246a512a0ab1d8a1455393b229d4b00280ef259d6ea7899ff485"
     },
     "jf-2017137445994860546": {
       "file": "reading-bank-v1/jf-2017137445994860546.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "8b36daa0b3d0039c858d56fdc9708611cf208406c0bda9244789759f8ae6de91"
     },
     "jf-2017137445994860547": {
       "file": "reading-bank-v1/jf-2017137445994860547.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "2d7ece7be013186c4bffe71a2b8e063858f2614fe38d31ea2da6b9fb54ecc884"
     },
     "jf-2017137445994860548": {
       "file": "reading-bank-v1/jf-2017137445994860548.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "ce5abf0c8ad4700308a4a88fecc7d9e5d622b52ee3897d342a3038b721747963"
     },
     "jf-2017137445999054850": {
       "file": "reading-bank-v1/jf-2017137445999054850.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "3dbfbe7fbb2cda3f22fdc4908450666fa94121492cbbabf90b9e3788ebc0d7f7"
     },
     "jf-2017137445999054851": {
       "file": "reading-bank-v1/jf-2017137445999054851.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "4b363b36cf84149e088379b60cb97b3a90407091128d16ee652fc60d99420a7c"
     },
     "jf-2017137445999054852": {
       "file": "reading-bank-v1/jf-2017137445999054852.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "aa45925936a8fdd93ac27a1542660d709e418954529fec265c50ee1cf17746b5"
     },
     "jf-2017137445999054853": {
       "file": "reading-bank-v1/jf-2017137445999054853.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "db5b8f22d32bbef1279b0bb5c45dce1704899541d98f8beb79fe20bd6447f735"
     },
     "jf-2017137446003249153": {
       "file": "reading-bank-v1/jf-2017137446003249153.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "907c66d9111baacd3f888497188ee6fd402792e4862b21c9c9be03537e86a1eb"
     },
     "jf-2017137446003249154": {
       "file": "reading-bank-v1/jf-2017137446003249154.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "ee5360ca59db88a3975a38691bcc7d2882714556103fd8e649ab6d272d91279f"
     },
     "jf-2017137446007443457": {
       "file": "reading-bank-v1/jf-2017137446007443457.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "07b18384f77741d9ac5b40d15409d4f50f77bf9094ca0c77cbbf1fc5ba75edaf"
     },
     "jf-2017137446007443458": {
       "file": "reading-bank-v1/jf-2017137446007443458.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "6c0d1a91285839361f267e7f9447fa4067b3cf1beeaccf6a1ff00a761f6f9eba"
     },
     "jf-2017137446011637762": {
       "file": "reading-bank-v1/jf-2017137446011637762.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "1e9146c8cc601d12bdba80c52fd9694d284e7c33cc908fd1c1af91c2a5537870"
     },
     "jf-2017137446011637763": {
       "file": "reading-bank-v1/jf-2017137446011637763.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "c086835dfe04a4c1ed116ea44199f1fba33ce50930d8ff90f41330a4629c2931"
     },
     "jf-2017137446015832065": {
       "file": "reading-bank-v1/jf-2017137446015832065.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "4f7e715b4dc3772dad6c4fb358ca930ede739af4a0a62546f36199350d98bdd5"
     },
     "jf-2017137446015832066": {
       "file": "reading-bank-v1/jf-2017137446015832066.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "8fbb662cf478aeb3d2da11f562f2c4e376ec44973b8aac21fcf1e811a3e1d0a9"
     },
     "jf-2017137446020026370": {
       "file": "reading-bank-v1/jf-2017137446020026370.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "3449dda7bce808921853430217784dd278bf87cfc9693a3307f26b51ad608c6e"
     },
     "jf-2017137446020026371": {
       "file": "reading-bank-v1/jf-2017137446020026371.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "ed6acdd7782b3129bdce3743992a37590a486fb9f2de596e3b1529a99a1c8588"
     },
     "jf-2017137446024220674": {
       "file": "reading-bank-v1/jf-2017137446024220674.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "183a7d0735a391164dac432ee9a2c3f0caaccabb505bf97296e19d46aedfc3d1"
     },
     "jf-2017137446024220675": {
       "file": "reading-bank-v1/jf-2017137446024220675.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "86a6773aed2cf669128405694d983bfdfcb7cb13fea9605c2aba4fd97989388a"
     },
     "jf-2017137446028414977": {
       "file": "reading-bank-v1/jf-2017137446028414977.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "3f9ad2af5b4874dd2a5b1d9cf9526bebcaa4b8540bc7848ea71c47d2535eea6d"
     },
     "jf-2017137446028414978": {
       "file": "reading-bank-v1/jf-2017137446028414978.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "44ece74186e63498fa818aaf376d22167c9e3e2de14678218e26dfa0165d79e6"
     },
     "jf-2017137446028414979": {
       "file": "reading-bank-v1/jf-2017137446028414979.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "03310f413280b1c03d3233988234288d23fd47e2a561d8322d6d275a9e89b5a1"
     },
     "jf-2018937870721060865": {
       "file": "reading-bank-v1/jf-2018937870721060865.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "d047491387f03575ebbfe1035226c2d3be7fb947c4c96205f2786b7dd88553a9"
     },
     "jf-2018938080192991234": {
       "file": "reading-bank-v1/jf-2018938080192991234.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "64edd912f9aaacfbf185e1a3e0951beb6671ae6aabfcb3fd9cac9dde448fdacb"
     },
     "jf-2018938179899985922": {
       "file": "reading-bank-v1/jf-2018938179899985922.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "806375b35bdeb231617927862415530791a552d7415c90134a089eb527c20b23"
     },
     "jf-2018938319750664193": {
       "file": "reading-bank-v1/jf-2018938319750664193.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "9d11c20f6bdb23ecea309f4ce037e44c70568488b016a488f7093b92128e88e0"
     },
     "jf-2026524802170847233": {
       "file": "reading-bank-v1/jf-2026524802170847233.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "5c17c4d4a22986ea024aa72a3d8ec151d4896e613e6725371c4a536244578a5b"
     },
     "jf-2026536248367742978": {
       "file": "reading-bank-v1/jf-2026536248367742978.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "6fbaa51d384bb54f03387e1e3dce9610ed2162307a0f70499b6dfd559eefdbb3"
     },
     "jf-2026542514917965825": {
       "file": "reading-bank-v1/jf-2026542514917965825.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "c0017e3b106adef8855058968d46bbf3e204e7b2bac45bb5ab189848dea76400"
     },
     "jf-2026548860543401986": {
       "file": "reading-bank-v1/jf-2026548860543401986.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "7372d0c2f9b8df3d237d49b0d8313feec07e676f6168870b4438ff5fbb6e5c6a"
     },
     "jf-2026890821288689666": {
       "file": "reading-bank-v1/jf-2026890821288689666.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "0a4a26c142ced259e1c06126e1d7881cec5251a3477ca5c31f8568682b906034"
     },
     "jf-2026900914650578945": {
       "file": "reading-bank-v1/jf-2026900914650578945.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "587e2894a92eccde6267469f9a98a676b7377b890c0a7ff9d4e3fb1db09cf6c5"
     },
     "jf-2026909542610731010": {
       "file": "reading-bank-v1/jf-2026909542610731010.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "fbdcb4652bd18e6aede402ee0d8266755bc047c2174adb58ff6717db22402a92"
     },
     "jf-2026959793455464449": {
       "file": "reading-bank-v1/jf-2026959793455464449.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "3fde6d3d7b627af724f9a479acdcd8175eafc0fda0571c1799462e614919a6d1"
     },
     "jf-2026968243518406658": {
       "file": "reading-bank-v1/jf-2026968243518406658.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "0e974d3ae6281bd1e1f9f5a469050fffa5524a1057a3fe2c55c93fef982f98b4"
     },
     "jf-2027010525068099585": {
       "file": "reading-bank-v1/jf-2027010525068099585.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "bb5836748b85da76309ab8a86263c27961a6ec97c555497c48360d44a6595039"
     },
     "jf-2027189311877251074": {
       "file": "reading-bank-v1/jf-2027189311877251074.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "16100fd758230defb1acca0b4c1232ddc7ae4a9c904c7f6a13491a02abf79eb6"
     },
     "jf-2027196300808257537": {
       "file": "reading-bank-v1/jf-2027196300808257537.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "42d74114ebf5f1dda315788e7712358248f764c6300120bf518884617673084a"
     },
     "jf-2027200392309866497": {
       "file": "reading-bank-v1/jf-2027200392309866497.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "f899085c2125a2704ffe6b6c72e24ff7e25c8d66c45520412e4d56cc2f1492b5"
     },
     "jf-2027204839308099585": {
       "file": "reading-bank-v1/jf-2027204839308099585.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "4115b29fc1bf55868b19927afce4cdbb2edb58257fb543309166d10f02fd372b"
     },
     "jf-2027211323798552578": {
       "file": "reading-bank-v1/jf-2027211323798552578.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "2db3d7813892f9c14fcbd095f1b363e16601f83e63b09ce3238b1b9bcc01f76b"
     },
     "jf-2027217447373340673": {
       "file": "reading-bank-v1/jf-2027217447373340673.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "01e10f880b3ac4c61221862450bc8ae1a60002853c16757f8128712957bcdef3"
     },
     "jf-2028322598247038978": {
       "file": "reading-bank-v1/jf-2028322598247038978.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "a9b2f4aaf098b5c6dafa7fe71cecd139c00ce1d6e74dbff479919062d4f2fb4c"
     },
     "jf-2029492625222500353": {
       "file": "reading-bank-v1/jf-2029492625222500353.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "d00c1c659b8f685bcdf968ec71712addfd5b864e3c9e78f2599476cc948ac62e"
     },
     "jf-2029529655675551745": {
       "file": "reading-bank-v1/jf-2029529655675551745.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "3bae3a64039f17a625fd3fefdcbafe02fda5f3f95c5117b86777d5ed3ecf31cd"
     },
     "jf-2029534633798500353": {
       "file": "reading-bank-v1/jf-2029534633798500353.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "306ad71207c67332d0553c8cefeeef484d48dc05ab63af7ed17208ef7b3def19"
     },
     "jf-2029905333637971969": {
       "file": "reading-bank-v1/jf-2029905333637971969.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "e6470d3330dc5de099c53ac1301ce6f67bc6ef4a4b0d96c60bf188cd589b385f"
     },
     "jf-2029918118929334273": {
       "file": "reading-bank-v1/jf-2029918118929334273.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "0661056dc4386212720f6a1027b64fcd566aa6e5381f8906cc049091808830ab"
     },
     "jf-2029920343550427137": {
       "file": "reading-bank-v1/jf-2029920343550427137.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "ee9b08ff85f11b55ed421482d85d7a76e622e572fee06c0f16092f48b3499c16"
     },
     "jf-2031539536272130050": {
       "file": "reading-bank-v1/jf-2031539536272130050.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "c5ef0f9079ad590e6e23f9ba031c9b69054ed0da3d3cf0e3216faf2a57559bc2"
     },
     "jf-2031684890984546305": {
       "file": "reading-bank-v1/jf-2031684890984546305.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "39e9d824a1cfbe0f563238483494c3d5228e92c440e1d2b1822f2096041ee5db"
     },
     "jf-2031691395389554689": {
       "file": "reading-bank-v1/jf-2031691395389554689.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "edd7db040efca9bc57f8a5772c57491ff79993ae3bd85a644a98805bca7e9657"
     },
     "jf-2032266857518039041": {
       "file": "reading-bank-v1/jf-2032266857518039041.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "50f6a1b96b648b7047662a1057f9e56f6e27a03e9137ddd4a95c3749593402af"
     },
     "jf-2032286370749841410": {
       "file": "reading-bank-v1/jf-2032286370749841410.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "a584cc17641b06b5f450532706c4f222ef7189b21ac3656215a938045fd1a5de"
     },
     "jf-2032294318268055554": {
       "file": "reading-bank-v1/jf-2032294318268055554.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "257d8b9fd06c48e1eb95ca794758733e99adeb1c8658b3875757a6741297c2a9"
     },
     "jf-2032328898140274690": {
       "file": "reading-bank-v1/jf-2032328898140274690.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "9499a4451a4d2cad44122c51b895aa8c0e53ecc10cfaef68dd554e8dc8819aa9"
     },
     "jf-2032340644712251394": {
       "file": "reading-bank-v1/jf-2032340644712251394.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "475249b4ba497c66a2988fb39500e96d389ed0fa93f3d5383d178ef4bb833850"
     },
     "jf-2032345415636582402": {
       "file": "reading-bank-v1/jf-2032345415636582402.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "8982b20d410f84e54f6a3606c3df8b1a89d0afbd4b575134a610c575ca8718ff"
     },
     "jf-2032350660626317314": {
       "file": "reading-bank-v1/jf-2032350660626317314.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "8306b75fba1cbaf2c543825f01d8331a97e03a635304609dd1b0feab86d8d529"
     },
     "jf-2039214374939889666": {
       "file": "reading-bank-v1/jf-2039214374939889666.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "b0ae0c4199775a8897a35638b081989442bb5dabc37a8654f16bc2d7f29e6cf2"
     },
     "jf-2039222046997188610": {
       "file": "reading-bank-v1/jf-2039222046997188610.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "718d4e04f3cdd84df6718169d0a31c032480525e96d56d7eda7dcaa0faaddf02"
     },
     "jf-2039230812471791618": {
       "file": "reading-bank-v1/jf-2039230812471791618.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "25887b3b53bf42b39a54d82cdb038208f6aa84e3e1135a0bc472a4249301a9e1"
     },
     "jf-2039239871488954370": {
       "file": "reading-bank-v1/jf-2039239871488954370.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "2fdbe9d46f8336b1876bab1387427fb473a9f433e5d4bc3888d8f27a92a931df"
     },
     "jf-2039249304562536450": {
       "file": "reading-bank-v1/jf-2039249304562536450.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "7e58d69ec34d6bc00b9ebe81332a9517c08fe1134284cef107bbe330830c1346"
     },
     "jf-2039255772934279169": {
       "file": "reading-bank-v1/jf-2039255772934279169.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "34b4590b4d1ea9990a964a2b9583f98f155c501db43f55a6e92410d62ec55ef1"
     },
     "jf-2039262733515984898": {
       "file": "reading-bank-v1/jf-2039262733515984898.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "cf7f1f2448c4344207a8cdd92c732bbc3bdea9984a8aadb0c4de3f72179b322e"
     },
     "jf-2048010667774545921": {
       "file": "reading-bank-v1/jf-2048010667774545921.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "cdfa608a4d2c19259f365d298fef3644c288ddf9eb1cf347b20d03b0990ae6c9"
     },
     "jf-2051168670866575362": {
       "file": "reading-bank-v1/jf-2051168670866575362.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "bd8fe31836e89e895124b63ee7d76fa5f81bfa4ded6abee58d520957b607b78d"
     },
     "jf-2051173834394537985": {
       "file": "reading-bank-v1/jf-2051173834394537985.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "b1e6412bd0d42c052cfddbb005f68bb2edacba8927ffdb5a7b240baa5d197025"
     },
     "jf-2051178617000005634": {
       "file": "reading-bank-v1/jf-2051178617000005634.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "5a4a1d2b366ed0e73371043c277c133a6276436f902f361bc1e0c7af3444984c"
     },
     "jf-2051183514571345921": {
       "file": "reading-bank-v1/jf-2051183514571345921.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "f76107b6e4ad80c325afcc3b391946896c92557d6be67adea1ca3ebf46b7a796"
     },
     "jf-2051188830495150082": {
       "file": "reading-bank-v1/jf-2051188830495150082.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "b13215e6369a177a29da234245b86b1543e7ba8f63053bc7f2caf9505ba5ebdd"
     },
     "jf-2051195409483272193": {
       "file": "reading-bank-v1/jf-2051195409483272193.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "70c1d955f32070c0d7e93420a8f381c4a0868de3af3f4464eda8b9e733055ae6"
     },
     "jf-2059138245116624897": {
       "file": "reading-bank-v1/jf-2059138245116624897.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "606090dcc53d2c1ffbbd936684709d558bfdfc4100cd6e90d63843fb87d1cd11"
     },
     "jf-2059562072237735937": {
       "file": "reading-bank-v1/jf-2059562072237735937.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "af724d325364fdd4cb2bc1168c30d2dd647386018dd809935a7836e0848bc4de"
     },
     "jf-2059578887835811842": {
       "file": "reading-bank-v1/jf-2059578887835811842.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "d5b357291ceccb78c98e69e6be92fad9acbfcb872ec0a322b97740824eba76ad"
     },
     "jf-2059586945504837634": {
       "file": "reading-bank-v1/jf-2059586945504837634.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "b7741d51b4571720f23fb146008f0b93f62fd633a1b04a8dad443305399a5b63"
     },
     "jf-2061649466436456450": {
       "file": "reading-bank-v1/jf-2061649466436456450.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "d3e99d2ba579fd9f2380691bd2bfd9b37af87227905643d2a9d13f583f0e0231"
     },
     "jf-2061655211043295234": {
       "file": "reading-bank-v1/jf-2061655211043295234.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "0ede2cf8a4ba976dc8d9119899c2a826824b06f2c4dc2eff5e151a6532d67d01"
     },
     "jf-2061672455014027265": {
       "file": "reading-bank-v1/jf-2061672455014027265.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "0a7ea2529e8d2f7e876a678154edc35d9d4291a7e692a405a6e1af6d16aca6bf"
     },
     "jf-2062787709631512578": {
       "file": "reading-bank-v1/jf-2062787709631512578.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "938df357ef7168f69912b054a966625da149748841feed344946fd768c8317fa"
     },
     "jf-2063871798731182081": {
       "file": "reading-bank-v1/jf-2063871798731182081.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "f1f55518de5eb98690bae95defced8b94635bfd14b7cc753e249850658bc5eeb"
     },
     "jf-2065363082307223553": {
       "file": "reading-bank-v1/jf-2065363082307223553.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "6e41571b81955fcce3a4afc0b2371fa74f24c007c67edd8ccc6fb6301ea40fee"
     },
     "jf-2065384151424483329": {
       "file": "reading-bank-v1/jf-2065384151424483329.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "489b5818c7c3869e70e70b103ed9e1228a1eec9bb81d99c6ff277acf6982ca7a"
     },
     "jf-2067134329310515202": {
       "file": "reading-bank-v1/jf-2067134329310515202.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "b1d6bf445f3ef50b63e10b1de86fa7709985305c428ccdb9e9519ac6a8d614f2"
     },
     "jf-2069378538465759234": {
       "file": "reading-bank-v1/jf-2069378538465759234.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "7a1a9780920d964c44b4d4bd8a9f623842b2292d069c89a3516af4376e00bc53"
     },
     "jf-2069384182220558338": {
       "file": "reading-bank-v1/jf-2069384182220558338.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "ef56b31d52677de4fbad67c2fbbbf43ca2fdc00040c9a18e0d1879e9643b6ea8"
     },
     "jf-2070468321867268097": {
       "file": "reading-bank-v1/jf-2070468321867268097.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "58d6cbe3b882f120ad2d53fd969730da609d6cae26d65f85fc7b485db9210eaa"
     },
     "jf-2070474303930433538": {
       "file": "reading-bank-v1/jf-2070474303930433538.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "3d95f9c31d1bf68b26ce51e310bfd2d67e168cd6982e14e3d4be9404442a9d42"
     },
     "jf-2070479175396425730": {
       "file": "reading-bank-v1/jf-2070479175396425730.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "aff1a382c7e96f2fac42e65550993e1a761551853ccb9fff74b615b1b2983735"
     },
     "jf-2071422589235937282": {
       "file": "reading-bank-v1/jf-2071422589235937282.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "7474ecb778e9223ea2e28bff76484d9b70015e2d85fd9d9f90d64f3a9047afae"
     },
     "jf-2071522493547462658": {
       "file": "reading-bank-v1/jf-2071522493547462658.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "3b5ea9c02929713e4388f0b34a37598420c3f8b8c2982467d41ca8d6e058b2fa"
     },
     "jf-2072342265255268353": {
       "file": "reading-bank-v1/jf-2072342265255268353.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "ba87357405eb77a81733ee30a497807a8eb07b114133a90b009b06603a716b11"
     },
     "jf-2074391885423116290": {
       "file": "reading-bank-v1/jf-2074391885423116290.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "ca624a0542126ac4993bd8d685c1db2449ee3da2a9ca0d2ed70ab0e7f68805e8"
     },
     "jf-2082782761832742914": {
       "file": "reading-bank-v1/jf-2082782761832742914.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "91c5ec053d9586c80e6528daaeb228e9641aa632cd92261a704113042468e0fc"
     },
     "jf-2083032895997394946": {
       "file": "reading-bank-v1/jf-2083032895997394946.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "bdd72ffd688873ab3edbd13573cafb775340f536ac87492070ac8c975846a702"
     },
     "jf-2083537343270141954": {
       "file": "reading-bank-v1/jf-2083537343270141954.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "8d3480111f1b21ca735a06ed6fcf82434a3049eb18043eb8eebe37d797778dbe"
     },
     "jf-2083551950118371329": {
       "file": "reading-bank-v1/jf-2083551950118371329.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "111bd6eec9ae9669aab2d7836a583f3a0c8b0f8b5b5ba812da29b24f809081e9"
     },
     "jf-2083565165720158210": {
       "file": "reading-bank-v1/jf-2083565165720158210.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "2b9e85a658eb5e0b075b3451ff437887d4224f6e99b916ef5e910c76e9d5b817"
     },
     "jf-2083787165939597314": {
       "file": "reading-bank-v1/jf-2083787165939597314.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "b5023fbcd6e7b0c3f4cb0d877344423824b1cecc2f580198a827846a1a49ff75"
     },
     "jf-2083798697532522498": {
       "file": "reading-bank-v1/jf-2083798697532522498.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "f76ccb161e013dedc0401a3abf4c87ecd00d93af45cb1bd770002b864b2fa507"
     },
     "jf-2083812436285652994": {
       "file": "reading-bank-v1/jf-2083812436285652994.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "e032d67e645b0deb593391c56cc404069f9e86ad9a0528d401a10446f4109395"
     },
     "jf-2083874979888824321": {
       "file": "reading-bank-v1/jf-2083874979888824321.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "f9dc2a7c25deef4bb8f975bfa83336cca0f4935188b318567d0014c6ae88c9c6"
     },
     "jf-2083898551881498625": {
       "file": "reading-bank-v1/jf-2083898551881498625.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "ba19c32b5910c0c06607c6cb874336882d94c21c1e7a079d35469cf2197c48f1"
     },
     "jf-2083912679597604866": {
       "file": "reading-bank-v1/jf-2083912679597604866.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "5fa4c754f7663ee1df09516b9803ed7ecc6bc005571e1a00ee3770ae2d33d135"
     },
     "jf-2084114270246207489": {
       "file": "reading-bank-v1/jf-2084114270246207489.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "68c5893079f013685a1b036de21eb71095d7e1588de95c78c991a57bf99d3f23"
     },
     "jf-2084474402910044161": {
       "file": "reading-bank-v1/jf-2084474402910044161.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "8ea5bda7ec4c05e632ed4a4ff5aafdf523d61a30aee48c074b09d4c8067659dd"
     },
     "jf-2084506521724059650": {
       "file": "reading-bank-v1/jf-2084506521724059650.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "af3407f2146a8a98706872eefab681c77ba89a5ff7901a917245ec5044b8b876"
     },
     "jf-2084525421475987457": {
       "file": "reading-bank-v1/jf-2084525421475987457.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "c8c76930e22bc0ece8f69c19dcb19542298a8990ca6db4e62f7c9ae0adc67bba"
     },
     "jf-2086077090558967809": {
       "file": "reading-bank-v1/jf-2086077090558967809.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "823e6cc20af5c4a92b81670f0d5a0f11c75c5501cfb46ce7b54c21ec831381f2"
     },
     "jf-2086794659980967938": {
       "file": "reading-bank-v1/jf-2086794659980967938.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "cac1d4ef05a7842791858a4cb2a1b266ae4e345591d91b9213aafb7b4bf6e1a3"
     },
     "jf-2086991294228434946": {
       "file": "reading-bank-v1/jf-2086991294228434946.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "e2632715fc7bc4317c68512b664343f3c45e49590aa30ffbc02133e99fefabea"
     },
     "jf-2086997082074353666": {
       "file": "reading-bank-v1/jf-2086997082074353666.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "982282d6592a6ca949b778414742204ac7fae7d540daf07b177cad498b4511b0"
     },
     "jf-2087003543655518210": {
       "file": "reading-bank-v1/jf-2087003543655518210.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "bc8edd8b5be6255e091014c620be9f47000344d282bd26a33513d47999e2c452"
     },
     "jf-2087008972141858817": {
       "file": "reading-bank-v1/jf-2087008972141858817.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "d7687c6f11f3bb833e631c597a561755d8148a65ca356624b6fe7ba97f4ce753"
     },
     "jf-2087014491845922818": {
       "file": "reading-bank-v1/jf-2087014491845922818.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "f7b9c74a65cfb6cb8e08050b5ccb31bb0289c7f7952856fcacef1c4a6f5d59fe"
     },
     "jf-2087046753970917377": {
       "file": "reading-bank-v1/jf-2087046753970917377.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "02e8e0881cc3b30bb8edf532ac90f49a80309c42130a4db059ff9f6715e8ef2c"
     },
     "jf-2087054610552426498": {
       "file": "reading-bank-v1/jf-2087054610552426498.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "a4f703229c1bfa95343884de7a85265fb14e869353aa1b05bc21daea28d705cb"
     },
     "jf-2087062522846875649": {
       "file": "reading-bank-v1/jf-2087062522846875649.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "3b23685118093d077c981a083ea8a54a08b026a235b4d6750565ebd541686aa0"
     },
     "jf-2087068130341916673": {
       "file": "reading-bank-v1/jf-2087068130341916673.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "d7469ab58b436c2fbcf2f89d54b7994425dfc77d3c6cca8cdefbf0ec4d9e53e1"
     },
     "jf-2087078060117561345": {
       "file": "reading-bank-v1/jf-2087078060117561345.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "50ff6c2ad6a1884ce2b179ebb9b8b08e32446b178975bba99c2b9a79bf757a40"
     },
     "jf-2087084700397047810": {
       "file": "reading-bank-v1/jf-2087084700397047810.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "31621196f4325f00467f2b6e3c73ef80f2df218a00838e8da32cb1e6273d647c"
     },
     "jf-2087089141217071106": {
       "file": "reading-bank-v1/jf-2087089141217071106.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "dd18035c33bb7336ca1ce553d1912aa7b3726264f9e71cc7729b826b8decf1a9"
     },
     "jf-2087096361312948225": {
       "file": "reading-bank-v1/jf-2087096361312948225.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "d196dc40c08f2bd84fb1d33fc333c2cba726bea642ab9e7bb2a91e19360ff330"
     },
     "jf-2087107859187863554": {
       "file": "reading-bank-v1/jf-2087107859187863554.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "7e66d1cbb06436278459d9ac8cdc916357ba8c928ecaa6890315d58da47a1ec4"
     },
     "jf-2087349250686517249": {
       "file": "reading-bank-v1/jf-2087349250686517249.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "2e3315cb8a168bdb50baa9b41ea9eed865cf10722abad81c8b6394b63221c6b1"
     },
     "jf-2087355455957958658": {
       "file": "reading-bank-v1/jf-2087355455957958658.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "9ad61daa387759d842e1a30d5e57f654ab5f6823214e7759f4ac61cff08b8415"
     },
     "jf-2087361510154764289": {
       "file": "reading-bank-v1/jf-2087361510154764289.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "2e31a87096356947acf5c263abfe98b83b7015fc8c13e28d2e6992947a88bbae"
     },
     "jf-2087367343437578241": {
       "file": "reading-bank-v1/jf-2087367343437578241.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "3cdfce87c4fb44b308c59b91b974ae492f8466b086b34bc51ccc4f5fae0515c1"
     },
     "jf-2087372830757421058": {
       "file": "reading-bank-v1/jf-2087372830757421058.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "46d4bab988ee13581a1c0b957a2b6d4341e20f0b5da4b6e6202b7e3d2701723e"
     },
     "jf-2087378664233172993": {
       "file": "reading-bank-v1/jf-2087378664233172993.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "44f2976424b7b3b864b8f6208cf55770e084e795fd9da38b80a3d9c1b8246dc5"
     },
     "jf-2087426267800993794": {
       "file": "reading-bank-v1/jf-2087426267800993794.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "7b23947e2b31cb0260523c294b55b1abd1e89076b58ca6e4c040175a81dcce1b"
     },
     "jf-2087430533001314305": {
       "file": "reading-bank-v1/jf-2087430533001314305.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "1fc0544a233f5419f6e215bb3814373004c5713afac393b3fc32763f33b4ee82"
     },
     "jf-2087437080242749442": {
       "file": "reading-bank-v1/jf-2087437080242749442.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "db5b0daf8f34c3e13b49c83baeaf8ca69e183a0fd0140cb4557620ebac33ae83"
     },
     "jf-2089255134308139010": {
       "file": "reading-bank-v1/jf-2089255134308139010.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "35042f31e0db88a73a16d4bd1d1955a846f43fcce7872a71a2f2759cd3da089a"
     },
     "jf-2089260572445573122": {
       "file": "reading-bank-v1/jf-2089260572445573122.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "e3f1d7ad0f5b033319da4cd3ab0ca9bc3257717507ef568d59a4d8bb5302cc3c"
     },
     "jf-2089266304784072706": {
       "file": "reading-bank-v1/jf-2089266304784072706.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "b5a4d24a2a15cd93f94e05a8eb6f7dd1ef74cb13318deb569ccf9a92ee262fb7"
     },
     "jf-2093249119968100353": {
       "file": "reading-bank-v1/jf-2093249119968100353.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "871881e7e128fa404c818a6934d0362bcc30e36a623b0fb0c8edbd95d133352a"
     },
     "jf-2094320666641195010": {
       "file": "reading-bank-v1/jf-2094320666641195010.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "88dd291432f3b8852a7f6868027fdc765c39be5d9b1309ee1606d5098b150be9"
     },
     "jf-2094695313828294658": {
       "file": "reading-bank-v1/jf-2094695313828294658.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "d891e47c6dc1d5ade3771461aeac8fca643c9ee2f1303470b4ae334fcac8a97c"
     },
     "jf-2094701427374501889": {
       "file": "reading-bank-v1/jf-2094701427374501889.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "194443ef0c437abecec3364a71f32b9eb00b9f663e483faaeb25f108c5b50e0e"
     },
     "jf-2094705592150601729": {
       "file": "reading-bank-v1/jf-2094705592150601729.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "a292271dfd28247f07215fb8a865499ef6e9def123cf08dbea530535266b876d"
     },
     "jf-2094709849499185154": {
       "file": "reading-bank-v1/jf-2094709849499185154.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "6fe2178025b50b0cf9229c810eae0e4ec9cfd13446be91f234a1a03d22288359"
     },
     "jf-2094715062339579905": {
       "file": "reading-bank-v1/jf-2094715062339579905.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "e9dcac6edeb29a2cab51247c7808ce6bcb992865ba89e3968691257e83e06973"
     },
     "jf-2094727566155395074": {
       "file": "reading-bank-v1/jf-2094727566155395074.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "5836fe036a6c2c236ce61c06ddb16ec02d39231e60da2bb1030f67f05fb28e3b"
     },
     "jf-2094732905663770626": {
       "file": "reading-bank-v1/jf-2094732905663770626.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "26835808fcf69a92e004d3bf75e2c8604bc2fd4aa7132e78ba809992eacb57b8"
     },
     "jf-2094990118005321730": {
       "file": "reading-bank-v1/jf-2094990118005321730.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "191954bcc418b469688f1bc45c5ee2242fad19773fea3f3c99b844207b1f88e6"
     },
     "jf-2098315583738171393": {
       "file": "reading-bank-v1/jf-2098315583738171393.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "cbd9c8b2e02c1ae45d3e46ea693633e8d79a2bc44c79d56b4ccddb57ce781b10"
     },
     "jf-2098329531707379714": {
       "file": "reading-bank-v1/jf-2098329531707379714.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "fe0e1770fc2f67818d504277329148ff7a6d1617fac46f34dd5ab5eef4596c40"
     },
     "jf-2098334757042606082": {
       "file": "reading-bank-v1/jf-2098334757042606082.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "35660c80f0c172a2538b523c6686838a2a41b670b7e006db1ca6b498fecaf8bd"
     },
     "jf-2098339869517500417": {
       "file": "reading-bank-v1/jf-2098339869517500417.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "6753f1b1c59e7b50e0324539671d4b2403f0ca0283a22896bdb8aa02a505a94a"
     },
     "jf-2098344769064357889": {
       "file": "reading-bank-v1/jf-2098344769064357889.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "2938a99e78670f587a251e714e27614a6f934b6d65dcd85643410ba934004edd"
     },
     "jf-2098355588057616386": {
       "file": "reading-bank-v1/jf-2098355588057616386.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "9cc757e1656522b91a22ab6bbd357aa43657fcac917136a637355e79a5a0694d"
     },
     "jf-2098361569789431810": {
       "file": "reading-bank-v1/jf-2098361569789431810.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "79c3ce47e62aa38619677a1ed546461884d13c08ce0f5fe0da6d7312729e810c"
     },
     "jf-2098366997239779330": {
       "file": "reading-bank-v1/jf-2098366997239779330.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "dbf50b3777414751339093fe0c2eca29a9deee4801acb2b3abd0a6fb671ce334"
     },
     "jf-2098373241165926401": {
       "file": "reading-bank-v1/jf-2098373241165926401.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "0fe80a8d242c57c2b931e5a3cb7de77008dc1b88ffdb1c5c542f8175bcc28e54"
     },
     "jf-2100895426585563138": {
       "file": "reading-bank-v1/jf-2100895426585563138.json",
-      "partIndex": 0
+      "partIndex": 0,
+      "examSha256": "aa578b76fe2e5ecd8b835a7eef44db47bdb6a13379ba440eaa3282395569fd80"
+    },
+    "jf-2102627642185388033": {
+      "kind": "unified-jiufen",
+      "documentId": "aux:jiufen-2102627642185388033-2102622881746817025",
+      "source": "https://www.9fnnn.com/api/practice/v1/units/2102627642185388033/exam",
+      "bodySha256": "8a79f57b84678f09c7974558d55b9a73eea23cad018a8e48d47578a3a6bb5b2f",
+      "examSha256": "71c314e11872768529e5ee5408e78721e5f77db0326357bf5243b420137ff30b"
+    },
+    "jf-2102653806102745089": {
+      "kind": "jiufen-archive",
+      "file": "exams/reading-2102653806102745089.json",
+      "sha256": "617d3d93a83dac3059c566432deacf7478102eefc76db5828eb43300fc3ce22b",
+      "partIndex": 0,
+      "examSha256": "60c5864b316152ff1b9b8a1fdbe971fa538be042cacc003f47a580fdd1f74197"
+    },
+    "jf-2102676193108070401": {
+      "kind": "jiufen-archive",
+      "file": "exams/reading-2102676193108070401.json",
+      "sha256": "39f69693ccabcec7061d6e4d6faeeb57ac3f17902aebc9b15ddc448f602fa36b",
+      "partIndex": 0,
+      "examSha256": "bf7e17d835a3ce8936e16a34531555a2208325575b8bdcc130aac0651e6a523e"
+    },
+    "jf-2102715008296194050": {
+      "kind": "jiufen-archive",
+      "file": "exams/reading-2102715008296194050.json",
+      "sha256": "71b625636625a2346c9bdf79188ae7e66cfbe95ed5b7890cb8671cc39dfc62bf",
+      "partIndex": 0,
+      "examSha256": "86db312e01697d6cfb53e880c0f6a4a07d7e62ac1658e68800a62397d5be5834"
+    },
+    "jf-2104456787542487042": {
+      "kind": "jiufen-archive",
+      "file": "exams/reading-2104456787542487042.json",
+      "sha256": "720ebc0198848222aee314903c7109b6dff40ad4753b54df2671d7afaa50b418",
+      "partIndex": 0,
+      "examSha256": "4984ddb76cf0371da35e00e6f732933a7dbcfdc90b2681081cbe1422826e0851"
+    },
+    "jf-2105522216008499202": {
+      "kind": "jiufen-archive",
+      "file": "exams/reading-2105522216008499202.json",
+      "sha256": "cb7eb9af496324cafc5eb78abe20cc65a97fe68c1baa5211912a3dc776837e45",
+      "partIndex": 0,
+      "examSha256": "5136d29abea6791db46e5f7bfccb5ad44a3273576cdfa68ae2b86ac4f8ec5e07"
+    },
+    "jf-2105526924538363905": {
+      "kind": "unified-jiufen",
+      "documentId": "aux:jiufen-2105526924538363905-2105523212730318850",
+      "source": "https://www.9fnnn.com/api/practice/v1/units/2105526924538363905/exam",
+      "bodySha256": "173a8c64549f74e9368e3ab350fc0648dbb44b30e21b8b02d0bf1f1ce94e335a",
+      "examSha256": "d477893d2456bf4cd226278ba7a013d813e4ec46912fa897aafebc5602eb40f2"
+    },
+    "jf-2105532909231357954": {
+      "kind": "unified-jiufen",
+      "documentId": "aux:jiufen-2105532909231357954-2105528090429046786",
+      "source": "https://www.9fnnn.com/api/practice/v1/units/2105532909231357954/exam",
+      "bodySha256": "9431bfa7859721119626cb9553a4aa2bf788d2b8da739d30ea4f50cf17aafca9",
+      "examSha256": "ef4c8f396a1dfbae6d737848f273fb96d555602a7b33c0c6e85c9e72fa465d2d"
+    },
+    "jf-2105548009325543425": {
+      "kind": "jiufen-archive",
+      "file": "exams/reading-2105548009325543425.json",
+      "sha256": "b0d9cced5ffe6ea1ba512b0db195028f0c97abb6253e7a8a2ede43a4c576a12d",
+      "partIndex": 0,
+      "examSha256": "5cfd222d3108ce0dfbb7fd76cedd7597a17c91e6c6ef1053ccc5dd8d02393b43"
+    },
+    "jf-2111311369702809601": {
+      "kind": "unified-jiufen",
+      "documentId": "aux:jiufen-2111311369702809601-2111307391137030146",
+      "source": "https://www.9fnnn.com/api/practice/v1/units/2111311369702809601/exam",
+      "bodySha256": "390a6137c8e79f18f3795e1978a8add0627b6494ed586238218c757a28b09ef7",
+      "examSha256": "7cc2eb1bd6cdbb3cd20d746b4fab4c1394f176d0351a1d84b8eeb88a98633dca"
+    },
+    "jf-2112099165112225793": {
+      "kind": "unified-jiufen",
+      "documentId": "aux:jiufen-2112099165112225793-2112095085727961089",
+      "source": "https://www.9fnnn.com/api/practice/v1/units/2112099165112225793/exam",
+      "bodySha256": "ebe0228e71bef38de082a912c34e6f5a38687f207104da5c06c223fbe98293ba",
+      "examSha256": "5eef86e8df79ce525cff6a638eb1f9e3063334437f03f70a8bcd4b50b4dedd3f"
+    },
+    "jf-2112112486712463362": {
+      "kind": "unified-jiufen",
+      "documentId": "aux:jiufen-2112112486712463362-2112108577960873985",
+      "source": "https://www.9fnnn.com/api/practice/v1/units/2112112486712463362/exam",
+      "bodySha256": "9217950c0b3440e968224cec3902c12958062c6a2f9842ce5ddc356983eb58ec",
+      "examSha256": "2009d30d88324ff42260ac5a661958fcc8510bcca1e67bd08e3a326d1b67bfce"
+    },
+    "jf-2119643278732689410": {
+      "kind": "jiufen-archive",
+      "file": "exams/reading-2119643278732689410.json",
+      "sha256": "e9611e24c8b8be2f1edef2c70cf80f7b939445a7bde324d1431bba32a2085f9b",
+      "partIndex": 0,
+      "examSha256": "05970fbbfe15689cb41f7c1f493eb95d3c6771a7f02796c195a3872594b37373"
+    },
+    "jf-2122295170507505665": {
+      "kind": "unified-jiufen",
+      "documentId": "aux:jiufen-2122295170507505665-2122287337535733762",
+      "source": "https://www.9fnnn.com/api/practice/v1/units/2122295170507505665/exam",
+      "bodySha256": "b61bc58c711c47ab2b2274ac4411b8d17361033d283bf7d9c27a1ae89c593527",
+      "examSha256": "d0b262295a20da8f18ed5f348aa9a36911b014b5bb9f80df85ffe93383492a13"
+    },
+    "jf-2123304200256397314": {
+      "kind": "jiufen-archive",
+      "file": "exams/reading-2123304200256397314.json",
+      "sha256": "06285a0679e040057a0d77deceb5f9cd3863fb38379c80f52fc5fde2c53bb6d0",
+      "partIndex": 0,
+      "examSha256": "2c6bbf9c658983ab7264da565b5f8b7711935fd35c4a8cb467cb7ffd1a507db1"
+    },
+    "jf-2123322346904264706": {
+      "kind": "jiufen-archive",
+      "file": "exams/reading-2123322346904264706.json",
+      "sha256": "fba5600751d5cc4a3883b394cafdd298d94f327d3f1aae2f72837debefa584b3",
+      "partIndex": 0,
+      "examSha256": "d4e9c53d3fc24a175f4c9c94309bb27e446588e92e5f71221874e2477662434e"
+    },
+    "jf-2127268117185896450": {
+      "kind": "unified-jiufen",
+      "documentId": "aux:jiufen-2127268117185896450-2127263957887557634",
+      "source": "https://www.9fnnn.com/api/practice/v1/units/2127268117185896450/exam",
+      "bodySha256": "931cd76e44844e288e85a2a82a9d2dbf6b720185cd3e3ea396a4f61ba1747970",
+      "examSha256": "782e8526b1e430033ed88f45f19c7e7357a21d08ec3027ba723b7bb474228d53"
+    },
+    "jf-2127747582147997698": {
+      "kind": "unified-jiufen",
+      "documentId": "aux:jiufen-2127747582147997698-2127729776622874625",
+      "source": "https://www.9fnnn.com/api/practice/v1/units/2127747582147997698/exam",
+      "bodySha256": "155c66948433da9879ccb39a7b5c420e1b3d6e480f3d0b425a0b0b30890597a3",
+      "examSha256": "31ea87c2fe99fb22d6c7434c79dcbf0dd52b5590087c9648846d7a1761d783df"
     }
+  },
+  "jiufenHighFrequency": {
+    "observedAt": "2026-12-12T16:42:53+08:00",
+    "sourceSha256": "3433de97d1cda44311ebdd34711b01a627cb696a20ce6d418071103a0c00819c",
+    "supplementsAdded": 9
   }
 }

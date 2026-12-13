@@ -1,0 +1,598 @@
+{
+  "sources": {
+    "math": {
+      "title": "MIT 18.06 · Linear Algebra",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/pages/video-lectures/"
+    },
+    "mechanics": {
+      "title": "MIT 2.001 · Mechanics & Materials I",
+      "url": "https://ocw.mit.edu/courses/2-001-mechanics-materials-i-fall-2006/pages/lecture-notes/"
+    },
+    "electrical": {
+      "title": "MIT 6.002 · Circuits and Electronics",
+      "url": "https://ocw.mit.edu/courses/6-002-circuits-and-electronics-spring-2007/pages/lecture-notes/"
+    },
+    "chemistry": {
+      "title": "OpenStax · Chemistry 2e",
+      "url": "https://openstax.org/details/books/chemistry-2e"
+    }
+  },
+  "cards": [
+    {
+      "id": "vector",
+      "field": "math",
+      "term": "vector",
+      "zh": "向量",
+      "definition": "在力学中，用大小和方向共同描述力、位移等量。",
+      "example": "A force vector points along the cable and has a magnitude of 20 N.",
+      "translation": "力向量沿缆绳方向，大小为 20 牛顿。"
+    },
+    {
+      "id": "free-body-diagram",
+      "field": "mechanics",
+      "term": "free-body diagram",
+      "zh": "受力图",
+      "definition": "把研究对象单独画出，用箭头标出作用在它上面的外力。",
+      "example": "Draw a free-body diagram of the stationary hanging lamp before writing the equilibrium equations.",
+      "translation": "先画出静止吊灯的受力图，再列平衡方程。"
+    },
+    {
+      "id": "current",
+      "field": "electrical",
+      "term": "current",
+      "zh": "电流",
+      "definition": "通过某个截面的电荷量随时间的变化率，单位是安培。",
+      "example": "A steady current of 2 A carries 6 C of charge past the sensor in three seconds.",
+      "translation": "2 安培的恒定电流在三秒内使 6 库仑电荷通过传感器所在的截面。"
+    },
+    {
+      "id": "ion",
+      "field": "chemistry",
+      "term": "ion",
+      "zh": "离子",
+      "definition": "带净电荷的原子或原子团。",
+      "example": "A sodium ion carries one positive elementary charge through the solution.",
+      "translation": "一个钠离子携带一个正的元电荷在溶液中移动。"
+    },
+    {
+      "id": "component",
+      "field": "math",
+      "term": "component",
+      "zh": "分量",
+      "definition": "向量在给定坐标系中沿某个坐标轴的有符号数值。",
+      "example": "The horizontal component of a 10 N force at 60° above the horizontal is 5 N.",
+      "translation": "一个与水平正方向成 60° 角的 10 牛顿力，其水平分量为 5 牛顿。"
+    },
+    {
+      "id": "tension",
+      "field": "mechanics",
+      "term": "tension",
+      "zh": "张力",
+      "definition": "绳、索或杆件受拉时，沿其长度方向传递的拉力。",
+      "example": "Two vertical cables share the 80 N load equally, so the tension in each cable is 40 N.",
+      "translation": "两根竖直缆绳均分 80 牛顿的载荷，每根的张力为 40 牛顿。"
+    },
+    {
+      "id": "voltage",
+      "field": "electrical",
+      "term": "voltage",
+      "zh": "电压",
+      "definition": "两点间的电势差，反映单位电荷对应的电势能差。",
+      "example": "The voltmeter measures the voltage across the motor while it is running.",
+      "translation": "电机运转时，电压表测量它两端的电压。"
+    },
+    {
+      "id": "electrolyte",
+      "field": "chemistry",
+      "term": "electrolyte",
+      "zh": "电解质",
+      "definition": "溶解于适当溶剂或熔融时能产生可移动离子的物质。",
+      "example": "Dissolved sodium chloride acts as an electrolyte because its ions can move through the water.",
+      "translation": "溶解的氯化钠能起电解质的作用，因为它的离子可以在水中移动。"
+    },
+    {
+      "id": "scalar",
+      "field": "math",
+      "term": "scalar",
+      "zh": "标量",
+      "definition": "用一个数值描述的量；物理标量通常还带有单位。",
+      "example": "Temperature is a scalar, so a single reading in kelvins describes the temperature at the probe.",
+      "translation": "温度是标量，因此一个以开尔文表示的读数就能描述探头所在位置的温度。"
+    },
+    {
+      "id": "displacement",
+      "field": "mechanics",
+      "term": "displacement",
+      "zh": "位移",
+      "definition": "从初始位置指向最终位置的向量。",
+      "example": "The carriage moves 8 mm right and then 3 mm left, giving a net displacement of 5 mm to the right.",
+      "translation": "滑台先向右移动 8 毫米，再向左移动 3 毫米，净位移为向右 5 毫米。"
+    },
+    {
+      "id": "resistance",
+      "field": "electrical",
+      "term": "resistance",
+      "zh": "电阻",
+      "definition": "对欧姆元件，元件两端电压与通过它的电流之比，单位是欧姆。",
+      "example": "At 6 V and 0.2 A, the heater has a resistance of 30 Ω at its operating temperature.",
+      "translation": "加热器两端电压为 6 伏、电流为 0.2 安培时，它在该工作温度下的电阻为 30 欧姆。"
+    },
+    {
+      "id": "solute",
+      "field": "chemistry",
+      "term": "solute",
+      "zh": "溶质",
+      "definition": "溶液中溶解在溶剂里的组分。",
+      "example": "In a salt solution used to test the probe, sodium chloride is the solute.",
+      "translation": "在用于测试探头的盐溶液中，氯化钠是溶质。"
+    },
+    {
+      "id": "coefficient",
+      "field": "math",
+      "term": "coefficient",
+      "zh": "系数",
+      "definition": "式子中乘在变量或某一项前的数。",
+      "example": "In the calibration equation V = 0.02T + 0.5, the coefficient of T is 0.02.",
+      "translation": "在标定方程 V = 0.02T + 0.5 中，T 的系数是 0.02。"
+    },
+    {
+      "id": "stiffness",
+      "field": "mechanics",
+      "term": "stiffness",
+      "zh": "刚度",
+      "definition": "对线性弹簧，弹力变化量与对应伸长量变化的比值。",
+      "example": "A spring with a stiffness of 200 N/m extends by 0.01 m under an additional 2 N load.",
+      "translation": "刚度为 200 牛顿每米的线性弹簧在载荷增加 2 牛顿时伸长 0.01 米。"
+    },
+    {
+      "id": "resistor",
+      "field": "electrical",
+      "term": "resistor",
+      "zh": "电阻器",
+      "definition": "提供给定电阻的电路元件。",
+      "example": "A 1 kΩ resistor across a 5 V supply draws a current of 5 mA.",
+      "translation": "把一个 1 千欧的电阻器接在 5 伏电源两端，通过它的电流为 5 毫安。"
+    },
+    {
+      "id": "solvent",
+      "field": "chemistry",
+      "term": "solvent",
+      "zh": "溶剂",
+      "definition": "溶液中起溶解介质作用的组分。",
+      "example": "Water is the solvent in the salt solution surrounding the two electrodes.",
+      "translation": "在两根电极周围的盐溶液中，水是溶剂。"
+    },
+    {
+      "id": "linear-equation",
+      "field": "math",
+      "term": "linear equation",
+      "zh": "线性方程",
+      "definition": "各未知量以一次项出现，各项分别乘以给定系数的方程。",
+      "example": "For a fixed resistance R, the relation V = RI is a linear equation in V and I.",
+      "translation": "当电阻 R 固定时，关系式 V = RI 是关于 V 和 I 的线性方程。"
+    },
+    {
+      "id": "torque",
+      "field": "mechanics",
+      "term": "torque",
+      "zh": "力矩；转矩",
+      "definition": "描述力绕某点或某轴使物体转动的作用。",
+      "example": "A 10 N force applied at right angles to a 0.20 m lever arm produces a torque of 2 N·m.",
+      "translation": "在 0.20 米的力臂末端垂直施加 10 牛顿的力，产生 2 牛顿米的力矩。"
+    },
+    {
+      "id": "node",
+      "field": "electrical",
+      "term": "node",
+      "zh": "节点",
+      "definition": "在集总电路模型中，由理想导线直接相连、具有同一电势的一组点。",
+      "example": "At the top node, a 6 mA current splits into branches carrying 2 mA and 4 mA.",
+      "translation": "在上方节点，6 毫安的电流分为两路，分别为 2 毫安和 4 毫安。"
+    },
+    {
+      "id": "mole",
+      "field": "chemistry",
+      "term": "mole",
+      "zh": "摩尔",
+      "definition": "物质的量的单位，计量时需指明所数的粒子或化学式单元。",
+      "example": "One mole of water molecules contains two moles of hydrogen atoms.",
+      "translation": "一摩尔水分子含有两摩尔氢原子。"
+    },
+    {
+      "id": "matrix",
+      "field": "math",
+      "term": "matrix",
+      "zh": "矩阵",
+      "definition": "把数或其他元素按行和列排成的长方形阵列。",
+      "example": "Each row of the matrix contains the coefficients of one circuit equation.",
+      "translation": "矩阵的每一行包含一个电路方程的各个系数。"
+    },
+    {
+      "id": "equilibrium",
+      "field": "mechanics",
+      "term": "equilibrium",
+      "zh": "平衡",
+      "definition": "在刚体静力学中，合外力和合外力矩都为零的状态。",
+      "example": "For the stationary beam to remain in equilibrium, the supports must balance both the load and its turning effect.",
+      "translation": "要使静止的横梁保持平衡，支座须同时平衡载荷及载荷产生的力矩。"
+    },
+    {
+      "id": "branch",
+      "field": "electrical",
+      "term": "branch",
+      "zh": "支路",
+      "definition": "电路中连接两个节点的一条通路，其中可以包含一个或多个元件。",
+      "example": "Opening the switch disconnects the motor branch while the indicator lamp stays on.",
+      "translation": "断开开关后，电机所在的支路被切断，指示灯仍然亮着。"
+    },
+    {
+      "id": "molar-mass",
+      "field": "chemistry",
+      "term": "molar mass",
+      "zh": "摩尔质量",
+      "definition": "物质的质量除以其物质的量，常用单位为克每摩尔。",
+      "example": "Using a molar mass of 18.0 g/mol, 9.0 g of water corresponds to 0.50 mol.",
+      "translation": "按 18.0 克每摩尔的摩尔质量计算，9.0 克水对应 0.50 摩尔。"
+    },
+    {
+      "id": "linear-system",
+      "field": "math",
+      "term": "linear system",
+      "zh": "线性方程组",
+      "definition": "需要由同一组未知量同时满足的多个线性方程。",
+      "example": "The three unknown support forces can be found by solving the linear system.",
+      "translation": "解这个线性方程组可以求出三个未知的支承力。"
+    },
+    {
+      "id": "reaction-force",
+      "field": "mechanics",
+      "term": "reaction force",
+      "zh": "约束反力；支反力",
+      "definition": "支座或约束为限制物体运动而施加的力。",
+      "example": "The upward reaction force at the support increases when a weight is placed near it.",
+      "translation": "在靠近支座的位置放置重物后，支座处向上的支反力增大。"
+    },
+    {
+      "id": "series-connection",
+      "field": "electrical",
+      "term": "series connection",
+      "zh": "串联",
+      "definition": "元件首尾相接，且它们之间没有分流支路，因而流过相同的电流。",
+      "example": "In a series connection, the same current flows through the sensor and the resistor.",
+      "translation": "在串联电路中，流过传感器与电阻器的电流相同。"
+    },
+    {
+      "id": "molarity",
+      "field": "chemistry",
+      "term": "molarity",
+      "zh": "物质的量浓度",
+      "definition": "溶质的物质的量除以溶液体积，常用单位为摩尔每升。",
+      "example": "A solution containing 0.10 mol of solute in a final volume of 0.50 L has a molarity of 0.20 mol/L.",
+      "translation": "溶液含 0.10 摩尔溶质，最终体积为 0.50 升，其物质的量浓度为 0.20 摩尔每升。"
+    },
+    {
+      "id": "rank",
+      "field": "math",
+      "term": "rank",
+      "zh": "秩",
+      "definition": "矩阵中线性无关的列的最大数目，也等于线性无关的行的最大数目。",
+      "example": "The two identical sensor equations give a coefficient matrix of rank one, provided their coefficient row is nonzero.",
+      "translation": "两条相同的传感器方程给出的系数矩阵，在系数行非零时秩为一。"
+    },
+    {
+      "id": "stress",
+      "field": "mechanics",
+      "term": "stress",
+      "zh": "应力",
+      "definition": "材料内部单位面积上传递的力，常用单位是帕斯卡。",
+      "example": "A tensile load of 100 N distributed uniformly over 20 mm² gives a normal stress of 5 MPa.",
+      "translation": "100 牛顿的拉力均匀分布在 20 平方毫米的截面上，产生 5 兆帕的正应力。"
+    },
+    {
+      "id": "parallel-connection",
+      "field": "electrical",
+      "term": "parallel connection",
+      "zh": "并联",
+      "definition": "若干支路接在同一对节点之间，各支路两端电压相同。",
+      "example": "A parallel connection places the voltmeter across the same two nodes as the resistor.",
+      "translation": "并联时，电压表接在与电阻器相同的两个节点之间。"
+    },
+    {
+      "id": "dilution",
+      "field": "chemistry",
+      "term": "dilution",
+      "zh": "稀释",
+      "definition": "通过加入溶剂降低溶液中溶质浓度的过程。",
+      "example": "During dilution from 100 mL to 200 mL, the concentration halves if the amount of solute stays constant.",
+      "translation": "稀释时，若溶质的物质的量保持恒定，溶液体积从 100 毫升增至 200 毫升，浓度就减半。"
+    },
+    {
+      "id": "dot-product",
+      "field": "math",
+      "term": "dot product",
+      "zh": "点积；数量积",
+      "definition": "在标准正交坐标系中，两个实向量对应分量的乘积之和，结果是标量。",
+      "example": "For a constant force, the dot product of force and displacement gives the work done by the force.",
+      "translation": "当力恒定时，力与位移的点积给出这个力所做的功。"
+    },
+    {
+      "id": "strain",
+      "field": "mechanics",
+      "term": "strain",
+      "zh": "应变",
+      "definition": "描述相对变形的量；轴向工程应变为长度变化量除以原长。",
+      "example": "A 100 mm specimen that stretches by 0.2 mm has an axial strain of 0.002.",
+      "translation": "一个原长 100 毫米的试样伸长 0.2 毫米，其轴向应变为 0.002。"
+    },
+    {
+      "id": "power",
+      "field": "electrical",
+      "term": "power",
+      "zh": "功率",
+      "definition": "单位时间内传递或转化的能量，单位是瓦特。",
+      "example": "A resistor with 12 V across it and 0.5 A through it dissipates 6 W of power.",
+      "translation": "电阻器两端电压为 12 伏、通过的电流为 0.5 安培时，耗散功率为 6 瓦。"
+    },
+    {
+      "id": "reactant",
+      "field": "chemistry",
+      "term": "reactant",
+      "zh": "反应物",
+      "definition": "化学反应开始时参与转化的物质。",
+      "example": "In the reaction between iron and oxygen, iron is a reactant that becomes part of the oxide.",
+      "translation": "铁与氧气反应时，铁是反应物，随后成为氧化物的组成部分。"
+    },
+    {
+      "id": "unit-vector",
+      "field": "math",
+      "term": "unit vector",
+      "zh": "单位向量",
+      "definition": "长度为一的向量，常用来单独表示方向。",
+      "example": "Multiply the unit vector along the cable by 40 N to obtain the tension vector.",
+      "translation": "用沿缆绳方向的单位向量乘以 40 牛顿，就得到张力向量。"
+    },
+    {
+      "id": "cross-sectional-area",
+      "field": "mechanics",
+      "term": "cross-sectional area",
+      "zh": "横截面积",
+      "definition": "垂直于构件纵轴所截得的截面面积。",
+      "example": "Doubling the cross-sectional area of a rod halves its average axial stress under the same tensile load.",
+      "translation": "杆承受相同拉伸载荷时，横截面积加倍，其平均轴向应力减半。"
+    },
+    {
+      "id": "capacitance",
+      "field": "electrical",
+      "term": "capacitance",
+      "zh": "电容",
+      "definition": "在线性模型中，电容器一个极板上的电荷量与两端电压之比。",
+      "example": "A capacitor with a capacitance of 10 µF stores 50 µC of charge on its positive plate at 5 V.",
+      "translation": "一个电容为 10 微法的电容器在 5 伏电压下，其正极板带有 50 微库仑电荷。"
+    },
+    {
+      "id": "product",
+      "field": "chemistry",
+      "term": "product",
+      "zh": "生成物",
+      "definition": "由反应物经过化学反应形成的物质。",
+      "example": "Copper oxide is a product when copper reacts with oxygen.",
+      "translation": "铜与氧气反应时，氧化铜是一种生成物。"
+    },
+    {
+      "id": "basis",
+      "field": "math",
+      "term": "basis",
+      "zh": "基；基底",
+      "definition": "一组既线性无关又能张成整个向量空间的向量。",
+      "example": "The horizontal and vertical unit vectors form a basis for describing motion in the plane.",
+      "translation": "水平和竖直方向的单位向量构成一组基，可以用来描述平面内的运动。"
+    },
+    {
+      "id": "deflection",
+      "field": "mechanics",
+      "term": "deflection",
+      "zh": "挠度",
+      "definition": "梁等构件受力后，相对原位置产生的横向位移。",
+      "example": "The displacement sensor records the downward deflection at the midpoint of the beam.",
+      "translation": "位移传感器记录横梁中点向下的挠度。"
+    },
+    {
+      "id": "capacitor",
+      "field": "electrical",
+      "term": "capacitor",
+      "zh": "电容器",
+      "definition": "利用电场储存能量的电路元件。",
+      "example": "The voltage across the capacitor rises as charge accumulates on its plates.",
+      "translation": "随着电荷在极板上积累，电容器两端的电压升高。"
+    },
+    {
+      "id": "stoichiometry",
+      "field": "chemistry",
+      "term": "stoichiometry",
+      "zh": "化学计量学",
+      "definition": "用配平的反应方程式研究反应物与生成物之间的数量关系。",
+      "example": "The stoichiometry of water formation requires two moles of hydrogen gas for each mole of oxygen gas consumed.",
+      "translation": "按生成水的化学计量关系，每消耗一摩尔氧气，就需要两摩尔氢气。"
+    },
+    {
+      "id": "linear-combination",
+      "field": "math",
+      "term": "linear combination",
+      "zh": "线性组合",
+      "definition": "把若干向量分别乘以标量后相加得到的向量。",
+      "example": "In a planar model, the resultant load is a linear combination of the horizontal and vertical unit vectors.",
+      "translation": "在平面模型中，合载荷可以表示为水平和竖直单位向量的线性组合。"
+    },
+    {
+      "id": "shear-force",
+      "field": "mechanics",
+      "term": "shear force",
+      "zh": "剪力",
+      "definition": "截面内平行于截面、使截面两侧材料相对滑移的内力分量。",
+      "example": "A transverse load on the beam produces a shear force at the section beside the support.",
+      "translation": "横梁受到横向载荷时，支座旁的截面上会产生剪力。"
+    },
+    {
+      "id": "inductor",
+      "field": "electrical",
+      "term": "inductor",
+      "zh": "电感器",
+      "definition": "利用磁场储存能量的电路元件。",
+      "example": "The current in an ideal inductor changes gradually when a constant finite voltage is applied.",
+      "translation": "在理想电感器两端施加恒定的有限电压时，其电流连续变化。"
+    },
+    {
+      "id": "oxidation",
+      "field": "chemistry",
+      "term": "oxidation",
+      "zh": "氧化",
+      "definition": "物种失去电子或其中某元素氧化数升高的过程。",
+      "example": "When a copper atom becomes a Cu²⁺ ion, it loses two electrons and undergoes oxidation.",
+      "translation": "铜原子变成 Cu²⁺ 离子时失去两个电子，发生氧化。"
+    },
+    {
+      "id": "determinant",
+      "field": "math",
+      "term": "determinant",
+      "zh": "行列式",
+      "definition": "方阵对应的标量；它的绝对值描述该矩阵对面积或体积的缩放倍数。",
+      "example": "A two-dimensional scaling matrix with diagonal entries 2 and 3 has a determinant of 6.",
+      "translation": "一个对角元为 2 和 3 的二维对角缩放矩阵，其行列式为 6。"
+    },
+    {
+      "id": "bending-moment",
+      "field": "mechanics",
+      "term": "bending moment",
+      "zh": "弯矩",
+      "definition": "构件截面上导致构件弯曲的内力矩。",
+      "example": "For a cantilever with a downward tip load, the bending moment is greatest in magnitude at the fixed end.",
+      "translation": "悬臂梁的自由端有向下集中力时，弯矩的绝对值在固定端最大。"
+    },
+    {
+      "id": "inductance",
+      "field": "electrical",
+      "term": "inductance",
+      "zh": "电感",
+      "definition": "在线性电感模型中，电压与电流变化率之间的比例系数，单位是亨利。",
+      "example": "With the passive sign convention, a coil of inductance 0.2 H has 1 V across it when its current rises at 5 A/s.",
+      "translation": "按关联参考方向，电感为 0.2 亨利的线圈中电流以每秒 5 安培的速率增加时，线圈两端电压为 1 伏。"
+    },
+    {
+      "id": "reduction",
+      "field": "chemistry",
+      "term": "reduction",
+      "zh": "还原",
+      "definition": "物种得到电子或其中某元素氧化数降低的过程。",
+      "example": "A Cu²⁺ ion gains two electrons during reduction to metallic copper.",
+      "translation": "Cu²⁺ 离子被还原成金属铜时得到两个电子。"
+    },
+    {
+      "id": "eigenvalue",
+      "field": "math",
+      "term": "eigenvalue",
+      "zh": "特征值",
+      "definition": "对给定矩阵，使它作用在某个非零向量上相当于把该向量乘以这个数的标量。",
+      "example": "The diagonal matrix with entries 2 and 3 has 2 as an eigenvalue because it doubles the first coordinate vector.",
+      "translation": "对角元为 2 和 3 的对角矩阵把第一个坐标基向量放大为原来的两倍，因此 2 是它的一个特征值。"
+    },
+    {
+      "id": "youngs-modulus",
+      "field": "mechanics",
+      "term": "Young's modulus",
+      "zh": "杨氏模量",
+      "definition": "在线弹性单轴受力范围内，轴向正应力与轴向应变的比值。",
+      "example": "Two rods of equal dimensions carry the same tensile load. The rod with the larger Young's modulus stretches less in the linear elastic range.",
+      "translation": "两根尺寸相同的杆承受相同拉力。在线弹性范围内，杨氏模量较大的杆伸长较少。"
+    },
+    {
+      "id": "time-constant",
+      "field": "electrical",
+      "term": "time constant",
+      "zh": "时间常数",
+      "definition": "对一阶电路，量度暂态变化快慢的时间参数；简单 RC 电路中等于电阻与电容的乘积。",
+      "example": "A 10 kΩ resistor and a 100 µF capacitor give a time constant of one second in a simple series RC circuit.",
+      "translation": "在简单的串联 RC 电路中，10 千欧的电阻器与 100 微法的电容器对应 1 秒的时间常数。"
+    },
+    {
+      "id": "electrode",
+      "field": "chemistry",
+      "term": "electrode",
+      "zh": "电极",
+      "definition": "与电解质接触并参与电荷传递的电子导体。",
+      "example": "Electrons flow through the metal electrode while ions carry charge through the solution.",
+      "translation": "电子在金属电极中流动，离子在溶液中传递电荷。"
+    },
+    {
+      "id": "eigenvector",
+      "field": "math",
+      "term": "eigenvector",
+      "zh": "特征向量",
+      "definition": "矩阵作用后得到原向量某个标量倍数的非零向量。",
+      "example": "For a diagonal matrix, the first coordinate vector is an eigenvector associated with the first diagonal entry.",
+      "translation": "对于对角矩阵，第一个坐标基向量是与第一个对角元对应的特征向量。"
+    },
+    {
+      "id": "elastic-deformation",
+      "field": "mechanics",
+      "term": "elastic deformation",
+      "zh": "弹性变形",
+      "definition": "卸除载荷后可以恢复的变形。",
+      "example": "The spring returns to its original length after unloading, which is evidence of elastic deformation.",
+      "translation": "弹簧卸载后恢复原长，这体现了弹性变形。"
+    },
+    {
+      "id": "ground",
+      "field": "electrical",
+      "term": "ground",
+      "zh": "参考地",
+      "definition": "在电路分析中被指定为零电势的参考节点。",
+      "example": "With the lower node chosen as ground, the meter reads the potential of the upper node relative to it.",
+      "translation": "把下方节点选作参考地后，电表读出上方节点相对于它的电势。"
+    },
+    {
+      "id": "activation-energy",
+      "field": "chemistry",
+      "term": "activation energy",
+      "zh": "活化能",
+      "definition": "在阿伦尼乌斯方程中，反映速率常数对温度敏感程度的能量参数。",
+      "example": "For a reaction that follows the Arrhenius equation, the slope of a plot of ln k against 1/T gives the activation energy after multiplication by −R.",
+      "translation": "对于符合阿伦尼乌斯方程的反应，取 ln k 对 1/T 作图，斜率乘以 −R 就得到活化能。"
+    },
+    {
+      "id": "orthogonal",
+      "field": "math",
+      "term": "orthogonal",
+      "zh": "正交的",
+      "definition": "在实内积空间中，两个向量的内积为零时称它们正交。",
+      "example": "A vertical support force does no work during a horizontal displacement because the two vectors are orthogonal.",
+      "translation": "竖直支承力在水平位移过程中做功为零，因为这两个向量正交。"
+    },
+    {
+      "id": "factor-of-safety",
+      "field": "mechanics",
+      "term": "factor of safety",
+      "zh": "安全系数",
+      "definition": "按选定失效判据，用相应的强度或极限载荷与工作应力或工作载荷相比所得的比值。",
+      "example": "Using yield strength as the criterion, a yield strength of 300 MPa and a working stress of 100 MPa give a factor of safety of 3.",
+      "translation": "以屈服强度为判据，屈服强度为 300 兆帕、工作应力为 100 兆帕时，安全系数为 3。"
+    },
+    {
+      "id": "frequency",
+      "field": "electrical",
+      "term": "frequency",
+      "zh": "频率",
+      "definition": "周期性信号每秒重复的次数，单位是赫兹。",
+      "example": "A signal with a period of 0.02 s has a frequency of 50 Hz.",
+      "translation": "一个周期为 0.02 秒的信号，其频率为 50 赫兹。"
+    },
+    {
+      "id": "catalyst",
+      "field": "chemistry",
+      "term": "catalyst",
+      "zh": "催化剂",
+      "definition": "提供其他反应途径并在总反应中得到再生、能提高反应速率的物质。",
+      "example": "A catalyst can speed up the approach to equilibrium at a given temperature while leaving the equilibrium constant unchanged.",
+      "translation": "在给定温度下，催化剂可以加快体系达到平衡的过程，平衡常数保持原值。"
+    }
+  ]
+}

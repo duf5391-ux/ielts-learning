@@ -1,7 +1,7 @@
-import {createState, validateState, reconcileCollection, mergeStudyWords} from './engine.js?v=synonyms-r6-20261116';
-import {config} from './config.js';
+import {createState, validateState, reconcileCollection, mergeStudyWords} from './engine.js?v=yj-1213-exam-1';
+import {config} from './config.js?v=yj-1213-exam-1';
 
-import {canonical, encodeBase, restoreBase, mergeStudyState} from './sync-merge.js?v=sync-20261123';
+import {canonical, encodeBase, restoreBase, mergeStudyState} from './sync-merge.js?v=yj-1213-exam-1';
 
 // Only the account adapter may authorize an authenticated UID. A caller's
 // {verified:true} flag alone never grants access. Reducers are synchronous
@@ -10,6 +10,7 @@ export function createStore(words, onChange = () => {}, authorize = null, host =
   let identity = null, state = createState(), revision = 0, healthy = true, generation = 0;
   let chain = Promise.resolve(), disposed = false;
   let syncStatus = {phase:remote?'guest':'local'}, cloudRun = null, syncTimer = null;
+  let localWriteFailed = false;
   let retryDelay = options.retryMs ?? 3000, queuedSync = false, hydrated = false;
   const later = (fn, ms) => { const timer = (host.setTimeout || globalThis.setTimeout)(fn, ms); timer?.unref?.(); return timer; };
   const cancel = timer => (host.clearTimeout || globalThis.clearTimeout)(timer);
@@ -45,6 +46,13 @@ export function createStore(words, onChange = () => {}, authorize = null, host =
         parsed.cloudUndo !== undefined && !Array.isArray(parsed.cloudUndo) ||
         upload !== undefined && (!Number.isSafeInteger(upload?.expectedRevision) || upload.expectedRevision < 0 ||
           typeof upload.operationId !== 'string' || !upload.operationId)) throw new Error(protectedMessage);
+    // An older tab may have advanced the record without updating its inverse
+    // patch. In that case leave concurrent edits to explicit conflict resolution.
+    if (!parsed.cloudPending || parsed.cloudUndoRevision !== parsed.revision) {
+      delete parsed.cloudUndo;
+      delete parsed.cloudUndoRevision;
+    }
+    if (!parsed.cloudPending) delete parsed.cloudUpload;
     return {...parsed, revision: parsed.revision, state: reconciled,
       cloudRevision:parsed.cloudRevision || 0, cloudPending:parsed.cloudPending ?? true, conflicts:parsed.conflicts || []};
   }
@@ -86,10 +94,16 @@ export function createStore(words, onChange = () => {}, authorize = null, host =
           const base = remote && (!latest.cloudPending ? latest.state :
             latest.cloudUndo && restoreBase(latest.state, latest.cloudUndo));
           const envelope = {...latest, revision: latest.revision + 1, savedAt: Date.now(), state: next,
-            ...(remote ? {cloudPending:true, cloudUndo:base ? encodeBase(next, base) : undefined} : {})};
+            ...(remote ? {cloudPending:true, cloudUndo:base ? encodeBase(next, base) : undefined,
+              cloudUndoRevision:base ? latest.revision+1 : undefined} : {})};
           assertCurrent(owner, expectedGeneration);
           try { host.localStorage.setItem(storageKey, JSON.stringify(envelope)); }
-          catch { throw new Error('本次记录未能保存到本机，请保留此页面后重试。'); }
+          catch {
+            localWriteFailed=true;
+            notify();
+            throw new Error('本次记录未能保存到本机，请保留此页面后重试。');
+          }
+          localWriteFailed=false;
           revision = envelope.revision;
           if (remote) syncStatus = {phase:'pending'};
         } else revision = latest.revision;
@@ -108,7 +122,7 @@ export function createStore(words, onChange = () => {}, authorize = null, host =
     generation++;
     cloudRun = null; cancel(syncTimer); queuedSync = false; retryDelay = options.retryMs ?? 3000; hydrated = false;
     identity = nextUid ? Object.freeze({uid: nextUid}) : null;
-    healthy = true; revision = 0;
+    healthy = true; revision = 0; localWriteFailed=false;
     try {
       const saved = nextUid ? read(keyFor(nextUid)) : {revision: 0, state: createState()};
       state = saved.state; revision = saved.revision;
@@ -172,7 +186,8 @@ export function createStore(words, onChange = () => {}, authorize = null, host =
             current();
             const envelope={...local,revision:local.revision+1,savedAt:Date.now(),state:next,
               cloudRevision:cloudRev,cloudPending:pending,cloudUpload:undefined,
-              cloudUndo:pending && base ? encodeBase(next,base) : undefined,conflicts};
+              cloudUndo:pending && base ? encodeBase(next,base) : undefined,
+              cloudUndoRevision:pending && base ? local.revision+1 : undefined,conflicts};
             host.localStorage.setItem(storageKey,JSON.stringify(envelope));
             // A receipt updates sync metadata; unchanged learning content keeps
             // its identity so the current card and progress stay still.
@@ -278,7 +293,7 @@ export function createStore(words, onChange = () => {}, authorize = null, host =
   return Object.freeze({
     get state() {return state;}, get identity() {return identity;},
     get ready() {return !remote || !identity || hydrated;},
-    get syncStatus() {return {...syncStatus};}, sync,
+    get syncStatus() {return localWriteFailed ? {...syncStatus, localWriteFailed:true} : {...syncStatus};}, sync,
     get writable() {
       if (disposed || !healthy) return false;
       try {if (identity) assertAuthorized(identity.uid); return true;} catch {return false;}

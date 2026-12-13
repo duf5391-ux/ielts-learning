@@ -1,3 +1,5 @@
+import {isHotlistKind} from './listening-config.js?v=yj-1213-exam-1';
+
 const esc = value => String(value ?? '').replace(/[&<>"']/g, char => ({
   '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
 })[char]);
@@ -47,18 +49,23 @@ export function validateMiniQuestion(question, acceptedSpellings = []) {
 }
 
 function maskPromptText(value, question) {
-  let result = String(value || '');
   const answer = question.text.slice(question.answerStart, question.answerEnd);
-  const spellings = [...new Set([question.term, answer, ...(question.acceptedSpellings || [])]
-    .filter(Boolean))].sort((a, b) => b.length - a.length);
-  for (const spelling of spellings) {
+  return maskSpellings(value, [question.term, answer, ...(question.acceptedSpellings || [])]);
+}
+
+export function maskSpellings(value, spellings, replacement = '[待填]') {
+  let result = String(value || '');
+  const lower = result.toLowerCase();
+  const forms = [...new Set(spellings)].filter(form => form && lower.includes(form.toLowerCase()))
+    .sort((a, b) => b.length - a.length);
+  for (const spelling of forms) {
     const pattern = `(?<![\\p{L}\\p{N}])${regexText(spelling)}(?![\\p{L}\\p{N}])`;
-    result = result.replace(new RegExp(pattern, 'giu'), '[待填]');
+    result = result.replace(new RegExp(pattern, 'giu'), replacement);
   }
   return result;
 }
 
-function safePromptText(value, question) {
+export function safePromptText(value, question) {
   return esc(maskPromptText(value, question));
 }
 
@@ -148,8 +155,9 @@ export function guardComposition(event) {
 }
 
 export function renderCompletion(session, top, results) {
-  const hot = session.plan.listeningKind === 'hotlist';
-  const message = hot ? '本轮作答已保存，可以从热榜再次练习。' :
+  const hot = isHotlistKind(session.plan.listeningKind);
+  const allCorrect = session.spellingAttempts.every(result => result.correct);
+  const message = hot ? (allCorrect ? '本轮全部拼对。' : '错题将在 24 小时后出现在「热榜错题」。') :
     '拼错的词已安排之后复习，这轮到这里就结束。';
   const correct = session.spellingAttempts.filter(result => result.correct).length;
   return `<div class="learning listening-learning">${top}<main class="listen-complete">

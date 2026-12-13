@@ -6,7 +6,11 @@ async function handleFlowAction(api, action) {
     if (action === 'flow-continue') {
       api.stopAudio();
       await api.update({type: 'CLOSE_SESSION'});
-      if (api.owner?.() === owner) await api.begin();
+      if (api.owner?.() === owner) {
+        const source = s.plan?.listeningSource;
+        if (source === 'listen-jiufen-affix') await api.begin(source, s.plan.affixIds);
+        else await api.begin(['listen-jiufen-start','listen-authentic-start'].includes(source) ? source : '');
+      }
       return true;
     }
     const types = {
