@@ -2,8 +2,8 @@
   "source_html_sha256": "99ef871a37bcb7a3a7528d71c3835aec0a985d8bac5831cfbf9358b16ed757ed",
   "published_html_sha256": "2bfbef8408977655f75b8fa25cc3ae27f02a324cf95f4ffd3a98a6c2263bb83b",
   "save_fields": 4893,
-  "published_files": 4535,
-  "total_bytes": 1046415262,
+  "published_files": 4541,
+  "total_bytes": 1046999323,
   "html_pages_checked": 17,
   "scripts_syntax_checked": 29,
   "dictionary": {
@@ -12675,8 +12675,8 @@
     },
     {
       "path": "word-context/data/linked-listening.json",
-      "bytes": 3182489,
-      "sha256": "2669344df4cd1b781aef006019ee25b36d6fe50fa7e920ffa74093aa474da69f"
+      "bytes": 3182715,
+      "sha256": "9f9213fb48281fc30086391f1de7246e401091bcb35cbc153f2397a84a9f85bb"
     },
     {
       "path": "word-context/data/listening-affix.json",
@@ -12775,8 +12775,8 @@
     },
     {
       "path": "word-context/data/listening-hotlist.json",
-      "bytes": 1614753,
-      "sha256": "d7f3d9de862a0a82b1bb2f1ef4a1a2dcfd1894f3a0848072bafc6d79523c36f3"
+      "bytes": 1710002,
+      "sha256": "e0a7cfc3d1797c3d9f2179fbc931b73f08ec7b66fc56f36bf105de3cf395e4f8"
     },
     {
       "path": "word-context/data/listening-jiufen.json",
@@ -13280,8 +13280,8 @@
     },
     {
       "path": "word-context/data/listening-paraphrase.json",
-      "bytes": 3522989,
-      "sha256": "89edfe19b7ff5941fe00e4905e0f787547855ae7843885bbb6267528b3bbdacb"
+      "bytes": 3522999,
+      "sha256": "f8fa924332105439cd3cae507410f7349c3fea2c8215b845f7a8b351d4cee97e"
     },
     {
       "path": "word-context/data/listening-paraphrase/c11-p14.jpg",
@@ -13565,13 +13565,13 @@
     },
     {
       "path": "word-context/data/public-media.json",
-      "bytes": 576530,
-      "sha256": "15f7fe1a3eff411d35212fce17d3b2d7dc8ee06b9ce86ecaaf34fb89dc790cb9"
+      "bytes": 582581,
+      "sha256": "fefa36a382fcf75c980c1036f9f86df82ce204d8b8fd36d8a48a3dda44372c05"
     },
     {
       "path": "word-context/data/reading-hotlist-context.json",
-      "bytes": 614646,
-      "sha256": "a7a4e76b6099a08c89f3fa0ca3b1ab14621cefa2f3c4b228bc11f2e994bf5bce"
+      "bytes": 890896,
+      "sha256": "e7eb928cd7eee5da316708d2fa49b241ac97dcef4c51ac131b375dfe58931334"
     },
     {
       "path": "word-context/data/recitation/manifest.json",
@@ -13620,8 +13620,8 @@
     },
     {
       "path": "word-context/data/translations.json",
-      "bytes": 1082659,
-      "sha256": "ad47784f727172b95030cba5ced0d54fb3e8baf3739075060081864388c68887"
+      "bytes": 1166432,
+      "sha256": "f152cd231bfb72ec76a5e1d0b6a620df7e2ccef1f64e641b6ef830cb0d280da0"
     },
     {
       "path": "word-context/data/words.json",
@@ -15754,14 +15754,24 @@
       "sha256": "937e01bcf07663d7f6acfda30f9277f3a92db845c68017348174a95c2c4a7f2e"
     },
     {
+      "path": "word-context/reading/data/articles/jf-2134197697436549121.json",
+      "bytes": 6299,
+      "sha256": "9f0dce753ea45afa90a33fcc10eedb441a6b90f73483b76d894212d830077b4f"
+    },
+    {
+      "path": "word-context/reading/data/articles/jf-2136022349473497089.json",
+      "bytes": 6105,
+      "sha256": "5ff93c5b7a65397fe7e7fea4ec07c9b91b64133281aa037328b452f897f7f566"
+    },
+    {
       "path": "word-context/reading/data/build-report.json",
-      "bytes": 90635,
-      "sha256": "87454e499483567fae0ca0c99de85ed7e3d2695425ccf2d7c33606557436fcc9"
+      "bytes": 91117,
+      "sha256": "31698d96bac56807acdbb613310903ef240f9c6ddb19cc1ad59c88f7d87da081"
     },
     {
       "path": "word-context/reading/data/catalog.json",
-      "bytes": 110940,
-      "sha256": "3245c7a700e0051bf7a5fb19f171a6ee0f5566f7fc408bc5deddb3239aa21726"
+      "bytes": 111485,
+      "sha256": "1a104826cbc612ff8a666d8d764a2cac7cf0067ef79828ed692282ecc730e981"
     },
     {
       "path": "word-context/reading/data/exams/c11-t1-p1.json",
@@ -16430,8 +16440,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2016777336785571842.json",
-      "bytes": 46387,
-      "sha256": "60a4b05ff0631fa6ac449ca675f687631b72bec06ba602c3325bc2dff2be15bc"
+      "bytes": 46091,
+      "sha256": "79f3373312fdd1571528186849b60ee85797c913e1b8d944d6c3f43c504c3f32"
     },
     {
       "path": "word-context/reading/data/exams/jf-2016878334334046209.json",
@@ -16455,8 +16465,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445822894081.json",
-      "bytes": 34627,
-      "sha256": "8a0c80e3f498be4bebe321535f04ed953c4c48b8767b30b684dc47fdbff33af9"
+      "bytes": 34470,
+      "sha256": "9e1bd7bd3a81c6f3f816abe835025d15645d0620ef3f958eb296b6e6bb7fda23"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445822894082.json",
@@ -16470,8 +16480,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445827088386.json",
-      "bytes": 40404,
-      "sha256": "27aa5b4b12ca53433c00f39e44ea6ad521cd4d427d20366677001e3912e83860"
+      "bytes": 39939,
+      "sha256": "f2351c65c91b1f6c2b8e1ad9ff61e662f856beba56954b6e96ca40ac3ae01010"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445827088387.json",
@@ -16490,8 +16500,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445835476994.json",
-      "bytes": 35843,
-      "sha256": "ab7de4096a6eac9187fba2fc8f89e1ece4d3cc223818f1407a3c55f2fe9d9e29"
+      "bytes": 35796,
+      "sha256": "9d2e27cab56c8f6097c976f8afaf51cb7ac0c34dd751f9a32f9e881c9a6b88df"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445835476995.json",
@@ -16515,8 +16525,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445843865602.json",
-      "bytes": 38867,
-      "sha256": "06efb56932ca6e740fe70cfc214de882afe0f004c0a8025eee15a14118889272"
+      "bytes": 39006,
+      "sha256": "f9ae6dfc1f255277e34d836b945efad993895393342812d28597f5e748912a98"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445843865603.json",
@@ -16530,13 +16540,13 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445848059906.json",
-      "bytes": 38615,
-      "sha256": "06e193d8b4d56a87c59b8ff07f97c5d27a29fd1919efc33b4b84735a2d9d8f93"
+      "bytes": 38902,
+      "sha256": "3322ed4bd437e70cfd9ce9d3ec543dfb17d059dfbf8b6c2e572c89f829924de2"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445848059907.json",
-      "bytes": 35459,
-      "sha256": "141e53bbd1ac6dd358423b908ec602a556ff51d4b3a78eface23b02f8d9eb54e"
+      "bytes": 35500,
+      "sha256": "d4a06a7730df8aaae030f5a9eff0983d0619693bbe4e666f8cdbe0148f62a14a"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445852254209.json",
@@ -16560,13 +16570,13 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445856448515.json",
-      "bytes": 37949,
-      "sha256": "852b2299618eb86aa5be2ada925afa85f0e3a5bb7bc09d148ae983e9eafb4743"
+      "bytes": 39320,
+      "sha256": "dac332384047a716bb0a893be39db67fdf2264a304ba50f4f0fbdc875e85f292"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445856448516.json",
-      "bytes": 42000,
-      "sha256": "4961309eb7dc0e89c899b639c66260526c0b57ee26102f4d0ac991f2b9df7339"
+      "bytes": 42009,
+      "sha256": "9a3ac2a9408edcf724696dce33069eddf861dd89d22089d8898ecbd3ed213925"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445860642818.json",
@@ -16595,8 +16605,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445864837124.json",
-      "bytes": 39927,
-      "sha256": "06757a4464cc2c09aa694cf477dadc123ad25f425821e0399630819fbb759739"
+      "bytes": 39686,
+      "sha256": "a4e8bcfecc6ed4734e06c4e0fc59a20fd1279f3e29dd58ad1a96c93e2520266e"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445869031425.json",
@@ -16615,8 +16625,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445873225730.json",
-      "bytes": 37783,
-      "sha256": "6cb32ec5e2796aa2f38ae116e07ce83c2b8a5172a39c635016a0e3839f25eba6"
+      "bytes": 38004,
+      "sha256": "969c8335786c2f80bd49d125970b715c1f6d21208f4979cbfb46a6c1ae76fcf0"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445873225731.json",
@@ -16665,18 +16675,18 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445885808643.json",
-      "bytes": 48022,
-      "sha256": "2c5e61db0fd438c02d6e26209675b009502c72ef7612409e2e841227369ed9fa"
+      "bytes": 47602,
+      "sha256": "6957e95fbd290a13e25b85d384dc52e74b9c21dbe030f78aa75313e4a2956652"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445885808644.json",
-      "bytes": 55515,
-      "sha256": "9c37d8f60ac760bdc0d5e31c1483f3d7b3daed84d6bf9bbd3338de5bc98a4205"
+      "bytes": 55344,
+      "sha256": "d31bee07ee23cbe5214a34122c3058ec1f5f7c3e1e5f0a5ba12c6c68d613b0b8"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445890002945.json",
-      "bytes": 44997,
-      "sha256": "e7df8b2420d41a14153f0884ccb7946ebb4eb300dccd409ef1491f86e49deea6"
+      "bytes": 45098,
+      "sha256": "f3eb4c6c7708591f9942032363ea604043ed8acd365255f5ecf00d5304776784"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445890002946.json",
@@ -16705,8 +16715,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445902585857.json",
-      "bytes": 43812,
-      "sha256": "a4c3c47d4c488789a91d2d71b68f5b2894af3cde9e5ec33b90e578ce095a7a98"
+      "bytes": 43803,
+      "sha256": "5bcc6f19d29f9068fae2de72d9e8b5cb1fd0bb3af9352a920e37ff250130539a"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445902585858.json",
@@ -16740,8 +16750,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445915168770.json",
-      "bytes": 40773,
-      "sha256": "3ef89f2b07ba4fb46d76bbd032f4deef63ccd0ba10b213f8990de28febc347a8"
+      "bytes": 40489,
+      "sha256": "81cabf5e8c09ba97b6926086f97e2e8d7c54a76eecdd1f7afd1ad3e084badb72"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445915168771.json",
@@ -16765,8 +16775,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445923557377.json",
-      "bytes": 40559,
-      "sha256": "ee25ff40cfe70f06808fbc8408af1d3935c0fee06bd44cc3e78d8c684cb4761d"
+      "bytes": 40253,
+      "sha256": "50566ef847fa96ad99c7da4b8a3d06e7690eb8b6f6a13516e157b2b5227cb2c5"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445923557378.json",
@@ -16780,8 +16790,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445927751681.json",
-      "bytes": 37612,
-      "sha256": "bc40209419b2ea57aa29f642c1afab133e0ac1e93ea7a083f8691583b36e838f"
+      "bytes": 37672,
+      "sha256": "43f1b62f30f2180f5ca9a93cf0a0a4683008d9fd21adb88858f1f365fdaa97af"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445927751682.json",
@@ -16815,8 +16825,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445936140289.json",
-      "bytes": 40164,
-      "sha256": "08eb8f2dbb96cc916b018b4ab84e141f997d890b6537a6aa9eab065ca82c19fb"
+      "bytes": 39844,
+      "sha256": "8fce3073ea73363ed994c890df76e86f84824c3f63875f6d6cf9669809088aba"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445936140290.json",
@@ -16845,8 +16855,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445944528897.json",
-      "bytes": 35081,
-      "sha256": "ed3c5036eac84a153a4796d80f9511dbcb1bf8268c1cdbe526eed39a801058d6"
+      "bytes": 35137,
+      "sha256": "1b795f14620c44348bc7043a5ddcb577a9efaee666f87a9b89d35f4bebd0aa79"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445944528898.json",
@@ -16860,8 +16870,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445948723201.json",
-      "bytes": 40057,
-      "sha256": "f28badc145c408a9f7b522b1ac33fb59665cda2aa4f8b7788d57dfda498ccf99"
+      "bytes": 39847,
+      "sha256": "05a1c4b4609cb528afdb6cf3ed5ded431ae4aa8d455a547af8e431d7e5501cf1"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445948723202.json",
@@ -16905,13 +16915,13 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445965500417.json",
-      "bytes": 41896,
-      "sha256": "a3d0a9dbc5383c4ddee7d0a7aa6794bdc24c9e6ed2088d4504e0b06cc4a4b2c3"
+      "bytes": 41834,
+      "sha256": "173ea80e55ec47a07ce61fd91217f04bdf7a723a2f327a9cbb605fc743d7264f"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445965500418.json",
-      "bytes": 45668,
-      "sha256": "bab66174d3dda88bf30a193ee8ed7f3d6ed7af7d7f0c3a92affe197cd142a1cd"
+      "bytes": 45449,
+      "sha256": "4d7bd2d9e1f01bedcfa02e7c0e64e358d6df5813b671c5627750ced55cfa1cab"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445969694722.json",
@@ -16920,13 +16930,13 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445969694723.json",
-      "bytes": 46121,
-      "sha256": "ba47f034c128e2011a3c709b5c50fd4a317989e22cc1c15defe86eb91c8d67de"
+      "bytes": 46277,
+      "sha256": "77ca28b0c790e3faec15ff195411fced1a398546e6c07d569735aa093864b10f"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445969694724.json",
-      "bytes": 40462,
-      "sha256": "8f5450787ff07cc51b698e7efd4abd0c69df292acc0a968b92acc7205b3b20cb"
+      "bytes": 40654,
+      "sha256": "74d291a4c2c1178c79bfd660c6a56a2262186c508b8a0fde45b16de1644d742e"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445973889026.json",
@@ -16965,8 +16975,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445982277634.json",
-      "bytes": 44902,
-      "sha256": "56468cef7c8c2fca89bef6d5cb004c984ef77b0b3f7320f72178c5d79b953753"
+      "bytes": 44654,
+      "sha256": "d7cdc9ae3a9fa657fdc059db018522cc5a13ac769c4d24f57b29793b20ec8c1b"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445982277635.json",
@@ -17030,8 +17040,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445999054852.json",
-      "bytes": 45386,
-      "sha256": "aa45925936a8fdd93ac27a1542660d709e418954529fec265c50ee1cf17746b5"
+      "bytes": 45483,
+      "sha256": "608fb34bff4d5467bf4e7c5f440531453aa48db9a4b489dc87cbbbe8b1f14dca"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137445999054853.json",
@@ -17060,13 +17070,13 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137446011637762.json",
-      "bytes": 45146,
-      "sha256": "1e9146c8cc601d12bdba80c52fd9694d284e7c33cc908fd1c1af91c2a5537870"
+      "bytes": 45322,
+      "sha256": "471516b59724b206295f319ce2497901b23b7d63820fd9feafdfecfa704b114d"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137446011637763.json",
-      "bytes": 49216,
-      "sha256": "c086835dfe04a4c1ed116ea44199f1fba33ce50930d8ff90f41330a4629c2931"
+      "bytes": 49075,
+      "sha256": "3a9b668c1aae0e5915304b94cbb50f465433110595d4bc9a26580b8de5e970bd"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137446015832065.json",
@@ -17080,8 +17090,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137446020026370.json",
-      "bytes": 42215,
-      "sha256": "3449dda7bce808921853430217784dd278bf87cfc9693a3307f26b51ad608c6e"
+      "bytes": 42464,
+      "sha256": "7d9f0a891b3d6de3ba9a24d8fb77ac4b47672f9dc765e54addc68224e34f67b2"
     },
     {
       "path": "word-context/reading/data/exams/jf-2017137446020026371.json",
@@ -17150,8 +17160,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2026548860543401986.json",
-      "bytes": 49658,
-      "sha256": "7372d0c2f9b8df3d237d49b0d8313feec07e676f6168870b4438ff5fbb6e5c6a"
+      "bytes": 49491,
+      "sha256": "142a04f19f25911d154914cc0611f2195147c182e19bf44b68d0271198c3e0e1"
     },
     {
       "path": "word-context/reading/data/exams/jf-2026890821288689666.json",
@@ -17180,8 +17190,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2027010525068099585.json",
-      "bytes": 40302,
-      "sha256": "bb5836748b85da76309ab8a86263c27961a6ec97c555497c48360d44a6595039"
+      "bytes": 40146,
+      "sha256": "a5d3d419d835d9cfd05801036a055f1114ff9536c69b76d01907930982acab8a"
     },
     {
       "path": "word-context/reading/data/exams/jf-2027189311877251074.json",
@@ -17210,8 +17220,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2027217447373340673.json",
-      "bytes": 43973,
-      "sha256": "01e10f880b3ac4c61221862450bc8ae1a60002853c16757f8128712957bcdef3"
+      "bytes": 43644,
+      "sha256": "39fb00c16d9824b2c5cb22d54a70bd682dc14e434a6a0d305dd0c0faeb4c0842"
     },
     {
       "path": "word-context/reading/data/exams/jf-2028322598247038978.json",
@@ -17225,8 +17235,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2029529655675551745.json",
-      "bytes": 44416,
-      "sha256": "3bae3a64039f17a625fd3fefdcbafe02fda5f3f95c5117b86777d5ed3ecf31cd"
+      "bytes": 43300,
+      "sha256": "80c7fb46efc9ab0543a2160c83ba7878a5a5cd3ba39c65742d01e8344de6433d"
     },
     {
       "path": "word-context/reading/data/exams/jf-2029534633798500353.json",
@@ -17310,8 +17320,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2039230812471791618.json",
-      "bytes": 39219,
-      "sha256": "25887b3b53bf42b39a54d82cdb038208f6aa84e3e1135a0bc472a4249301a9e1"
+      "bytes": 39471,
+      "sha256": "25d6f4552efa8efb56b219c929ff8574b23462afd1b6f37b41aadf5b69ea3694"
     },
     {
       "path": "word-context/reading/data/exams/jf-2039239871488954370.json",
@@ -17320,8 +17330,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2039249304562536450.json",
-      "bytes": 35834,
-      "sha256": "7e58d69ec34d6bc00b9ebe81332a9517c08fe1134284cef107bbe330830c1346"
+      "bytes": 35493,
+      "sha256": "0da9924c15b085745d719be8e4833e4ef6ff3f431befc7f62302652346435df6"
     },
     {
       "path": "word-context/reading/data/exams/jf-2039255772934279169.json",
@@ -17340,13 +17350,13 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2051168670866575362.json",
-      "bytes": 31362,
-      "sha256": "bd8fe31836e89e895124b63ee7d76fa5f81bfa4ded6abee58d520957b607b78d"
+      "bytes": 31175,
+      "sha256": "24d92214bc7f3fb299e3c5a89ab722360afad160abde36b4225580f52e77de19"
     },
     {
       "path": "word-context/reading/data/exams/jf-2051173834394537985.json",
-      "bytes": 33344,
-      "sha256": "b1e6412bd0d42c052cfddbb005f68bb2edacba8927ffdb5a7b240baa5d197025"
+      "bytes": 33108,
+      "sha256": "15ed2378f2fd1d2ae50eef733e87cb0ca9318b08c70fe36c1e9ddd22ca851be0"
     },
     {
       "path": "word-context/reading/data/exams/jf-2051178617000005634.json",
@@ -17365,8 +17375,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2051195409483272193.json",
-      "bytes": 37686,
-      "sha256": "70c1d955f32070c0d7e93420a8f381c4a0868de3af3f4464eda8b9e733055ae6"
+      "bytes": 37446,
+      "sha256": "48ea52e6cddda58be321830be8c84a06813e05b007808a24904eb5e6c523aa67"
     },
     {
       "path": "word-context/reading/data/exams/jf-2059138245116624897.json",
@@ -17395,8 +17405,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2061655211043295234.json",
-      "bytes": 32649,
-      "sha256": "0ede2cf8a4ba976dc8d9119899c2a826824b06f2c4dc2eff5e151a6532d67d01"
+      "bytes": 32068,
+      "sha256": "d42702e7bb6c8089f652e51c4cbac13e0f510d89432c885ef7315bdac91513c8"
     },
     {
       "path": "word-context/reading/data/exams/jf-2061672455014027265.json",
@@ -17410,8 +17420,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2063871798731182081.json",
-      "bytes": 27803,
-      "sha256": "f1f55518de5eb98690bae95defced8b94635bfd14b7cc753e249850658bc5eeb"
+      "bytes": 27594,
+      "sha256": "6268177d581efe233add770a9226c48d1f735d15ebdf87a12924369104bf456a"
     },
     {
       "path": "word-context/reading/data/exams/jf-2065363082307223553.json",
@@ -17420,13 +17430,13 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2065384151424483329.json",
-      "bytes": 31377,
-      "sha256": "489b5818c7c3869e70e70b103ed9e1228a1eec9bb81d99c6ff277acf6982ca7a"
+      "bytes": 31553,
+      "sha256": "55a2e98377faa241d709ceb4ed0ea81e0e49aa321ec4fe9e0008939b85277683"
     },
     {
       "path": "word-context/reading/data/exams/jf-2067134329310515202.json",
-      "bytes": 28889,
-      "sha256": "b1d6bf445f3ef50b63e10b1de86fa7709985305c428ccdb9e9519ac6a8d614f2"
+      "bytes": 29038,
+      "sha256": "a86f79eb5945a8983ae31c940c86ec8781d524d16891c9b9eea433984db8a3fa"
     },
     {
       "path": "word-context/reading/data/exams/jf-2069378538465759234.json",
@@ -17440,8 +17450,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2070468321867268097.json",
-      "bytes": 30430,
-      "sha256": "58d6cbe3b882f120ad2d53fd969730da609d6cae26d65f85fc7b485db9210eaa"
+      "bytes": 30355,
+      "sha256": "f43f601cf5626754b50a8839d68c07b992b8c7d96573c557b909d87bc4fa9874"
     },
     {
       "path": "word-context/reading/data/exams/jf-2070474303930433538.json",
@@ -17450,8 +17460,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2070479175396425730.json",
-      "bytes": 35557,
-      "sha256": "aff1a382c7e96f2fac42e65550993e1a761551853ccb9fff74b615b1b2983735"
+      "bytes": 35395,
+      "sha256": "1f272598cd91463d9b7eff09b6fd2bf294cc0ff03a544071c23589fe19b554bc"
     },
     {
       "path": "word-context/reading/data/exams/jf-2071422589235937282.json",
@@ -17460,8 +17470,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2071522493547462658.json",
-      "bytes": 39213,
-      "sha256": "3b5ea9c02929713e4388f0b34a37598420c3f8b8c2982467d41ca8d6e058b2fa"
+      "bytes": 39201,
+      "sha256": "50a6534369debf55e6d054958e23d74e25fb5b790194cbca7c689c835fb1e5f9"
     },
     {
       "path": "word-context/reading/data/exams/jf-2072342265255268353.json",
@@ -17480,8 +17490,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2083032895997394946.json",
-      "bytes": 37056,
-      "sha256": "bdd72ffd688873ab3edbd13573cafb775340f536ac87492070ac8c975846a702"
+      "bytes": 36754,
+      "sha256": "b60f9047e62a7a94b03f3f48fa1bc27cbfd7b444f867de1ffb2a601f659b2a78"
     },
     {
       "path": "word-context/reading/data/exams/jf-2083537343270141954.json",
@@ -17505,8 +17515,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2083798697532522498.json",
-      "bytes": 31986,
-      "sha256": "f76ccb161e013dedc0401a3abf4c87ecd00d93af45cb1bd770002b864b2fa507"
+      "bytes": 32283,
+      "sha256": "133f133207ab3a92f0a4be5e091b4c2d9fc1c9f09d33ff012aac790e1edc32da"
     },
     {
       "path": "word-context/reading/data/exams/jf-2083812436285652994.json",
@@ -17540,8 +17550,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2084506521724059650.json",
-      "bytes": 36350,
-      "sha256": "af3407f2146a8a98706872eefab681c77ba89a5ff7901a917245ec5044b8b876"
+      "bytes": 36270,
+      "sha256": "a0590bc585e8de9a9bbe22a954edcf5496f8cb6ff54b8da445ee7d7678096cf5"
     },
     {
       "path": "word-context/reading/data/exams/jf-2084525421475987457.json",
@@ -17740,13 +17750,13 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2098315583738171393.json",
-      "bytes": 35842,
-      "sha256": "cbd9c8b2e02c1ae45d3e46ea693633e8d79a2bc44c79d56b4ccddb57ce781b10"
+      "bytes": 36278,
+      "sha256": "2f8eccedd00bf79c4699d4fddb2d5454bf6bc4991672a0b86e659839a2a79b40"
     },
     {
       "path": "word-context/reading/data/exams/jf-2098329531707379714.json",
-      "bytes": 31271,
-      "sha256": "fe0e1770fc2f67818d504277329148ff7a6d1617fac46f34dd5ab5eef4596c40"
+      "bytes": 31682,
+      "sha256": "c21a4d6b77e9510cb63fc0e6748656f7d943c352a8c4546f506be9330d8cecc6"
     },
     {
       "path": "word-context/reading/data/exams/jf-2098334757042606082.json",
@@ -17795,18 +17805,18 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2102653806102745089.json",
-      "bytes": 28220,
-      "sha256": "60c5864b316152ff1b9b8a1fdbe971fa538be042cacc003f47a580fdd1f74197"
+      "bytes": 28854,
+      "sha256": "7a7454d0db410678957a451018966961f74cf459f270fcd9ec1b3e74cd8b0952"
     },
     {
       "path": "word-context/reading/data/exams/jf-2102676193108070401.json",
-      "bytes": 35616,
-      "sha256": "bf7e17d835a3ce8936e16a34531555a2208325575b8bdcc130aac0651e6a523e"
+      "bytes": 35560,
+      "sha256": "399a10dc01b9eb520dfeb688d4b1b2d1364c4e10825a34ef2d9771238383256c"
     },
     {
       "path": "word-context/reading/data/exams/jf-2102715008296194050.json",
-      "bytes": 32039,
-      "sha256": "86db312e01697d6cfb53e880c0f6a4a07d7e62ac1658e68800a62397d5be5834"
+      "bytes": 32636,
+      "sha256": "ee5590624e7aa1620a07e8cad8981df1c5e21a014a632ca3f4f1d586721a3899"
     },
     {
       "path": "word-context/reading/data/exams/jf-2104456787542487042.json",
@@ -17850,8 +17860,8 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2119643278732689410.json",
-      "bytes": 30397,
-      "sha256": "05970fbbfe15689cb41f7c1f493eb95d3c6771a7f02796c195a3872594b37373"
+      "bytes": 30733,
+      "sha256": "70f8e801a879f39d4622af70a2cc6dfc84b886921dc00798456f1ded17646af6"
     },
     {
       "path": "word-context/reading/data/exams/jf-2122295170507505665.json",
@@ -17860,18 +17870,18 @@
     },
     {
       "path": "word-context/reading/data/exams/jf-2123304200256397314.json",
-      "bytes": 26900,
-      "sha256": "2c6bbf9c658983ab7264da565b5f8b7711935fd35c4a8cb467cb7ffd1a507db1"
+      "bytes": 27292,
+      "sha256": "aeb65e43e4e28592dcd2ed4ecb2aa362992f07aab0c415c69b4b8808c0d247db"
     },
     {
       "path": "word-context/reading/data/exams/jf-2123322346904264706.json",
-      "bytes": 33254,
-      "sha256": "d4e9c53d3fc24a175f4c9c94309bb27e446588e92e5f71221874e2477662434e"
+      "bytes": 33715,
+      "sha256": "9b19b79296b30e88faa8ad45f8087e975f513698dcbc9ada9b40077c2e4f31c1"
     },
     {
       "path": "word-context/reading/data/exams/jf-2127268117185896450.json",
-      "bytes": 37061,
-      "sha256": "782e8526b1e430033ed88f45f19c7e7357a21d08ec3027ba723b7bb474228d53"
+      "bytes": 37584,
+      "sha256": "6f6d3bbf06edbbe03dad9f5f24b87121fa475d0739cf705a9e52406c8cc4ddec"
     },
     {
       "path": "word-context/reading/data/exams/jf-2127747582147997698.json",
@@ -17879,9 +17889,19 @@
       "sha256": "31ea87c2fe99fb22d6c7434c79dcbf0dd52b5590087c9648846d7a1761d783df"
     },
     {
+      "path": "word-context/reading/data/exams/jf-2134197697436549121.json",
+      "bytes": 36860,
+      "sha256": "5633d9e2976f76c36248b688d5c7f96b01d656d65c6f0289986bf4fbbb397fa5"
+    },
+    {
+      "path": "word-context/reading/data/exams/jf-2136022349473497089.json",
+      "bytes": 40618,
+      "sha256": "66ac0ddc670576e78ff7d4fc140c342dc77858730fd1bac874245c8ebb77b26f"
+    },
+    {
       "path": "word-context/reading/data/jiufen-high-frequency.json",
-      "bytes": 15319,
-      "sha256": "7eb1417f21b2e94a7834b185004d2ffb543a5e831404a87458410c249ab84f50"
+      "bytes": 15270,
+      "sha256": "4e2b051534733ed155188472e1ed1e9eaf8b0dde57baa0c029c2d9163010137f"
     },
     {
       "path": "word-context/reading/data/media/199bb01dc99800679cc4218df7cf30f2400c1d6cea5d621c3808207d17987359.png",
@@ -17930,13 +17950,13 @@
     },
     {
       "path": "word-context/reading/data/titles-zh.json",
-      "bytes": 37692,
-      "sha256": "7df7d6086abe74e659cf8bc029199b5f99874b2eab101eca7bf96c2fe70b4dd6"
+      "bytes": 37897,
+      "sha256": "8faf9ab9a422731c7d4fe3150d29afba7a57714d98ce527b004fe2c53c75d783"
     },
     {
       "path": "word-context/reading/data/topics.json",
-      "bytes": 61085,
-      "sha256": "550d0b20935b7cff9459bfce83de1007dc9c5be9bab1cd681d66ab342f4059f8"
+      "bytes": 61585,
+      "sha256": "2666442ec166636e9ca667b89bb1c41f5afa6683bae4c1d822c24727751b0340"
     },
     {
       "path": "word-context/reading/data/translations/c11-t1-p1.json",
@@ -18740,8 +18760,8 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445856448516.json",
-      "bytes": 14376,
-      "sha256": "7473979c281426e3fa7cf8a0aa430c397939ed1148f0da8e4dd70446f10514f5"
+      "bytes": 14427,
+      "sha256": "1e9dddd98ba96106266b4dd2ef33f30c500003cfeb502c4882da8569b5ca2fbe"
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445860642818.json",
@@ -18770,8 +18790,8 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445864837124.json",
-      "bytes": 13118,
-      "sha256": "af0ec7dff76d430b9adbf45e8efb07c6ba9108a98eb06f3d71f3b3c704b003b8"
+      "bytes": 13202,
+      "sha256": "967af5996ff92d66a7f1b8db437930eeae6719d6ebfc55734d679b4af33dba3f"
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445869031425.json",
@@ -18840,18 +18860,18 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445885808643.json",
-      "bytes": 10262,
-      "sha256": "88be979bf718d99bf7226c566255b0770c44c19b8523912369d9f8a2119d3cfe"
+      "bytes": 10321,
+      "sha256": "c8fcb255b19234562b041bca14fe1b452199ca5e849394ced1251f528c3d69ff"
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445885808644.json",
-      "bytes": 12915,
-      "sha256": "64028c158667b9f9991c53aa71c37aded32e717ab0830aa1824af06446ad405e"
+      "bytes": 13004,
+      "sha256": "7dd68cce35d46ed5056f97b811a30443e4da13a2d6a65da9021f36d8fdf9a480"
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445890002945.json",
-      "bytes": 18363,
-      "sha256": "d31dc8c91c58ccabb3fbd54d6e6c65ce8b6ad27889b0943b69eed116d7221dde"
+      "bytes": 18615,
+      "sha256": "b6ce0fb5ddc5723ab6ac75298f604cd00f71e3de6df9b47b50281dd9ec149f4d"
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445890002946.json",
@@ -18880,8 +18900,8 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445902585857.json",
-      "bytes": 12918,
-      "sha256": "d22a161dc13323e2c698dcbc0f6c979f9aa343fcf69049051914403fda059c29"
+      "bytes": 13071,
+      "sha256": "eafbb1e150fe97aaac31b753e2d2a016cbd39566272aebc5306ad26789967544"
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445902585858.json",
@@ -18915,8 +18935,8 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445915168770.json",
-      "bytes": 10506,
-      "sha256": "c60f59edc465aa1e16d4658b2ec5bd0cccc633e874670de5318e5b2f20a21821"
+      "bytes": 10556,
+      "sha256": "0e566d8aeacbdfcdbf4333580dce2187320545895931d34abcc34782f7dfa37e"
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445915168771.json",
@@ -18940,8 +18960,8 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445923557377.json",
-      "bytes": 13627,
-      "sha256": "57b62c2ab6dd4df989d36a15ecdd7827f8907fc858052a60b69195cd9019b3cd"
+      "bytes": 13849,
+      "sha256": "8af1f917782e8d91a1697cad25023ba61bf4f08e64870cb91f8a7ac19828607a"
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445923557378.json",
@@ -18955,8 +18975,8 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445927751681.json",
-      "bytes": 11173,
-      "sha256": "37ff8ccab778809f7725a5ba533a30a9fbf5452b8a70829902145f0ca6de5ab3"
+      "bytes": 11426,
+      "sha256": "29d89c65ea0d1ab55a985f670f72b76b5872c26780bfe147587ff11176cf69a6"
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445927751682.json",
@@ -18990,8 +19010,8 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445936140289.json",
-      "bytes": 10593,
-      "sha256": "71d7b527eec31712703eb6cec964fc5bb13c22b0e4768bae6e02bd883b5aa77f"
+      "bytes": 11007,
+      "sha256": "1d93aa13e37be7f60b7bfd7d7107ae4937b4a1ae4c436ba4a75184bed9704147"
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445936140290.json",
@@ -19020,8 +19040,8 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445944528897.json",
-      "bytes": 11294,
-      "sha256": "ef3cc62a39189b5712000df9149208445b34a2d26583bff7c269d8cd742601c5"
+      "bytes": 11326,
+      "sha256": "8b754a63e2d5af9f08063b4e1b19bfb246f108c9fa6260d240d86efa941d77d3"
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445944528898.json",
@@ -19085,8 +19105,8 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445965500418.json",
-      "bytes": 12506,
-      "sha256": "08682e3146e70907958e8aa7340e14005e9d95eb94db2019de6514ec31553ac9"
+      "bytes": 12550,
+      "sha256": "5d9eb180c050a1273a29d796ac7bd7d7abb0e3a2faa5f0f4f6e0434a83be525b"
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445969694722.json",
@@ -19095,13 +19115,13 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445969694723.json",
-      "bytes": 12737,
-      "sha256": "5fc84649b9f38b29060fc73fd324e301df5f92b398c56264bfa3f35fbdda0f81"
+      "bytes": 12835,
+      "sha256": "415466de8132db080309c1461ab22b3ccaab15c3a1d1aa2b53ead88909e3d4da"
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445969694724.json",
-      "bytes": 10025,
-      "sha256": "da0f37dcec6d40f3b8fa8f2ae4ab42b7a63f399d08d94524109feb70ef2afbd1"
+      "bytes": 10313,
+      "sha256": "ffd97968951f55865b391156fe0b00621a7885f8d18d61f89c3bd2771233b6c1"
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445973889026.json",
@@ -19140,8 +19160,8 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445982277634.json",
-      "bytes": 13971,
-      "sha256": "b257facbc1e3862f823ea60e8e6eea5299ee7e8902e1191c53dbca219ffdf7f6"
+      "bytes": 14097,
+      "sha256": "08dce873ab61b2aca508b992a40bcffd65fbcac0aebcf4e3522994b868f64c70"
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445982277635.json",
@@ -19205,8 +19225,8 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445999054852.json",
-      "bytes": 11717,
-      "sha256": "f611d1a9dbea45eb76ddc0f95872a22e1cf0b85ccd2357554a53005945a893fb"
+      "bytes": 11768,
+      "sha256": "6d93378172aaa4ed7a2d28258b37ac4f03ba66141c6929f78fe5566df7709ec4"
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137445999054853.json",
@@ -19255,8 +19275,8 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137446020026370.json",
-      "bytes": 12860,
-      "sha256": "7ba50bc4ef9883d3ba5add0f3ed112869c4ba40bef2083753a408f0e49f00a32"
+      "bytes": 13021,
+      "sha256": "0305b1a9df1edd93f0838a46d4cfb53f1ddfb13d6a15daa6226f209f191905ff"
     },
     {
       "path": "word-context/reading/data/translations/jf-2017137446020026371.json",
@@ -19325,8 +19345,8 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2026548860543401986.json",
-      "bytes": 13320,
-      "sha256": "a86eeea99de12194a8a7bfd764f389246e2c02091865905faf2ad73a6ce324bc"
+      "bytes": 13301,
+      "sha256": "879c0f15daba5425c4b1809f076368d7f9107e763185b0f4f3732d60bccd3615"
     },
     {
       "path": "word-context/reading/data/translations/jf-2026890821288689666.json",
@@ -19540,8 +19560,8 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2051195409483272193.json",
-      "bytes": 12712,
-      "sha256": "0448ff3aaf65c1e2286cefbe8a7c61f782fabc71ca94a4ad8381c67c557100dd"
+      "bytes": 12823,
+      "sha256": "b03e5ea8382502f9d294e11312f03207806b965397e6d6c408c1bcde29ec243d"
     },
     {
       "path": "word-context/reading/data/translations/jf-2059138245116624897.json",
@@ -19585,8 +19605,8 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2063871798731182081.json",
-      "bytes": 11317,
-      "sha256": "3d1c70a258b8ed9df68c9edf21db0ed6a50593ab8351a12884c3d245fde751f2"
+      "bytes": 11411,
+      "sha256": "9a4dc9a11e5790da0a517b72d4e1591cff69f11badfb761e1dec5d1b8ce87eac"
     },
     {
       "path": "word-context/reading/data/translations/jf-2065363082307223553.json",
@@ -19600,8 +19620,8 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2067134329310515202.json",
-      "bytes": 6021,
-      "sha256": "260501981fae2785fdabeb9046a6d772d97caf59576ff97a71bf6e3eed490732"
+      "bytes": 6221,
+      "sha256": "cd5da81b7a19a7b57b4f484ce77a158135cb9a074222740fee9be48ee2fff3d2"
     },
     {
       "path": "word-context/reading/data/translations/jf-2069378538465759234.json",
@@ -19625,8 +19645,8 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2070479175396425730.json",
-      "bytes": 11020,
-      "sha256": "87fbd711d1325b45add006ce9f42c7d314aebc032bdded84753062ed6d194f56"
+      "bytes": 11089,
+      "sha256": "6282d6db8ad0f2a1bd619e23d1cdbde0d97ae1d915bddaee105adfcea870c910"
     },
     {
       "path": "word-context/reading/data/translations/jf-2071422589235937282.json",
@@ -19635,8 +19655,8 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2071522493547462658.json",
-      "bytes": 12647,
-      "sha256": "0bd759b044000defe352737b23654dc0c04ca7c632ad5aa2fd784a99b48f5176"
+      "bytes": 12685,
+      "sha256": "1a1ef37f168149bb75757ecb42ccbcafe7b0ea51055239f6b6ba80a113e704eb"
     },
     {
       "path": "word-context/reading/data/translations/jf-2072342265255268353.json",
@@ -19655,8 +19675,8 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2083032895997394946.json",
-      "bytes": 13594,
-      "sha256": "f0d9e4031bcb8aa4af6b701680596a6a743ac55c0f7faa296031d38d64edb422"
+      "bytes": 13640,
+      "sha256": "a2804e0adfd99c102a7b40571a1736c1e07fb45bf35c85a13cc13482f62d960f"
     },
     {
       "path": "word-context/reading/data/translations/jf-2083537343270141954.json",
@@ -19680,8 +19700,8 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2083798697532522498.json",
-      "bytes": 12542,
-      "sha256": "3cde276292e732cb3e064f004a49b66bd24a4be276223cb3bb817d6bf3e0f61f"
+      "bytes": 12594,
+      "sha256": "1e9ea572b58f32d77cad41d2433c4af87f47e9e913f786ab9078f20629a583d5"
     },
     {
       "path": "word-context/reading/data/translations/jf-2083812436285652994.json",
@@ -19715,8 +19735,8 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2084506521724059650.json",
-      "bytes": 15443,
-      "sha256": "e79a89a57021328a2e0a376d618f71eccc66037c6d2ca34d962b9e0955710998"
+      "bytes": 15487,
+      "sha256": "4e90d71e0bf4c0b7155c38122f858c25e2d2cb1b6f5865ca60e8e7a65510eb99"
     },
     {
       "path": "word-context/reading/data/translations/jf-2084525421475987457.json",
@@ -19915,13 +19935,13 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2098315583738171393.json",
-      "bytes": 13139,
-      "sha256": "59a0f9d9d33a768583b2b9e647d7936de893d8319fceb1367dfeb74d1ca61c61"
+      "bytes": 13400,
+      "sha256": "8e9d5b6c1f36bb72eaaa6a41f8186f9ad2fe8b73fec20faf2caa7b218b94bbaa"
     },
     {
       "path": "word-context/reading/data/translations/jf-2098329531707379714.json",
-      "bytes": 12050,
-      "sha256": "494e0c36bd99745bd30ab1da9a58fc6ad4a19876d93032f83fb651f824b8de0c"
+      "bytes": 12242,
+      "sha256": "b7c5fe6944f89d182378f8a3611d9ceace1cde3a8183c983d8b730ea036f6415"
     },
     {
       "path": "word-context/reading/data/translations/jf-2098334757042606082.json",
@@ -20045,13 +20065,23 @@
     },
     {
       "path": "word-context/reading/data/translations/jf-2127268117185896450.json",
-      "bytes": 14063,
-      "sha256": "af2468fcbc29b1ca6b311fbb51d495b09ec47d0ad8d7058b4e689bb1669bfb95"
+      "bytes": 14189,
+      "sha256": "315a682a3700bed6e64c9c6ba05dda5de628e6a9351191e2c999422a05aa9ccd"
     },
     {
       "path": "word-context/reading/data/translations/jf-2127747582147997698.json",
       "bytes": 10385,
       "sha256": "c2c465ea46c5ffa1248d90c0d4cef9de1392909d66d8b1dad66a6bb165f26572"
+    },
+    {
+      "path": "word-context/reading/data/translations/jf-2134197697436549121.json",
+      "bytes": 14041,
+      "sha256": "95c8561d767a5251cd2870b752002bf2a18096e9530c0bca781865d3f6cbc756"
+    },
+    {
+      "path": "word-context/reading/data/translations/jf-2136022349473497089.json",
+      "bytes": 13281,
+      "sha256": "fc9549ce1ea0c5caefde3de29713ca50cdff8040707da140bb92531c25cc6e0b"
     },
     {
       "path": "word-context/reading/dictionary/LICENSE",
@@ -20249,6 +20279,11 @@
       "sha256": "90ac01cbd32dc21b26ad67c9dd233fc4f18ced8428a369cbe0bf40de061fa758"
     },
     {
+      "path": "word-context/src/hills.webp",
+      "bytes": 644088,
+      "sha256": "fd18fb412e0d4541c5071fcee7098d76bdc85027d50676df4b13a0144b5e051c"
+    },
+    {
       "path": "word-context/src/host-bridge.js",
       "bytes": 1486,
       "sha256": "feb349d8b88444214c7de7e88cc506bf36caf8e45645b17b86705795332fa466"
@@ -20257,6 +20292,16 @@
       "path": "word-context/src/jiufen.js",
       "bytes": 23484,
       "sha256": "95cff9edf6ad21dec226f91c1fca0a77adc09c49422d811cc0a190650637b676"
+    },
+    {
+      "path": "word-context/src/journeys.webp",
+      "bytes": 674794,
+      "sha256": "608f5a6134d53f0328eade388f4a0b2d556cbca9f3914c3962914082cfa95982"
+    },
+    {
+      "path": "word-context/src/lake.webp",
+      "bytes": 844274,
+      "sha256": "5740292ef53417bdbc7e7449117fe2e0388e5c65e4e0900dd03c719250453532"
     },
     {
       "path": "word-context/src/linked-listening.css",
@@ -20402,6 +20447,11 @@
       "path": "word-context/src/synonym-learning.js",
       "bytes": 20911,
       "sha256": "4c63e0f9e9a8d282b0b46d71e8dfebe1c2e4ab71f3957ae3312e11e2436d0b24"
+    },
+    {
+      "path": "word-context/src/train.webp",
+      "bytes": 404332,
+      "sha256": "26a77da8722958b2afe5d4d91eb8c30c366c5310f3fce56e4c159210d8bf2af6"
     },
     {
       "path": "word-context/src/translations.js",
@@ -22667,26 +22717,6 @@
       "path": "阅读538词表原件.pdf",
       "bytes": 1040677,
       "sha256": "205b0e2b55df55f12619b7a940b57c2de8b54fa2b367ccdf100f964d1f59f60e"
-    },
-    {
-      "path": "word-context/src/lake.webp",
-      "bytes": 844274,
-      "sha256": "5740292ef53417bdbc7e7449117fe2e0388e5c65e4e0900dd03c719250453532"
-    },
-    {
-      "path": "word-context/src/hills.webp",
-      "bytes": 644088,
-      "sha256": "fd18fb412e0d4541c5071fcee7098d76bdc85027d50676df4b13a0144b5e051c"
-    },
-    {
-      "path": "word-context/src/train.webp",
-      "bytes": 404332,
-      "sha256": "26a77da8722958b2afe5d4d91eb8c30c366c5310f3fce56e4c159210d8bf2af6"
-    },
-    {
-      "path": "word-context/src/journeys.webp",
-      "bytes": 674794,
-      "sha256": "608f5a6134d53f0328eade388f4a0b2d556cbca9f3914c3962914082cfa95982"
     }
   ],
   "retained_progressive_releases": [
